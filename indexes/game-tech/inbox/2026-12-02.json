@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-02",
+  "run": {
+    "at": "2026-12-02T01:01:25+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 132,
+    "merged": 36,
+    "new": 14
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41895",
+      "arxiv_version": "v1",
+      "title": "A Machine Learning Assist for Core-Collapse Supernovae Gravitational Wave Detection",
+      "authors": [
+        "Andy H. Y. Chen",
+        "Chia-Jui Chou",
+        "Kuo-Chuan Pan",
+        "Yi Yang",
+        "Shih-Chieh Hsu",
+        "Albert K. H. Kong",
+        "En-Tzu Lin",
+        "Lupin C. -C. Lin",
+        "Yu-Chiung Lin",
+        "Li-Ting Ma",
+        "Surojit Saha",
+        "Sut-Ieng Tam",
+        "Shu-Wei Yeh"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41895",
+      "abstract": "Gravitational-wave astronomy has achieved remarkable success in detecting compact binary coalescences. However, detecting core-collapse supernovae (CCSNe) remains challenging because their gravitational-wave strains are expected to be weak at ground-based detectors, and the waveform information can be contaminated by transient noise artifacts (glitches) present in the detector. In this work, we present CCSNet, a machine learning-based binary classification framework designed to identify CCSN signals in observational strain data by distinguishing them from glitches. We trained ML models with different CCSN injection configurations using 31 three-dimensional self-consistent core-collapse supernova gravitational simulations. The variation in injection configurations includes the selection of the simulation template group, signal durations, and the number of detectors. After training, we test the CCSN sensitivity under different types of background regarding the existence of glitch signals. We assess the sensitivity of the model when 50% of injected signals were recovered with a 95% glitch rejection rate. Compared to the background without glitch signals, our model preserves approximately 92% of the signal-to-noise ratio (SNR) sensitivity when glitch signals overlap with CCSN signals. Moreover, the glitch mitigation behavior for CCSN detection can be extended to single-detector data, where approximately 75% of the SNR sensitivity is preserved compared to the dual-detector setup. These results demonstrate that CCSNet can be used to search for CCSN signals when the detector is not in an ideal situation for traditional detection methods.",
+      "external_ids": [
+        "arxiv:2611.41895"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41893",
+      "arxiv_version": "v1",
+      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "authors": [
+        "Guy Levy",
+        "Dana Cohen-Bar",
+        "Dor Verbin",
+        "Or Patashnik",
+        "Daniel Cohen-Or"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41893",
+      "abstract": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global optimization problem. Per-scene optimization techniques typically address this through heuristics for initialization, densification, and pruning. In feed-forward reconstruction, where these heuristics are difficult to apply, primitive allocation often relies on pixel-aligned prediction or decoders with learned queries that have fixed budgets. We introduce FlowSplat, a feed-forward scene reconstruction model that learns to predict a global primitive allocation by modeling a scene-conditioned continuous distribution over 3D space. We represent this distribution using normalizing flows, trained end-to-end from rendering losses without direct 3D supervision. By sampling primitive positions from a continuous distribution, FlowSplat decouples the primitive count from the model architecture, allowing a single model to operate across a wide range of inference-time sampling budgets. FlowSplat achieves state-of-the-art reconstruction quality with fewer primitives than prior methods, and further improves with larger primitive counts at inference time, without additional training.",
+      "external_ids": [
+        "arxiv:2611.41893"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41881",
+      "arxiv_version": "v1",
+      "title": "Semiparametric causal mediation analysis with high-dimensional mediators: A sparse single-index model approach",
+      "authors": [
+        "Yi Zhao",
+        "Siyuan Ping",
+        "Wanzhu Tu",
+        "Fan Li"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41881",
+      "abstract": "Causal mediation analysis has been widely used in biomedical research to understand underlying mechanisms. With multiple candidate mediators, identification of the causal effect and related mediators becomes challenging. In this study, a semiparametric causal mediation framework is proposed for studies with multiple candidate mediators. A single-index model with a smooth link is considered in the outcome model to study the nonlinear joint mediation effect. Causal identification assumptions are discussed under the proposed framework. Multiply robust estimators are introduced for both full-ratio and fixed-index mediation scores. Sparsity in the mediator index is imposed that enables mediator selection and better interpretation. An index-score augmented procedure is introduced for inference. Asymptotic properties of the proposed estimators are discussed. Simulation studies demonstrate the performance of the proposed framework. We apply the method to the Anti-Amyloid Treatment in Asymptomatic Alzheimer's Disease (A4) study, a randomized trial in preclinical Alzheimer's disease. Because the hypothesized therapeutic pathway runs through neurodegeneration as a whole rather than through any single brain region, we target the joint mediation effect through regional MRI volume changes. The estimated mediation effect of brain atrophy on cognitive decline is not statistically significant, but the brain regions identified are consistent with existing knowledge.",
+      "external_ids": [
+        "arxiv:2611.41881"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41876",
+      "arxiv_version": "v1",
+      "title": "Discrete event-chain Monte Carlo algorithm",
+      "authors": [
+        "Hidemaro Suwa"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41876",
+      "abstract": "Event-chain Monte Carlo methods keep an active variable and a direction of motion across successive updates, but their constructions for particles and continuous spins rely on infinitesimal moves. We construct an event-chain algorithm for interacting discrete variables. The active variable changes by one step along an ordered set of states, activity is handed to a neighbor at a rate set by a prescribed bond current, and the direction reverses only to absorb the remaining rate imbalance, the residual. All rates follow from single-site conditional probabilities, and centering the bond current over the conditional law minimizes the mean reversal rate. Cumulative matching of residuals of opposite sign along a site order further turns reversals into longer-range handoffs. We compare the integrated autocorrelation time of the longest-wavelength structure factor with those of Metropolis, heat bath, irreversible Metropolized Gibbs, and Suwa-Todo samplers. The event chain lowers the size exponent of this time from about 2 to 0.503 +/- 0.016 in the one-dimensional discrete Gaussian (DG) model, where the direction never reverses, and to approximately 1.5 in the cubic-lattice six-state clock model. In the cubic-lattice DG model the time stays below half an event sweep and does not grow with system size, whereas those of the random-site samplers grow with exponents of 1.6-2.0. Where the exponent is unchanged, the event chain shortens the time measured in elementary events and raises the number of effective samples per core-second by factors of 43-89 and 58-72 near the roughening transition of the square-lattice DG model, 5.2-11 and 2.4-3.6 in the square-lattice clock model, 11-25 and 3.5-5.2 at the square-lattice Ising critical point, and 3.2-5.7 and 1.3-2.1 at the three-state Potts critical point.",
+      "external_ids": [
+        "arxiv:2611.41876"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41908",
+      "arxiv_version": "v1",
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "authors": [
+        "Xueyi Liu",
+        "Haozhe Cui",
+        "Xizhe Feng",
+        "He Wang",
+        "Li Yi"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41908",
+      "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\\geq 90\\%$, nine $\\geq 96\\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268π$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of challenging, dynamic, contact-sensitive dexterous skills. Website: https://robopser.pages.dev/",
+      "external_ids": [
+        "arxiv:2611.41908"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41886",
+      "arxiv_version": "v1",
+      "title": "How Many Structure Functions Characterize Heavy-Quark Fragmentation in the Transverse Plane?",
+      "authors": [
+        "Rebecca von Kuk",
+        "Kyle Lee",
+        "Johannes K. L. Michel",
+        "Zhiquan Sun"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41886",
+      "abstract": "We extend the spin density matrix formalism developed in arXiv:2305.15461 to study the transverse-momentum-dependent (TMD) fragmentation functions (FFs) of polarized heavy hadrons. Heavy-quark spin symmetry allows us to express all leading-power TMD FFs of a heavy-hadron spin multiplet, with the light constituents carrying total angular momentum $s_\\ell$, in terms of the light spin-density matrix $ρ_{\\ell}$. Constraining $ρ_{\\ell}$ by hermiticity, parity, and rotational covariance, we find that only $\\lceil (2s_\\ell + 1)^2/2 \\rceil$ independent structure functions remain, yielding relations between the TMD FFs of heavy hadrons within the same multiplet. The remaining dynamical information offers powerful new probes of the quantum state prepared by hadronization in the presence of the heavy quark, i.e., a static color source. The formalism we develop to deal with arbitrary $s_\\ell$ is of general interest in spin physics. Our analysis opens the door to a variety of exciting, in-depth experimental studies of hadronization at existing $B$ factories and the future Electron-Ion Collider.",
+      "external_ids": [
+        "arxiv:2611.41886"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41871",
+      "arxiv_version": "v1",
+      "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+      "authors": [
+        "Tobias Möltner",
+        "Peter Manzl",
+        "Sebastian Weyrer",
+        "Michael Pieber"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41871",
+      "abstract": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch conveys the same mechanical system compactly. This study investigates whether Vision Language Models (VLMs) can generate physically correct multibody simulation code directly from sketches of mechanical models. In an automated closed-loop benchmark, 23 parameterized mechanical models are rendered as annotated sketches, and every generated simulation model is verified against ground truth by executability, graph isomorphism, and parameter and trajectory agreement. Across 12 open-weight VLMs, a two-stage pipeline that first extracts a code-agnostic intermediate representation of the sketched mechanical model doubles the success rate of simulation code generation compared to direct code generation by the VLM (48.0% vs. 23.9%). With code generation held fixed by a single coder LLM, so that only perception varies, replacing the textual description with a sketch lowers success from 94.8% to 48.0%, and to 78.2% when the textual description accompanies the sketch. An ablation attributes the gain to pre-selecting the element types shown in the sketch. Error classification and robustness tests to scaling and rotation locate the remaining failures in reading the drawing rather than in code generation. The pipeline transfers to hand-drawn sketches. Turning an engineer's sketch directly into a verified dynamic simulation opens a route to automating model creation in computational mechanics.",
+      "external_ids": [
+        "arxiv:2611.41871"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41868",
+      "arxiv_version": "v1",
+      "title": "Joint User Association and Beamforming in Multicast MmWave MIMO Networks: An RL-Based Approach",
+      "authors": [
+        "Songling Zhang",
+        "Nuocheng Yang",
+        "Zhaohui Yang",
+        "Danpu Liu",
+        "Zhilong Zhang",
+        "Zhaoyang Zhang"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41868",
+      "abstract": "In this paper, the problem of maximizing the sum rate of multicast groups in a multi-base station (BS) cooperative millimeter wave (mmWave) multicast communication system is studied. In the considered model, due to the real-time mobility of users, the users being served by a given BS and the hybrid beamforming matrices of BSs and users are dynamic. Multiple BSs must cooperate to serve dynamic requests of multiple mobile users. This problem is posed as an optimization framework whose goal is to maximize the sum rate of all multicast groups by jointly optimizing the number of users served by the BSs and the hybrid beamforming matrices of both BSs and users. Since the hybrid beamforming matrices of both BSs and users can be obtained for given BS-user associations and channel conditions using the block diagonalization (BD) and fast optimization (FO) algorithms, the original sum-rate maximization problem can be reduced to a BS-user association optimization problem under the adopted beamforming design. To solve the resulting problem, we develop a value decomposition based reinforcement learning (VD-RL) algorithm. Simulation results show that the proposed algorithm achieves up to a 50% improvement in the sum rate of all multicast groups compared with the IDRL-BDFO scheme at a transmit power of 50 dBm.",
+      "external_ids": [
+        "arxiv:2611.41868"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41846",
+      "arxiv_version": "v1",
+      "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+      "authors": [
+        "Zekai Li",
+        "Jiayi Yu",
+        "Jinlu Zhang",
+        "Leyao Wei",
+        "Xinze Liu",
+        "Zekun Qi",
+        "Yuxuan Wan",
+        "Luyang Niu",
+        "Sikai Liang",
+        "Ruixi Yu",
+        "Xuchuan Chen",
+        "Zhuo Cao",
+        "Dairu Liu",
+        "Yintianrun Zhang",
+        "YingSheng Zhang",
+        "He Wang",
+        "Yizhou Wang",
+        "Li Yi"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41846",
+      "abstract": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained, and training them for each task is still human engineering. We present Harness$^2$, in which a coding agent takes over this engineering. In simulation, the agent builds the harness that a VLM deploys: it trains a visuomotor skill for each stage of the task that the VLM cannot control, and a visual localizer for each stage that it cannot perceive precisely. The skills learn from experts trained with reinforcement learning, and the agent is used off the shelf with a method note that is the same for every task. On eight fine-grained RoboDojo tasks, Harness$^2$ raises average success to 69.0% from 38.5% for the best previous performance per task; on a real dual-arm robot, without real-robot demonstrations, it outperforms a VLA trained on 100 real demonstrations per task on both insertion tasks.",
+      "external_ids": [
+        "arxiv:2611.41846"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41803",
+      "arxiv_version": "v1",
+      "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
+      "authors": [
+        "Hang Ye",
+        "Yuan Xu",
+        "Baiting Zhan",
+        "Jinlu Zhang",
+        "Tianshu Wu",
+        "Qin Xu",
+        "Hao Dong",
+        "Yizhou Wang"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41803",
+      "abstract": "Videos offer a scalable source of whole-body human-object interactions, yet visually coherent trajectories recovered from them do not guarantee successful physical execution. This gap is especially acute for articulated objects, where a humanoid must sustain contact with the correct moving link and coordinate its whole body to drive the passive joint. We present Art2Sim, a complete video-to-physics pipeline that turns monocular interaction videos paired with articulated assets into physically executable humanoid skills. Contact-Aware Articulated Reconstruction tracks the articulation at the trajectory level and aligns the arm and hand with the moving link using vision-language contact cues and a grasp prior on the link surface. It recovers more accurate hand-link contact and smoother motion than prior articulated HOI reconstruction methods, while optimizing nearly 10 times faster on generated videos. Articulation-Guided Physics Refinement then learns a residual policy on top of a frozen pretrained whole-body tracker, allowing each per-asset policy to focus on contact and actuation across diverse trajectories of that object. Fine-grained contact and phase-grounded progress rewards keep the fingers on the moving link and pace the passive joint along the reference. On real videos, Art2Sim improves execution success from 38.6% for the strongest physics-based HOI baseline to 68.1%, while also leading on generated videos and motion-captured references. Moreover, under the same physics refiner, our reconstructions consistently outperform those of the strongest reconstruction baseline. Preliminary experiments on policy distillation and humanoid-robot retargeting suggest potential for downstream embodied applications.",
+      "external_ids": [
+        "arxiv:2611.41803"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41788",
+      "arxiv_version": "v1",
+      "title": "Reverse isoperimetric problem for the center of mass of $λ$-convex arcs in $\\mathbb{R}^2$",
+      "authors": [
+        "Sergi Ivars Galiana"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41788",
+      "abstract": "This paper focuses on the study of a reverse isoperimetric problem, regarding the minimization of the height of the center of mass of planar curves with constant linear mass density and uniform lower bound of $λ$ on their curvatures. We consider several geometric restrictions on the curves and on their curvature, such as imposing $λ$-convexity, which constitutes a usual restriction for other reverse isoperimetric problems. We refer to such curves as '$λ$-convex standing arcs' which we assume to be placed in the upper half-plane, with endpoints on the horizontal axis. We obtain two results for the minimizer of the height of the center of mass among $λ$-convex arcs of a fixed length depending on the restrictions on the position of the endpoints. We show that if the contact angles at the endpoints are bounded above by $π/2$, then the minimizer is a circular arc of curvature $λ$. Without the angle restriction, the minimizer is a $λ$-convex lens, i.e., a closed curve composed of two equal circular arcs of curvature $λ$.",
+      "external_ids": [
+        "arxiv:2611.41788"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41857",
+      "arxiv_version": "v1",
+      "title": "Distribution-Aligned M-Estimation",
+      "authors": [
+        "Yanqin Fan",
+        "Ruixuan Liu",
+        "Carlos A. Manzanares",
+        "Hyeonseok Park"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41857",
+      "abstract": "We propose a distribution-aligned approach to M-estimation when externally generated surrogates are available. Our method provides a unified view of prediction-powered inference (PPI) and agentic economic modeling (AEM) through a common object: the conditional distribution of the true outcome given covariates and the surrogate. This perspective also connects our setting to the classical literature on missing data and measurement error with validation data. Using labeled observations, we estimate this conditional distribution and then impute missing outcomes in unlabeled data by integrating the original loss with respect to the fitted conditional distribution. This plug-in distributional alignment (DA) preserves the convex structure of the original loss and attains the same efficiency as the current benchmark in PPI. The asymptotic representation of DA relies on the standard no-bias condition in semiparametric econometrics. When this condition may fail, we introduce a debiased distribution-aligned estimator (DDA) that is suitable when the conditional distribution is learned using deep neural networks. We establish asymptotic theory and introduce a multiplier bootstrap procedure for inference. Simulations support our theory.",
+      "external_ids": [
+        "arxiv:2611.41857"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41877",
+      "arxiv_version": "v1",
+      "title": "Finite-Order Independence: Stability, Lifting, and Strong Convergence",
+      "authors": [
+        "Ethan Davis"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41877",
+      "abstract": "We study when two subalgebras of a tracial von Neumann algebra that are nearly $n$-independent in Popa's sense can be perturbed to be $n$-independent. For finite-dimensional subalgebras of a II$_1$ factor without small minimal projections, a small unitary conjugation of one suffices, with a power-law bound uniform in the factor. Hence, in ultraproducts of II$_1$ factors over countably cofinal ultrafilters, separable hyperfinite $n$-independent subalgebras lift to finite-dimensional ones, $n$-independent at every coordinate. Houdayer and Ioana asked whether unitaries generating orthogonal, i.e., $1$-independent, subalgebras of an ultrapower lift to unitaries that do so at every coordinate. We show that the answer is yes for II$_1$ factors and no in general. Hence orthogonality can replace $2$-independence in their theorem on commuting Haar unitaries in ultrapowers of a non-Gamma factor. For fixed $n$, we show that free unitaries in an ultrapower of any tracial von Neumann algebra lift to unitaries generating $n$-independent algebras at every coordinate, a result obtained independently by Patchell and Shiner. For strongly convergent matrix models with free limits, under a dimension condition, conjugation by unitaries tending to $1$ in norm makes the joint moments those of a free product through degrees tending to infinity, of optimal order $\\log N$ for independent GUE matrices. We obtain irreducible representations of free groups in $U(N)$ converging strongly to the regular representation, following Collins and Male, but with trace zero on nontrivial words of length $\\le c\\log N$. We construct Gaussian matrices converging strongly to finite mixed $q$-Gaussian families for all parameters in $(-1,1)$. Hence these families generate MF $C^*$-algebras, with Ext not a group for $q$-Gaussian families with at least two generators, extending the range $|q|<\\sqrt2-1$ treated by Caspers and Chen.",
+      "external_ids": [
+        "arxiv:2611.41877"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "ray tracing global illumination",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2611.41799",
+      "arxiv_version": "v1",
+      "title": "On the Lattice $φ^4$ Model: Lieb-Robinson Bounds and Digital Quantum Simulation",
+      "authors": [
+        "Marius Lemm",
+        "Oliver Siebert"
+      ],
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41799",
+      "abstract": "The lattice $φ^4$ model is a paradigmatic lattice boson model. Jordan-Lee-Preskill and Tong-Albert-McClean-Preskill-Su have proposed it as a natural candidate for using digital quantum simulation to understand quantum field theories. They also identified that a key mathematical obstacle for analyzing the lattice $φ^4$ model is that, due to the infinite dimensionality of the local on-site Hilbert space, the standard Lieb-Robinson bounds are no longer available. Here, we overcome this obstacle by proving a Lieb-Robinson bound that holds uniformly among all initial states of bounded on-site energy. As an application of our method, we present an improved digital quantum simulation of the lattice $φ^4$ model whose error bound only depends on the local, not the global energy. Our proof is inspired by recent progress on Lieb-Robinson bounds for Bose-Hubbard Hamiltonians, but the structural differences of the $φ^4$ model pose new challenges as was already pointed out by Tong-Albert-McClean-Preskill-Su.",
+      "external_ids": [
+        "arxiv:2611.41799"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-02T01:01:25+08:00",
+      "last_seen_at": "2026-12-02T01:01:25+08:00"
+    }
+  ]
+}
