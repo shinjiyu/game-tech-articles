@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-03",
+  "run": {
+    "at": "2026-12-03T06:23:37+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 112,
+    "merged": 35,
+    "new": 17
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02450",
+      "arxiv_version": "v1",
+      "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
+      "authors": [
+        "Maksat Kengeskanov",
+        "Nina Konovalova",
+        "Ramazan Fazylov",
+        "Fabio Pizzati",
+        "Ivan Laptev"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02450",
+      "abstract": "Animation of human characters and control of humanoid robots both require generative models of interaction. Generated interactions should adhere to input instructions, scene context, social norms and physical plausibility. While recent work has made great progress in human motion generation, generation of interactions remains agnostic to scene context and person-specific instructions. To address this problem, we introduce RoCoCo, a model that jointly generates video and 3D motion for two interacting humans from an image and a caption. Individual prompts specify which human performs each action, while joint processing allows both motions and the video to inform each other. We further improve physical plausibility through post-training based on body contacts and penetration, and reduce motion jitter through smoothing during denoising. Experiments on Inter-X and unseen interactions show improved text alignment and motion quality over motion-only methods and two-stage baselines. Our approach also improves video consistency over the base video model and assigns actions to the intended humans more reliably. We will release code and models.",
+      "external_ids": [
+        "arxiv:2612.02450"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02443",
+      "arxiv_version": "v1",
+      "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
+      "authors": [
+        "Nathalie Claire Chang",
+        "Yehonathan Litman",
+        "Xiaoxuan Ma",
+        "Nicolás Ugrinovic",
+        "Fernando De la Torre",
+        "Kris Kitani",
+        "Shubham Tulsiani"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02443",
+      "abstract": "We present 4DAnything, a feed-forward generative model that reconstructs complete 4D object geometry, appearance, deformation, and camera-space transformation from casually captured monocular videos. While optimization-based methods can reconstruct dynamic objects from real-world videos, they require costly per-sequence optimization; conversely, feed-forward alternatives enable efficient inference, but learn only from synthetic 4D assets and do not recover the object's camera-space motion, limiting their robustness on real videos. To bridge this gap, 4DAnything adapts a pretrained single-image 3D generative model to video by introducing cross-frame information sharing during generation and decoding to reason about the complete object and its motion, and extends data-driven training to real-world videos reconstructed offline by test-time optimization. First, we preserve the pretrained 3D prior knowledge and reuse the model's self-attention to attend across frames, so that per-frame shape, appearance, and camera-space transformation stay coherent over time and regions visible in one frame inform those occluded in others. Second, the pretrained decoder is adapted to aggregate per-frame latents into a single set of canonical Gaussians and deformations, producing one consistent object with geometry and appearance correspondence across the video. Finally, to learn from diverse real-world data, we run test-time optimization offline to obtain large scale 4D pseudo-ground truth from videos in-the-wild, and use online direct preference optimization to score 4DAnything's own samples, reducing errors inherited from the pseudo-ground truth. Our method demonstrates state-of-the-art reconstruction performance on diverse sequences with complex motion, occlusions, and scene clutter, outperforming prior work on both synthetic and in-the-wild benchmarks. We will publicly release our code, model and data.",
+      "external_ids": [
+        "arxiv:2612.02443"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02444",
+      "arxiv_version": "v1",
+      "title": "What if ...? Interventional Resimulation of Physical Interactions from Video",
+      "authors": [
+        "Rui Zhang",
+        "Yuming Li",
+        "Yingbang Zang",
+        "Runwu Shi",
+        "Jiahang Cao",
+        "Mu Nan",
+        "Weijian Mai",
+        "Dafei Qin",
+        "Taku Komura",
+        "Andrew F. Luo"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02444",
+      "abstract": "Humans can mentally rewind a physical scene to envision altered outcomes or new viewpoints. Yet existing controllable video models typically steer motion from a static frame or with 2D cues that leave ongoing momentum ambiguous, while physics-based pipelines rely on test-time 3D reconstruction or external simulators. We study physical scene resimulation from video through an end-to-end approach that generates alternative physical outcomes and novel views directly in the video domain. Since real-world ground truth for alternative futures cannot be recorded, we construct a synthetic dataset of video tetrads pairing each dynamic multi-object scene across four settings: the original rollout, a random-time 3D force perturbation, the prior removal of an interacting object, and synchronized novel viewpoints. With this supervision, we propose a framework that couples observed-clip conditioning with explicit control for 3D force intervention and counterfactual object removal, while encoding relative camera poses to re-render full dynamic scenes from new camera views. Extensive benchmarks and human studies demonstrate clear improvements in physical accuracy, counterfactual consistency, and cross-view dynamics, alongside zero-shot generalization to real-world videos. Together, these capabilities provide a video-based interface for exploring alternative outcomes and views of an observed physical scene.",
+      "external_ids": [
+        "arxiv:2612.02444"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02418",
+      "arxiv_version": "v1",
+      "title": "The Kelpie groupfinder: Algorithm and application to GAMA",
+      "authors": [
+        "Sam Philipsborn",
+        "Jon Loveday",
+        "Trystan S. Lambert",
+        "Aaron S. G. Robotham",
+        "Elmo Tempel",
+        "Claudia del P. Lagos"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02418",
+      "abstract": "The accurate identification of galaxy groups is essential for studies of galaxy environments and individual dark matter halos. In this paper, we present ``Kelpie'', a new galaxy group finding algorithm. Kelpie is a halo-finder based method, but by using fixed, empirically motivated assumptions on the stellar-to-halo mass relation (SHMR), we generate dynamical per-galaxy links that align with finders in the Friends-of-Friends (FoF) family. This hybrid method allows a unified tuning method with the FoF group finder ``Nessie'', furthering like-for-like performance comparisons on mock galaxy catalogues derived from the Shark semi-analytic model and IllustrisTNG simulation over the redshift range of $z < 0.3$. We find overall improvements of $\\sim$15\\% in completeness and $\\sim$10\\% in purity for Kelpie's group catalogues over Nessie's, with the gains largest at low multiplicity, where Kelpie groups are as reliable as Nessie groups containing one to two additional members. We also show that Kelpie is moderately insensitive to the specific SHMR assumed, as well as typical errors in stellar masses. We apply both group finders to the GAMA survey, finding consistent performance with application to mock catalogues. Finally we compare the Shark and GAMA group catalogues, with both Kelpie and Nessie showing a minor deficit of groups with halo masses $\\sim10^{13}M_{\\odot}h^{-1}$ in Shark, while only Kelpie suggests a slight overabundance of groups in Shark with halo masses $\\gtrsim 10^{14.5}M_{\\odot}h^{-1}$.",
+      "external_ids": [
+        "arxiv:2612.02418"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02403",
+      "arxiv_version": "v1",
+      "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+      "authors": [
+        "Jinfa Huang",
+        "Yusheng Xie",
+        "Yipeng Gao",
+        "Junzhe Sun",
+        "Tianyi Xiong",
+        "Chenxi Liu",
+        "Tan Wang",
+        "Quanzeng You",
+        "Mubarak Shah",
+        "Ali Thabet",
+        "Jiebo Luo"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02403",
+      "abstract": "Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motion, they struggle to model complex physical interactions and their underlying causal dependencies. To address this deficiency, we propose DominoPlanner, a framework that learns to compose code tools into physically grounded, executable plans, explicitly computing interactions and coordinating dependent events prior to video synthesis. To turn these symbolic plans into reliable generator inputs, we introduce PhyHarness to execute each plan and verify it against event specifications. It then routes the resulting numerical, structural, and appearance controls into frozen video generators across diverse conditioning modes. Training a planner to produce the verifiable plans requires supervision over tool execution. Therefore, we curate DominoPlanner-100K, a dataset of verified code tool trajectories and routing decisions. With it, we employ supervised finetuning to bootstrap tool composition and reinforcement learning to further refine decisions via solver feedback and selective video rollouts. Extensive experiments on PhyGenBench, VideoPhy-2, and the VBench-2.0 physics suite demonstrate consistent improvements across diverse general video generation backbones. To further evaluate cascading causal interactions beyond single events, we propose DominoChainBench, a benchmark of multistage event chains on which our method achieves substantial gains in causal consistency. In essence, physical reasoning becomes a policy over executable controls, shifting causal dynamics from implicit pixel prediction to verifiable code execution.",
+      "external_ids": [
+        "arxiv:2612.02403"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02389",
+      "arxiv_version": "v1",
+      "title": "Donut-Drift Stabilization: A Benchmark in Nonlinear Control of High-Sideslip Driving",
+      "authors": [
+        "Miroslav Krstic"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02389",
+      "abstract": "Drifting, in which the rear tires of a car slide and the car travels at a large sideslip angle, has been controlled in experiments by linear feedback, by nested loops and by predictive control, but no feedback design comes with a Lyapunov function that covers the position of the car together with its velocities. We give such a design for the donut, the steady drift around a circle, with the throttle and the steering as the only inputs. The drifting car has a structure that admits backstepping in polar coordinates about the center of the donut. The paper's basic idea is to introduce, as the system's output, the quantity that we call the donut center error: the vector from the donut's center to the center of the circle that has the donut's radius, passes through the midpoint of the car's rear axle, and has, at that midpoint, a tangent that makes an angle with the car's heading equal to the donut's sideslip angle. The throttle input has two competing effects on the car, as the drive force and through the lateral friction that it leaves to the sliding rear tires. We resolve this dual role by transforming the lateral velocity into stable zero dynamics. Our control law stabilizes the donut with a strict Lyapunov function of all five states. In simulations from a difficult start, in which the car drifts around the donut the wrong way, an LQR used for comparison fails, whereas backstepping with state-dependent gains and nonlinear MPC (NMPC) complete convergence to the donut motion in the same amount of time. However, in the computation time that the NMPC with a general-purpose solver spends to arrive at the donut, the backstepping control law completes the computation for $2200$ laps of the donut.",
+      "external_ids": [
+        "arxiv:2612.02389"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02373",
+      "arxiv_version": "v1",
+      "title": "Cognitive Map as Reference Path Measure: The Hippocampus as a Schrödinger Bridge Sampler",
+      "authors": [
+        "Yuhang He",
+        "Chenyu Wu",
+        "Boyu Pan",
+        "Xiao Zhang",
+        "Dingzhou Cai",
+        "Fang Fang",
+        "Si Wu"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02373",
+      "abstract": "A cognitive map enables animals to recall past journeys, plan future routes, and imagine unexperienced paths. How a single neural circuit generates such diverse sequential experiences from learned knowledge remains a fundamental open question. We propose that a cognitive map defines a reference path measure, a probability distribution over sequence spaces, and that the hippocampus constructs goal-directed episodes by solving a Schrödinger bridge problem under endpoint constraints. In this framework, present cues and terminal evidence modulate sequence generation through a continuation field that evaluates path reachability to target outcomes. We demonstrate that this computation is naturally realized by hippocampal circuit dynamics: recurrent relaxation computes the continuation field, dendritic gain modulates assembly transitions, and inhibitory competition governs event completion. Furthermore, offline replay supplies internal endpoint expectations, enabling contrastive calibration of boundary representations against waking experience. Across network simulations and large-scale hippocampal electrophysiological recordings (HC-3, HC-11, and DANDI 000978), our model recovers exact path laws, reveals reusable temporal structure, accurately predicts complete-event trajectories and durations under boundary conditioning, and accounts for experience-dependent shifts in sleep replay. This work unifies attractor dynamics with conditional generative modeling, providing a shared computational foundation for memory retrieval, prospective planning, and offline consolidation.",
+      "external_ids": [
+        "arxiv:2612.02373"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02341",
+      "arxiv_version": "v1",
+      "title": "The merger mass ratio shapes the local radial velocity distributions of accreted stars and dark matter",
+      "authors": [
+        "Hai Zhu",
+        "Juntai Shen"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02341",
+      "abstract": "Tracing the local dark matter (DM) velocity distribution with accreted stars has been widely explored in numerical simulations and applied to observations. Using 693 N-body simulations of Gaia-Enceladus-Sausage (GES)-like mergers, we identify an important limitation of this approach: the radial velocity distributions $f(v_r)$ of accreted stars and DM in the solar-circle annulus ($r\\in[6,10] \\mathrm{kpc}, |z|\\leq2 \\mathrm{kpc}$) can differ qualitatively, depending strongly on the satellite-to-host galaxy mass ratio ($m/M$). (1) For $m/M\\gtrsim1$, both components are unimodal and approximately Gaussian. (2) For $1/6\\lesssim m/M\\lesssim1/2$, more than half of the simulations yield unimodal $f(v_r^{\\ast})$ but bimodal $f(v_r^{\\mathrm{dm}})$. (3) For $m/M\\lesssim1/8$, both are bimodal. Through analytical arguments and test-particle simulations, we attribute the bias and the mass-ratio dependence to two effects: more massive satellites phase-mix faster owing to their larger velocity dispersions, while dynamical friction drags their debris toward low radial actions, more efficiently for the concentrated stellar disk than for the diffuse DM halo. The unimodal and bimodal signatures arise from a radial range cut through the chevron-shaped, wrapped phase-mixing sequences in the $(r,v_r)$ plane. We also find that neither boosting stellar particles nor applying a Gaussian convolution to $f(v_{r}^{\\ast})$ corrects the bias at intermediate $m/M$, and this limitation must be accounted for when tracing the local DM velocity distribution with stellar tracers. Because the observed GES stellar $f(v_r)$ is bimodal, our simulations set an upper mass-ratio limit of $m/M\\sim1/3$, and strongly favor $m/M\\lesssim1/8$, which produces bimodal $f(v_r^{\\ast})$.",
+      "external_ids": [
+        "arxiv:2612.02341"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02407",
+      "arxiv_version": "v1",
+      "title": "An emulator-based halo model for galaxy assembly bias",
+      "authors": [
+        "Keitaro Ishikawa",
+        "Satoshi Tanaka",
+        "Yosuke Kobayashi",
+        "Hironao Miyatake",
+        "Takahiro Nishimichi"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02407",
+      "abstract": "Galaxy assembly bias, the dependence of the galaxy-halo connection on halo properties other than mass, is a potential systematic in cosmological analyses of galaxy clustering, yet halo models built on emulators of $N$-body simulations usually describe both halo clustering and galaxy occupation as functions of mass alone. Using the Dark Quest II simulations, we emulate the halo power spectrum in real and redshift space as a function of mass and concentration, at a single cosmology. On this emulator we build a halo model of the galaxy power spectrum in which centrals are reordered by concentration at fixed mass, with the mean occupation unchanged and the strength of the assembly bias set by one parameter, $σ_{ab}$. We fit the monopole, quadrupole and number density of mocks built on the same halos with a known $σ_{ab}$. Ignoring the assembly bias leaves the fit good and the Alcock-Paczynski (AP) parameters unbiased, but shifts the halo occupation distribution (HOD) parameters by up to $27σ$. With the total number density, $σ_{ab}$ is not determined: a change in the HOD can mimic most of the signal. With number densities split by host mass, $k \\leq 0.5\\,h$/Mpc and fixed AP parameters, we obtain $σ_{ab} = 0.103 \\pm 0.005$ (input 0.10) and every HOD parameter within $0.7σ$ of its input. Smaller scales bias $σ_{ab}$ through the accuracy of the model rather than the data, and freeing the AP parameters breaks the recovery. In a survey-like volume, again with $k \\leq 0.5\\,h$/Mpc, the assembly bias is not detected, but including it in the model still returns every parameter within $1.5σ$ of its input at the maximum of the posterior without deteriorating the precision of the AP parameters. Measuring this assembly bias requires both a constraint on the HOD that is blind to it and a model accurate to the level of the data.",
+      "external_ids": [
+        "arxiv:2612.02407"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02384",
+      "arxiv_version": "v1",
+      "title": "Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization",
+      "authors": [
+        "Tsung-Han Tsai",
+        "Xuanyu Zhou",
+        "Qingxiao Wang",
+        "Luke Suter",
+        "Chenyu Wang",
+        "Aaron Hardy",
+        "Tien Khee Ng",
+        "Yang Liu",
+        "Michael Eller",
+        "Stephanie Liu",
+        "Connor S. Bailey",
+        "Chunbo Zhang",
+        "Matthias Muehle",
+        "Jung-Hun Seo",
+        "Boon S. Ooi",
+        "Katherine Fountaine",
+        "Vincent Gambin",
+        "Zhenqiang Ma"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02384",
+      "abstract": "Diamond has attracted significant attention for high-performance electronic devices owing to its exceptional electrical and thermal properties. However, integrating diamond with other wide-bandgap semiconductors remains challenging due to lattice and thermal-expansion mismatches. Although diamond/GaN p-n diodes have previously been demonstrated through semiconductor grafting using an ultrathin Al2O3 interfacial layer, their performance was limited by significant elemental interdiffusion at the heterointerface and high on-resistance associated with a non-optimized p-type contact, accompanied by relatively low forward current density and pronounced J-V hysteresis. Here, we demonstrate enhanced diamond/GaN p-n diode performance through interfacial engineering using an ultrathin Al2O3/SiNx bilayer and a reduced bonding thermal budget. Compared with our previous work, the fabricated diodes exhibit a higher (22 times) rectification ratio, increased (29 times) forward current density, reduced (40 times) specific on-resistance, and negligible J-V hysteresis. Structural characterization further reveals a more clearly defined diamond/GaN interface with reduced elemental interdiffusion. These results demonstrate the importance of interfacial engineering for improving the performance of grafted diamond/GaN heterojunction devices.",
+      "external_ids": [
+        "arxiv:2612.02384"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02329",
+      "arxiv_version": "v1",
+      "title": "PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation",
+      "authors": [
+        "Binzhu Xie",
+        "Sicheng Zhang",
+        "Hao Xu",
+        "Donghao Zhou",
+        "Muzammal Naseer",
+        "Pheng-Ann Heng",
+        "Shi Qiu"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02329",
+      "abstract": "Video generation models synthesize visually plausible hand--object interactions, yet visual plausibility does not imply physical validity. How an object is manipulated by a hand depends on both the object's physical properties and the way the hand interacts with it. The same hand action can produce different object responses under different physical conditions. % The challenge is therefore to generate hand actions and object responses that are consistent with each other and with the specified physical conditions. We propose PhysGenHOI, a framework that generates hand--object interaction videos aligned with the physical condition. Specifically, we introduce explicit physical reasoning to generate a physics program and verify it in simulation. In addition, we retrieve a hand motion according to the interaction type and fit it to the object, ensuring the coordination between the hand action and the simulated response. The simulated object response and fitted hand motion together form PhysState, which conditions a pretrained video model. Moreover, we apply a dedicated physics-reward optimization to encourage the generated hand and object motions to follow PhysState while maintaining background consistency. Experiments on 300 configurations spanning physical quantities of mass, mass distribution, friction, restitution, torque, and fragility show improved physical consistency and visual realism over state-of-the-art baselines. PhysGenHOI also generates frame-aligned human--robot video pairs in a pick-and-place case, demonstrating potential use in scalable robot learning. Project page: https://binzhuxie.github.io/PhysGenHOI/",
+      "external_ids": [
+        "arxiv:2612.02329"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02437",
+      "arxiv_version": "v1",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "authors": [
+        "Caroline Choi",
+        "Neil Band",
+        "Nick Rui",
+        "Sandra Yang",
+        "Zeyneb Kaya",
+        "Ludwig Schmidt",
+        "Tengyu Ma"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02437",
+      "abstract": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions simulate outcomes with hard-coded rules, which limits their realism. Inspired by wargames, where human umpires judge how each decision plays out, we propose LLM umpires prompted by domain experts. This approach scales, because experts encode their knowledge once in a prompt instead of judging every decision, and it improves as LLMs do. We introduce LLM-as-Environment, a framework for building simulation environments that use LLM-predicted state changes, large and detailed state spaces, and open-ended action spaces. As a proof of concept, we use this framework to build FuzzyDecisionBench, which contains three environments: Career Planning, Startup Founding, and NFL Head Coach. We calibrate each environment on development data and validate it on held-out human and LLM ratings and historical data, providing initial evidence that LLM umpires can simulate fuzzy decisions. The strongest models close only $37.1$-$69.1\\%$ of the utility gap to an approximate oracle upper bound, and models tend to converge on similar conventional strategies even when higher-scoring ones exist in the environment. More broadly, environments like these could help predict the longer-term effects of decisions and train models where real outcomes are delayed and counterfactuals are not observed.",
+      "external_ids": [
+        "arxiv:2612.02437"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02428",
+      "arxiv_version": "v1",
+      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "authors": [
+        "Xinye Li",
+        "Liuzhou Zhang",
+        "Te Sun",
+        "Shipeng Luo",
+        "Lingshuai Lin",
+        "Yijie Jin",
+        "Zirui Lang",
+        "Guian Fang",
+        "Haoqin Hong",
+        "Xuyang Liu",
+        "Yuxuan Tian",
+        "Chaoran Feng",
+        "Yue Su",
+        "Enjun Du",
+        "Shihong Huang",
+        "Yuzhe Chen",
+        "Jiarui Chen",
+        "Jiaxin Fang",
+        "Kexu Cheng",
+        "Hanqing Wang",
+        "Xiangnan Wu",
+        "Jingwen Wu",
+        "Haojing Chen",
+        "Ye Huang",
+        "Zhenhao Zhang",
+        "Siyuan Li",
+        "Dengpeng Wu",
+        "Haodong Chen",
+        "Disen Lan",
+        "Yuanlei Wang",
+        "Tinghe Zhang",
+        "Wulin Xie",
+        "Shu Wu",
+        "Yan Huang",
+        "Yanbiao Ma",
+        "Shaofeng Zhang",
+        "Yuchao Gu",
+        "Kevin Qinghong Lin",
+        "Zhijie Deng",
+        "Fangqiang Ding",
+        "Linfeng Zhang",
+        "Wai Lam"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02428",
+      "abstract": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation, and the conditions under which this separation would fold back toward end-to-end generation.",
+      "external_ids": [
+        "arxiv:2612.02428"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02405",
+      "arxiv_version": "v1",
+      "title": "Gibbs-preserving covariant maps requiring large amounts of free energy",
+      "authors": [
+        "Rhea Alexander"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02405",
+      "abstract": "The difficulty of characterizing thermal operations motivates the study of simpler resource theories of thermodynamics based on the framework of Gibbs-preserving maps. However, recent work [\\textit{Phys.~Rev.~Lett.} \\textbf{134}, 170201 (2025), arXiv:2507.23760 (2025)] has shown that there exist Gibbs-preserving operations whose exact simulation with thermal operations can require an up-front investment of infinite coherence or free energy resources, revealing an unbounded resource cost hidden in their treatment as thermodynamically free processes. Gibbs-preserving \\textit{covariant} maps, on the other hand, can be implemented under thermal operations without the investment of coherence resources, and offer, by definition, a ``closer'' approximation to the set of thermal operations. Nevertheless, we find that for every integer $n\\ge 1$, finite real number $Ω\\ge 0$, and inverse temperature $0<β<\\infty$, there exists an $n$-qutrit Gibbs-preserving covariant operation whose exact simulation under thermal operations requires an investment of one-shot work $W \\sim (n β^{-1} \\ln 3 + Ω)$, where $Ω$ parameterizes the spectral width of the Hamiltonian---the difference between the largest and smallest energy eigenvalue. This free-energy cost corresponds to at least half of the free energy resources required to prepare the most athermal state of the thermodynamic system in question and can, in principle, be made arbitrarily large by engineering quantum systems with Hamiltonians with increasingly large spectral width.",
+      "external_ids": [
+        "arxiv:2612.02405"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02417",
+      "arxiv_version": "v1",
+      "title": "Reason2Relight: Relighting Gaussian Scenes with VLM Priors",
+      "authors": [
+        "Jonathan Schmidt",
+        "Simon Giebenhain",
+        "Matthias Niessner"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02417",
+      "abstract": "We introduce Reason2Relight, a method that converts any existing 3D Gaussian scene into a relightable representation by inferring materials through vision-language reasoning instead of inverse rendering. Recovering PBR materials from images is highly ambiguous. Inverse rendering requires accurate geometry, which real captures rarely provide, while current diffusion priors estimate roughness and metallicity inconsistently and with a systematic bias. Our key observation is that these two properties are largely semantic: they are approximately constant within an object part and follow from the surface's material and finish. We therefore segment rendered views of the scene into material parts and ask a pretrained vision-language model (VLM) to estimate their roughness and metallicity. With its world knowledge, the VLM is far more accurate than diffusion predictors. To obtain these parts, the VLM audits class-agnostic instance proposals and directs a promptable segmenter to split those that mix materials. We fuse the per-part estimates and diffusion-predicted albedo into per-Gaussian PBR attributes on the fixed geometry, without estimating the original scene illumination. Our method outperforms state-of-the-art inverse rendering approaches in material estimation and relighting across synthetic and real-world scenes, turning Gaussian reconstructions into high-quality relightable assets.",
+      "external_ids": [
+        "arxiv:2612.02417"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02381",
+      "arxiv_version": "v1",
+      "title": "Explainable Modeling of Picture Description Behavior with Vision-Language Alignment for Alzheimer's Detection",
+      "authors": [
+        "Lukas Mulzer",
+        "Tomás Arias-Vergara",
+        "Andreas Maier",
+        "Christian Bergler",
+        "Paula Andrea Pérez-Toro"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02381",
+      "abstract": "Alzheimer's disease (AD) is a growing global health burden, yet established diagnostic pathways, which combine cognitive testing, neuroimaging, and fluid biomarkers, remain invasive, costly, or of limited accessibility. Picture description speech offers a low-cost, non-invasive window onto early cognitive and linguistic change, but the high-performing models applied to it are typically opaque, limiting clinical interpretability. We investigate whether pragmatic and temporal-acoustic markers derived from \"Cookie Theft\" picture descriptions can support interpretable AD classification. Using the Pitt Corpus, we extracted features through sentence-image alignment with vision-language models, capturing which picture regions were described, whether each region was mentioned or omitted, the spatial trajectory of topic switches, and discretized speech-pacing markers derived from forced alignment. These features were classified with three transparent models at session and patient level. At the session level, the classifiers reached AUCs of up to 0.742; Patient-level aggregation further improved 29 of 30 metric-configuration pairs: the best patient-level configuration achieved an accuracy of 0.746, sensitivity of 0.762, specificity of 0.715, F1 score of 0.799, and AUC of 0.819. Adding discretized pacing features did not improve classification. Feature-importance analysis showed that picture-content markers dominate, followed by pause-based temporal-acoustic features. Description-process maps and CLIP sentence-image alignment evaluation further supported interpretation of individual and group-level patterns. Pragmatic and temporal-acoustic markers, combined with interpretable models and patient-level aggregation, enable transparent AD classification from picture-description speech; performance remains below that of black-box systems, but the most informative markers are directly interpretable.",
+      "external_ids": [
+        "arxiv:2612.02381"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.02353",
+      "arxiv_version": "v1",
+      "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations",
+      "authors": [
+        "Weichen Winston Yin",
+        "Jacob M. Taylor",
+        "Dirk R. Englund",
+        "Frank H. L. Koppens"
+      ],
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02353",
+      "abstract": "Formalisation in a proof assistant gives mathematics machine-checked rigour, and artificial intelligence (AI) now performs this autoformalisation at scale. Physics has seen far less of this progress, although it arguably has more to gain. A formal physics library would trace every result back to its foundations, expose the assumptions and approximations that informal derivations leave implicit, catch errors reliably, and give AI-generated physics a verifier that checks not only its mathematics but its consistency with physical principles. Autoformalising a physics library requires more than certifying the mathematical correctness of individual results, as in the recent autoformalisation of new proofs of mathematical conjectures. It must also ensure that the mathematics captures the physical meaning of the source text, distinguish between a physical concept and its mathematical representation, and support practical use cases. We present an agentic AI system that, given only the source text, a mathematical foundation and the postulates of quantum mechanics, autonomously plans, writes, reviews and repairs a Lean 4 library of finite-dimensional quantum mechanics, coordinating its agents through live knowledge graphs. As a proof of concept, we applied the system to the textbook of Nielsen & Chuang. Without human intervention in the content of any item, it formalised 505 of the 509 items within its scope and corrected 24 errors in the book. The same library then served as the foundation for formalising research results beyond the book, including three research papers and 28 landmark theorems. To our knowledge, this is the first fully autonomous, textbook-scale autoformalisation of a field of physics, and the first physics library with a formally enforced postulate layer separating physics from mathematics. The system could be applied to any field of physics with a core of formal postulates.",
+      "external_ids": [
+        "arxiv:2612.02353"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-03T06:23:37+08:00",
+      "last_seen_at": "2026-12-03T06:23:37+08:00"
+    }
+  ]
+}
