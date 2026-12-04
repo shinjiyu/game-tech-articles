@@ -1,0 +1,674 @@
+{
+  "date": "2026-12-04",
+  "run": {
+    "at": "2026-12-04T09:45:43+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 112,
+    "merged": 36,
+    "new": 17
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04358",
+      "arxiv_version": "v1",
+      "title": "SomaWAM: Learning How the Body Meets the World",
+      "authors": [
+        "Yinxi Wang",
+        "Yiming Zhang",
+        "Jiaming Liu",
+        "Hao Chen",
+        "Zeping Xi",
+        "Zean Xi",
+        "Yankai Shu",
+        "Peiyuan Zhi",
+        "Zihan Yang",
+        "Chenyang Gu",
+        "Sixiang Chen",
+        "Huajie Tan",
+        "Shanghang Zhang"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04358",
+      "abstract": "Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predicting future video and action, yet their egocentric representations only partially capture whole-body dynamics and leave body-environment relationships implicit. We introduce SomaWAM, a body-grounded WAM that extends joint video-action prediction with awareness of the robot's own actuation, enabling it to explicitly model its physical interactions with the environment to guide action generation. Specifically, we first augment video prediction with multi-view 2D skeletal maps that capture whole-body motion and encode joint torques through color. These compact, video-compatible representations expose body dynamics and contact-related actuation cues that are otherwise obscured from the egocentric view. Building on these representations, a coding expert abstracts body-part dynamics into structured, interpretable relation code. This code specifies the interacting body parts and environmental entities, their interaction types, and how these interactions evolve over time. We integrate these video, body representations, relation code, and actions within a unified Mixture-of-Transformers architecture to support coordinated whole-body loco-manipulation. SomaWAM achieves a 96.7% average success rate on SIMPLE benchmark, surpassing the strongest learned baseline and GPT-6 Astra with access to demonstrations by 21.5 and 12.1 percentage points, respectively. Across six real-world tasks on a Unitree G1 humanoid robot, SomaWAM outperforms the strongest baseline by 21.3 points in average progress score, demonstrating robust control. On the Carry Box task, it further demonstrates generalization across background and objects variations.",
+      "external_ids": [
+        "arxiv:2612.04358"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04360",
+      "arxiv_version": "v1",
+      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+      "authors": [
+        "Guian Fang",
+        "Hai Ci",
+        "Mike Zheng Shou"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04360",
+      "abstract": "Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference is delayed, whereas long horizons commit to outdated observations as the scene evolves. Existing chunking policies nevertheless fix the execution horizon during training, leaving one model unable to adapt as latency and scene speed change online. We present AnyH, a horizon-conditioned policy that turns the execution horizon into an explicit runtime command across the integer range $[2, H_{\\max}]$, including off-menu lengths never seen during training. We combine horizon-conditioned prefix learning across a sparse training menu with single-pass flow-map generation that preserves one-step inference at every requested length, and formulate a feasible-horizon deployment interface that separates horizon execution from external horizon selection. Evaluated across three policy backbones (A2A, Consistency Policy, and $π_{0.5}$) in simulation and on a physical Franka arm, our method matches or exceeds separately trained per-horizon specialists across all trained horizons while interpolating smoothly to untrained integer requests. Its single-pass generator runs 11-12x faster than ten-step flow sampling, eliminates zero-success regimes across varying conveyor speeds and latencies, and completes 59 of 60 physical trials under injected inference delays.",
+      "external_ids": [
+        "arxiv:2612.04360"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04354",
+      "arxiv_version": "v1",
+      "title": "Rover: Interaction-Preserving Video Reshooting",
+      "authors": [
+        "Chaoyue Song",
+        "Tianshi Cao",
+        "Kangxue Yin",
+        "Shengyu Huang",
+        "Tianchang Shen",
+        "Zan Gojcic",
+        "Fayao Liu",
+        "Guosheng Lin",
+        "Jiawei Ren"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04354",
+      "abstract": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for interaction-preserving video reshooting. Our approach distills interaction and dynamics priors from a pretrained video generator through ObjAlive, a collection of 13.5K filtered videos produced via image-to-video generation. The collection covers contact-rich manipulation, fluid motion, deformation, topology changes, articulation, and appearance changes. We combine it with synchronized multi-view and real single-view videos to fine-tune a video diffusion model conditioned on source videos and target-view warps. Blinded four-way human evaluation favors Rover, which receives 71.6% and 63.6% of interaction-fidelity votes on held-out human-object interaction and robotic manipulation videos, respectively. Among the compared methods, Rover also achieves the best source-output consistency (MEt3R) in both domains and the best hand-pose consistency (PA-MPJPE) on human-object videos. These results indicate generalization to robotic manipulation without robot-specific fine-tuning. A controlled, step-matched ablation demonstrates the benefit of ObjAlive for preserving contact and non-rigid dynamics.",
+      "external_ids": [
+        "arxiv:2612.04354"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04352",
+      "arxiv_version": "v1",
+      "title": "Praxis-1: From Video Pretraining to Robot Control",
+      "authors": [
+        "Aarush Gupta",
+        "Anastasis Germanidis",
+        "Andy Chen",
+        "Anton Pankratov",
+        "Áron Filkey",
+        "Baptiste Bellot-Gurlet",
+        "Cindy Wang",
+        "Cole Garry",
+        "Daniel Mendelevitch",
+        "Ethan Rosenthal",
+        "Georgy Savva",
+        "Hui Zhang",
+        "Jill Couser",
+        "Jimei Yang",
+        "Kyra Mozley",
+        "Lucas Kabela",
+        "Omar El Khalifi",
+        "Oscar Fossey",
+        "Pablo Pernías",
+        "Pedro Gengo",
+        "Piero Esposito",
+        "Rik Heijdens",
+        "Tarek Ayed",
+        "Thomas Rossi",
+        "Wei Zhang",
+        "Yassine Tahi",
+        "Ziyi Tang"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04352",
+      "abstract": "Praxis-1 is a visuomotor policy built on a 27B-parameter mixture-of-experts video foundation model. A small action expert reads the video backbone while both denoise the next chunk of video and actions, so the actions are conditioned on the future the model imagines. To locate the remaining error, we compare actions read off the true future with actions read off the imagined one on held-out DROID windows. The error is about five times larger with the imagined future, so most of it comes from predicting the future, not from turning it into actions, which points to better video prediction as the source of the next gains. Fine-tunes from later checkpoints of one mid-training run tend to score higher in closed-loop simulation, on a robot seen in mid-training and on one never seen. For the DROID and YAM checkpoints, two joint denoising steps are enough for real-time control on a single GPU. Fine-tuned on DROID, Praxis-1 is the top world action model and the top open-source robot foundation model on NVIDIA's RoboLab-120 leaderboard at the time we published the weights, and it adapts to new robots with a short fine-tune. We release four checkpoints and the code to run, serve, simulate and fine-tune them under the Apache 2.0 license.",
+      "external_ids": [
+        "arxiv:2612.04352"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04350",
+      "arxiv_version": "v1",
+      "title": "ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait",
+      "authors": [
+        "Liming Kuang",
+        "Yordanka Velikova",
+        "Luca Collorone",
+        "Arthur Moreau",
+        "Eduardo Pérez-Pellitero",
+        "Benjamin Busam"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04350",
+      "abstract": "Active 3D reconstruction has advanced quickly, yet most methods are developed and compared under favorable assumptions about the environment, sensing, and the clock: scenes are static with known bounds, camera poses and depth are provided, and budgets omit in-place rotation or planning time. However, in deployment, how a method spends its time matters as much as how it selects views. We introduce ActiveBench, a simulation benchmark with unknown scene bounds, explicit sensing contracts, dynamic distractors and a shared live clock. The world, sensors, and drone remain active during compute, turn, and flight. To show this setting can be solved without privileged inputs, we introduce RAUM, to our knowledge the first RGB-IMU-only active reconstruction reference system that plans while it flies. Across 648 flights with identical compute and time budgets, RAUM achieves the highest average PSNR and scene coverage, despite baselines receiving ground-truth poses and depth. Its thinking overhead is 7-98$\\times$ lower than that of the prior methods.",
+      "external_ids": [
+        "arxiv:2612.04350"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04347",
+      "arxiv_version": "v1",
+      "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+      "authors": [
+        "Duochao Shi",
+        "Weijie Wang",
+        "Donny Y. Chen",
+        "Huanyi Zheng",
+        "Jia-Wang Bian",
+        "Bohan Zhuang",
+        "Hao Chen",
+        "Chunhua Shen"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04347",
+      "abstract": "Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cross-view attention, whose quadratic cost becomes prohibitive for long driving clips. We present TTT-Drive, a local-to-global framework tailored to this structure: views synchronized at each timestep first exchange spatial evidence, and the resulting features are then aggregated into a TTT fast-weight memory. This hierarchy bounds explicit attention while enabling long-range temporal aggregation. To model motion, we separate static and dynamic Gaussians, propagate dynamic instances using object-motion cues, and apply dynamic-region and temporal-warp supervision. On long-horizon nuScenes and zero-shot Waymo and Argoverse 2 evaluations, TTT-Drive outperforms the evaluated baselines in full-image and dynamic-region quality while remaining feasible at horizons where several attention-based methods run out of memory. Our project page: https://aim-uofa.github.io/TTT-Drive/",
+      "external_ids": [
+        "arxiv:2612.04347"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "global illumination real-time",
+        "ray tracing global illumination",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04345",
+      "arxiv_version": "v1",
+      "title": "Flavor-incoherent Luttinger liquids from emergent paraparticles",
+      "authors": [
+        "Chinmay Giridhar",
+        "Vir B. Bulchandani"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04345",
+      "abstract": "Long-standing results in quantum field theory imply that local measurements cannot reveal fundamental quantum particles with $R$-matrix exchange statistics (so-called ``paraparticles'') that differ from bosons or fermions. It was recently pointed out that this restriction does not apply to emergent paraparticle excitations in condensed matter. The simplest known models realizing such emergent paraparticles are the Maassarani-Mathieu spin chains for any spin $S \\geq 1$, which exhibit $2S$ distinct paraparticle flavors. We argue that the low-energy effective theory of these spin chains at generic filling fractions is a ``flavor-incoherent Luttinger liquid'', with a charge sector described by conventional Luttinger-liquid physics, which is accompanied by exponentially decaying single-particle correlation functions that reflect the exponential flavor degeneracy of the paraparticle Fermi sea. We show this by deriving (i) a non-trivial generalization of Haldane's bosonization identity for paraparticles (ii) an exact Toeplitz-determinant formula for ground-state single-particle correlation functions of the corresponding spin chains. We further obtain the generalized hydrodynamics of conserved charges that are local in paraparticle operators, such as the number and energy density, and show that this is generically ballistic. We discuss possible consequences of our results for the detection of emergent paraparticles in ultracold atomic systems.",
+      "external_ids": [
+        "arxiv:2612.04345"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04362",
+      "arxiv_version": "v1",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "authors": [
+        "Chengyang Li",
+        "Bai Xu",
+        "Chi Su",
+        "Anqi Li",
+        "Haowen Sun",
+        "Kui Wu",
+        "Li Lin",
+        "Yiming Shi",
+        "Jinshan Ren",
+        "Fengrui Tian",
+        "Chenhao Li",
+        "Maximilian Schmitz",
+        "Zhiyang Dou",
+        "Zhen Wu",
+        "Zihan Wang",
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Yuxin Chen",
+        "Thomas Tian",
+        "Boris Ivanovic",
+        "Yi Ru Wang",
+        "Kolento Hou",
+        "Yuxuan Kuang",
+        "Xiangtong Yao",
+        "Yi Xie",
+        "Jiahui Lei",
+        "Wentao Zhu",
+        "Yizhou Wang",
+        "Yueqi Duan",
+        "Mingsheng Long",
+        "Mingyu Ding",
+        "Alois Knoll",
+        "Jan Peters",
+        "Danica Kragic",
+        "Aude Billard",
+        "Robert Katzschmann",
+        "Dhruv Shah",
+        "Wojciech Matusik",
+        "Marco Pavone",
+        "Abhishek Gupta",
+        "Dieter Fox",
+        "Masayoshi Tomizuka",
+        "Ken Goldberg",
+        "Jitendra Malik",
+        "Zhaoshuo Li",
+        "C. Karen Liu",
+        "Jiajun Wu",
+        "Jianfei Yang",
+        "Shuran Song",
+        "Linxi \"Jim\" Fan",
+        "Ming-Yu Liu",
+        "Pieter Abbeel",
+        "Jialong Wu",
+        "Fangfu Liu",
+        "Jiangran Lyu"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04362",
+      "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+      "external_ids": [
+        "arxiv:2612.04362"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04318",
+      "arxiv_version": "v1",
+      "title": "A Pilot of Robots' Last Exam",
+      "authors": [
+        "Yutao Ouyang",
+        "Jiajun Liu",
+        "Zonglin Di",
+        "Jiahao Zhao",
+        "Qineng Wang",
+        "Haozhe Lou",
+        "Zi Wang",
+        "Zhen Wu",
+        "Jiatong Xia",
+        "Chang Dong",
+        "Lingqiao Liu",
+        "Yuxin Zuo",
+        "Jiankun Zhong",
+        "Yinhe Wang",
+        "Yiming Li",
+        "Yiyou Sun",
+        "Wenbo Zhang",
+        "Mengdi Xu",
+        "Xiaoyu Huang"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04318",
+      "abstract": "Can a robot determine what a job requires, carry it out, and recognize when it is complete? We introduce Robots' Last Exam (RLE), a simulation-based benchmark that tests whether frontier models can apply their knowledge of the physical world to complete workflows in realistic work environments. Even a simple task like making milk tea leaves much of the work implicit. A worker uses the recipe to determine how much tea and syrup to dispense and checks the drink before sealing it for pickup. A robot given the same order must use what it sees in the cup to decide when to move on. RLE connects the physical dynamics of materials, tools, and devices with the logic of each workflow. Each subtask has physical prerequisites and a required outcome. The evolving workspace state therefore serves two purposes. It provides the signals a model needs to choose its next action, and it gives the benchmark a basis for verifying whether the job is complete. We evaluate nine models across eight of the ten pilot workplaces. The best model completes 5 of 16 workflows and 46 of 80 independently initialized subtasks in agent mode, while no model completes a workflow in embodied mode. We invite the community to extend the pilot into Robots' World, a shared benchmark where developers can compare frontier models across a growing range of physical jobs and identify which workflows still pose difficulties before deployment on physical robots. The project website and leaderboard are available at https://robots-last-exam.com/.",
+      "external_ids": [
+        "arxiv:2612.04318"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04307",
+      "arxiv_version": "v1",
+      "title": "Evidence of cluster-dynamical effects in the formation of Gaia DR4 black holes",
+      "authors": [
+        "Daniel Marín Pina",
+        "Stefano Rinaldi",
+        "Michela Mapelli",
+        "Christian Burt",
+        "Víctor López Oller"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04307",
+      "abstract": "The Gaia Data Release 4 (DR4) contains 26 candidate dormant black holes (BHs) in detached binaries with luminous companions, the first sample large enough for population studies. Their formation channel, isolated binaries or star clusters, remains a key open question. Here, we present a Bayesian inference study comparing their orbital periods, eccentricities, and mass ratios with two synthetic populations of detectable dormant BHs: one formed in low-mass young star clusters, simulated with the $N$-body code PeTar coupled with SEVN, and one formed through isolated binary evolution, simulated with SEVN under the same assumptions. With this approach, we aim to quantify how many dormant BHs formed dynamically in clusters. Our simulations indicate that $71_{-16}^{+11}\\%$ of all dormant BHs form in clusters, but, as they are harder to detect, they make up only $43_{-16}^{+16}\\%$ of the detected sample. The combined model is strongly preferred over purely isolated ($\\ln\\mathcal{B}=5.1$) and purely dynamical ($\\ln\\mathcal{B}=8.4$) models. If $\\sim16\\%$ of stars form in low-mass bound clusters, clusters are $\\sim4$ times more efficient per unit stellar mass than the field at forming detectable Gaia BHs. We classify eight systems, including Gaia BH1 and BH3, as likely to originate from clusters and ten as isolated, while six remain undetermined. Eccentricity is the main discriminant: all cluster-originated systems have $e \\geq 0.43$, while most isolated ones have $e\\leq0.21$. Using a weakly modelled inference method, we estimate the lower edge of the pair-instability mass gap to be at $\\sim43.7^{+7.1}_{-6.3}\\,$M$_\\odot$, consistent with gravitational-wave constraints. Our simulations indicate that, under state-of-the-art assumptions for natal kicks and binary evolution, both isolated binary evolution and cluster dynamics play a role in the evolution of dormant BHs.",
+      "external_ids": [
+        "arxiv:2612.04307"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04299",
+      "arxiv_version": "v1",
+      "title": "A microstructure-informed continuum model for nonlinear resonant dynamics and slow recovery in granular rock",
+      "authors": [
+        "Ryley G. Hill",
+        "Robert A. Guyer",
+        "Paul A. Johnson",
+        "Zhou Lei",
+        "Christopher W. Johnson"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04299",
+      "abstract": "Granular rocks and microcracked solids exhibit pronounced nonlinear mesoscopic elastic behavior at dynamic strain amplitudes exceeding 10^-6}, characterized by amplitude-dependent resonance frequency softening, asymmetric peak bending, recoverable hysteresis, and slow recovery following dynamic conditioning. Connecting grain-scale heterogeneity to macroscopic acoustic observables in a continuum finite element setting remains challenging without prescribing discrete frictional or crack-contact laws. Here, a microstructure-informed two-dimensional continuum framework is developed in which stiff, linearly elastic crystalline grains are embedded within a compliant, nonlinear intergranular phase derived from a micro-computed tomography image of Berea sandstone. The intergranular phase is governed by a sixth-order volumetric Landau strain-energy density coupled to a rate-dependent internal conditioning variable that explicitly separates rapid acoustic equilibration from slower state evolution. Simulated nonlinear resonant ultrasound spectroscopy and pump-probe protocols reproduce the transition from linear resonance to amplitude-dependent softening, leftward peak asymmetry, and gradual post-excitation frequency recovery. Because the nonlinear and history-dependent response is localized to the compliant intergranular matrix within a continuum strain-energy formulation, heterogeneous stress focusing and bulk modulus softening emerge directly from the grain-boundary architecture, providing a computationally tractable physical-acoustics model for wave--material interactions in heterogeneous solids.",
+      "external_ids": [
+        "arxiv:2612.04299"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04288",
+      "arxiv_version": "v1",
+      "title": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+      "authors": [
+        "Sebastian Dick",
+        "Peter Skopp",
+        "Alexander G. Donchev",
+        "Michael Bergdorf",
+        "Abhijit Raman",
+        "Simon Axelrod",
+        "Milena Mathew",
+        "Mihail Bogojeski",
+        "Mark A. Moraes",
+        "David E. Shaw"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04288",
+      "abstract": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding, has long been a goal of computational chemistry and biophysics. In principle, these energies and forces could be calculated with high-accuracy quantum-mechanical (QM) methods, such as those based on coupled-cluster theory, but in practice the computational demands of these calculations make them intractable for simulating such processes. Here, we introduce PENNe (Physics-Enhanced Neural Network), a machine-learned interatomic potential (MLIP) that accurately approximates energies and forces using orders of magnitude less computation than QM calculations, allowing it to scale to approximately 100,000 atoms on a single GPU. PENNe, which was trained exclusively on QM and QM-derived data, combines a short-range neural network architecture with explicit physically motivated functions that capture long-range interactions. Its ability to reproduce highly accurate interaction energies generalizes to systems larger than those in its coupled-cluster training data; for these larger systems, its errors relative to local coupled-cluster calculations are several times smaller than those of other MLIPs we tested. Notably, PENNe's accuracy on our interaction energy benchmarks exceeds that of density functional theory (specifically, $ω$B97M-V), the reference method most MLIPs have been trained against. In addition, PENNe closely aligns with experimentally determined densities of liquids and hydration free energies of neutral and charged molecules, despite not having been trained on experimental data. PENNe also demonstrated its ability to model biomolecular systems by folding the miniprotein CLN025 to its experimentally determined structure in an unbiased molecular dynamics simulation.",
+      "external_ids": [
+        "arxiv:2612.04288"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04351",
+      "arxiv_version": "v1",
+      "title": "Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy",
+      "authors": [
+        "Keiya Hirashima",
+        "Naoto Harada",
+        "Takayuki R. Saitoh",
+        "Kentaro Nomura",
+        "Masaki Iwasawa",
+        "Dennis Bollweg",
+        "Kohji Yoshikawa",
+        "Yohei Miki",
+        "Tetsuro Asano",
+        "Yutaka Hirai",
+        "Takashi Okamoto",
+        "Kana Moriwaki",
+        "Junichiro Makino",
+        "Matthew T. Bettencour",
+        "Laura Morgenstern",
+        "Mathis Bode",
+        "Michiko S. Fujii"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04351",
+      "abstract": "Resolving individual stars in simulations of the Milky Way (MW), where we live, is essential to understanding its formation and time evolution. Recent multi-wavelength, multi-modal observations have shown the detailed structures of the MW. Correspondingly, high-resolution simulations that resolve individual stars with multiphysics are required. Leveraging exascale systems, we present PHEASANT: star-by-star MW Galaxy simulations including physics across multiple spatiotemporal scales with up to 5.4 trillion particles, $\\sim$10,000 times more particles than the state-of-the-art. On Aurora, our code processes 144 billion particles per second using 60,236 GPUs, approximately three times the throughput of a state-of-the-art $N$-body/smoothed particle hydrodynamics simulation, while its gravitational interaction kernel achieved 976~PFLOP/s in FP32. The code is highly portable, achieving 101 billion and 135 billion particles processed per second with 37,908 GPUs on OLCF Frontier and 20,736 GPUs on JSC JUPITER, respectively, while maintaining high kernel performance across Intel, AMD, and NVIDIA GPUs.",
+      "external_ids": [
+        "arxiv:2612.04351"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04337",
+      "arxiv_version": "v1",
+      "title": "Signatures of Nucleosynthesis from Type Ia Supernovae in the MeV Background",
+      "authors": [
+        "Nikita S. Khatiya",
+        "Dhruv S. Bal",
+        "Dieter H. Hartmann",
+        "Lih-Sin The",
+        "Yong Sheng",
+        "Christopher M. Karwin",
+        "Marco Ajello"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04337",
+      "abstract": "Although Type Ia Supernova (SN Ia) are widely used as standard candles, the nature of their progenitors remains unclear. The progenitor channel guides the delay-time distribution (DTD), a key probe into these systems. We present a complementary approach to SN Ia rate measurement methods, based on nucleosynthesis signatures in the MeV background to constrain the nature of DTD. These signatures result from escaping $γ$-ray line emission produced in the decay of $^{56}$Ni during the explosion. The photons are modified by the star formation history, the cosmology, and the DTD, imprinting edge-like features in the SN Ia background. The onset of edges in the background spectrum aligns with the energies of the $γ$-ray emission lines. Further, we perform comprehensive modeling of key input parameters and demonstrate their impact on the background spectrum. For a power-law DTD model that captures a wide range of delays, we find that edge-like features retain higher spectral contrast and sharpness in populations dominated by longer delays than in those dominated by shorter delays, due to reduced low-redshift cosmological smearing. The sensitivity of these signatures to the DTD slope can serve as an auxiliary method for constraining progenitor properties. We simulate these edges as would be observed by the Compton Spectrometer and Imager mission. The simulation indicates that the predicted signal is suppressed by the instrumental background, making it challenging to deconvolve the edge-like features. Finally, we discuss the requirements for a next-generation detector to extract these signatures and elucidate the physics of SN Ia progenitors.",
+      "external_ids": [
+        "arxiv:2612.04337"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04336",
+      "arxiv_version": "v1",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "authors": [
+        "Sounak Banerjee",
+        "Deepak Edakkattil Gopinath",
+        "Bonnie Yang",
+        "Emily Sumner",
+        "Guy Rosman",
+        "Eugene Vinitsky",
+        "Mark K Ho"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04336",
+      "abstract": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends on a person's cognitive profile, the individual factors that determine what they find rewarding or cognitively effortful. This makes it hard to use bounded rationality to analyze human behavior in naturalistic tasks, as it requires computing optimal solutions under many different candidate profiles. Our method, cognition-conditioned deep inverse planning (CCDIP), addresses this by training a single hierarchical policy that takes cognitive parameters as input and yields tractable action likelihoods. By inverting this forward model, we can then recover people's subtasking strategies and cognitive profiles from their behavior. In simulation, CCDIP recovers parameters of agents with known profiles. On a new dataset of participants performing a driving task (N = 39, ~345,000 timesteps), CCDIP shows that attentional factors are needed to explain behavior and reveals stable individual differences in cognitive parameters. CCDIP thus offers a route to theory-driven, interpretable cognitive modeling in naturalistic tasks where traditional approaches do not scale.",
+      "external_ids": [
+        "arxiv:2612.04336"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04327",
+      "arxiv_version": "v1",
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "authors": [
+        "Shubham Sanjeev Kolhe",
+        "Jie Fu"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04327",
+      "abstract": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the stringent timing requirements in metric temporal logic. The problem is especially difficult when both the controller and the certificate for satisfying the formula must be learned from data. In this paper, we propose an Actor-Critic Neural Control Barrier Function (AC-CBF) framework for jointly learning feedback policies and neural CBF certificates that satisfy a subclass of metric temporal logic tasks. We focus on specifications involving the bounded Until operator, where state constraints must be maintained until performance conditions are achieved before a prescribed deadlines, for example, the system must stay in region A during time until region B is reached within a specific time frame. By leveraging the recursive property of the Until operator, we propose a new learning algorithm for a neural barrier critic using a Bellman-style target induced by the logical semantics of the specification. The actor is then optimized to satisfy a discrete-time control barrier condition through the learned critic. We then extend the learning framework to disjunction of metric temporal logic formulas with bounded until operators. Simulation results on holonomic and non-holonomic robotic navigation tasks show that the learned policies satisfy time-constrained goal-reaching objectives while avoiding obstacles. We further visualize the learned barrier functions to illustrate the time-dependent reachability structure captured by the critic.",
+      "external_ids": [
+        "arxiv:2612.04327"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.04326",
+      "arxiv_version": "v1",
+      "title": "A proof-of-concept simulation study of detector-scattered coincidences for attenuation map estimation in plastic scintillator PET",
+      "authors": [
+        "Satyam Tiwari",
+        "Sushil Sharma",
+        "Ermias Yitayew Beyene",
+        "Neha Chug",
+        "Eryk Czerwiński",
+        "Catalina Curceanu",
+        "Manish Das",
+        "Kavya Valsan Eliyan",
+        "Sharareh Jalali",
+        "Krzysztof Kacprzak",
+        "Tevfik Kaplanoglu",
+        "Łukasz Kapłon",
+        "Kamila Kasperska",
+        "Aleksander Khreptak",
+        "Grzegorz Korcyl",
+        "Tomasz Kozik",
+        "Karol Kubat",
+        "Deepak Kumar",
+        "Sumit Kumar Kundu",
+        "Edward Lisowski",
+        "Filip Lisowski",
+        "Justyna Mędrala-Sowa",
+        "Simbarashe Moyo",
+        "Wiktor Mryka",
+        "Szymon Niedźwiecki",
+        "Piyush Pandey",
+        "Anand Pandey",
+        "Alessio Porcelli",
+        "Bartłomiej Rachwał",
+        "Martin Rädler",
+        "Magdalena Skurzok",
+        "Tomasz Szumlak",
+        "Pooja Tanty",
+        "Keyvan Tayefi Ardebili",
+        "Anoop Kunimmal Venadan",
+        "Ewa Łucja Stępień",
+        "Paweł Moskal"
+      ],
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04326",
+      "abstract": "Quantitative positron emission tomography (PET) requires attenuation correction, which in clinical practice relies on a computed tomography (CT) scan that adds radiation dose and must be converted to 511 keV. In plastic scintillators, Compton scattering is the dominant interaction at 511 keV, and inter-detector scatter events (DS-Coincidences), conventionally suppressed as noise, make up an estimated 50% of the detected prompt coincidences in the Modular Jagiellonian PET scanner. Those photons that cross the patient between their two interactions carry line-integral attenuation information. We propose to use them as a transmission-like source. A simplified (2D) Monte Carlo model of a plastic scintillator ring was benchmarked against a full-physics simulation and used to simulate 100 million annihilations for each of four activity distributions in a phantom with four inserts in air (attenuation coefficients 0.6 to 1.2 times that of water). Attenuation maps were reconstructed by filtered back-projection and converted to 511 keV with a scaling factor computed from tabulated cross-sections, without ground truth, and an empirical background offset. The mean line integrals of the model agreed with the full simulation within 1%. The reconstructed values were linearly related to the true coefficients (coefficient of determination above 0.998), and the calibrated coefficients were 91% to 96% of the true values. All inserts were distinguishable from air (contrast-to-noise ratio 7.3 to 16.4), with an edge blur of 3.0 to 3.2 cm. Attenuation map estimation from detector-scattered coincidences is therefore feasible under idealized conditions; three-dimensional geometry, object scatter and source-dependent illumination (photon flux) must be addressed before clinical testing.",
+      "external_ids": [
+        "arxiv:2612.04326"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "ray tracing global illumination",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-04T09:45:43+08:00",
+      "last_seen_at": "2026-12-04T09:45:43+08:00"
+    }
+  ]
+}
