@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-05",
+  "run": {
+    "at": "2026-12-05T16:47:19+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 112,
+    "merged": 32,
+    "new": 13
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06317",
+      "arxiv_version": "v1",
+      "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
+      "authors": [
+        "Chan Bin Bark",
+        "Yoonil Koo",
+        "Kwang Jun Ahn",
+        "Youngsun Han",
+        "Sangmo Cheon",
+        "Youngseok Kim",
+        "Moon Jip Park"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06317",
+      "abstract": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Here we realize the Hubbard-Holstein model on a superconducting quantum processor. Our circuit enables simultaneous readout of electrons and phonons combined with controllable mid-circuit monitoring of the phonons. We observe the strong mobility suppression of electrons triggered by the entanglement with the phonon cloud. This phonon-induced quantum Zeno effect explains the mass renormalization of the polaron quasiparticle. Mid-circuit measurements of the phonon number act as an effective quantum eraser of the electron position recorded in the phonons and restore the electron mobility, highlighting the quantum nature of the polaron physics. Extending this protocol to half filling, we observe a nonequilibrium crossover between Mott and CDW orders. Mid-circuit phonon-number measurements then melt the CDW correlations. Our work establishes measurement-controlled quantum simulation as a versatile route to harness entanglement and decoherence in many-body fermion-boson systems.",
+      "external_ids": [
+        "arxiv:2612.06317"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06299",
+      "arxiv_version": "v1",
+      "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
+      "authors": [
+        "S Abel",
+        "M Spannowsky",
+        "S Williams"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06299",
+      "abstract": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order. At strong coupling we find close agreement with the Padé approximant to better than a percent level, beyond the range where the fixed-order expansion remains reliable.",
+      "external_ids": [
+        "arxiv:2612.06299"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06296",
+      "arxiv_version": "v1",
+      "title": "Gaia DR4 Reveals the Coplanarity of Giant-Planet Pairs",
+      "authors": [
+        "Caleb Lammers",
+        "Juan I. Espinoza-Retamal",
+        "Joshua N. Winn"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06296",
+      "abstract": "Planetary systems that formed in a common plane can become misaligned through planet-planet scattering, secular interactions, and other dynamical disruptions. Although compact systems of small planets are known to be coplanar in general, much less is known about the geometry of systems with multiple giant planets. Here, we combine time-series astrometry from the Gaia mission's fourth data release with $15{,}000$ previously published radial-velocity measurements to constrain the mutual inclinations of $34$ giant-planet pairs. Giant planets are generally well-aligned: all $15$ planet pairs with measurement precision better than $10^\\circ$ have $i_\\mathrm{mut} < 25^\\circ$. The population-level distribution is well described by a truncated Gaussian with $σ= 15^{+4\\circ}_{-3\\circ}$. Thus, despite the substantial eccentricities in many of these systems, giant-planet pairs tend to be well aligned, with lower mutual inclinations than predicted by some models of planet-planet scattering.",
+      "external_ids": [
+        "arxiv:2612.06296"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06281",
+      "arxiv_version": "v1",
+      "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+      "authors": [
+        "Dimitra Maoutsa"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06281",
+      "abstract": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the joint Gaussian statistics of their trajectories. Recurrence introduces temporal correlations, making the probability of receiving a reward a Gaussian persistence problem. We characterise its exponential decay with episode length through the dominant eigenvalue of a transfer operator, and show that recurrence can either increase or decrease reward availability depending on the alignment of temporal responses between teacher and student. These changes in trajectory statistics can accelerate or delay escape from sparse-reward plateaus, while in a reward-limited regime plateau-escape times grow exponentially with episode length. Our results provide a quantitative theory of how recurrent connectivity and sparse reward interact during learning.",
+      "external_ids": [
+        "arxiv:2612.06281"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06280",
+      "arxiv_version": "v1",
+      "title": "IPE: Inverse Physics Engine for Video",
+      "authors": [
+        "Nuo Chen",
+        "Bangya Liu",
+        "Jian Zhang",
+        "Guandao Yang",
+        "Wuyang Chen",
+        "Atlas Wang",
+        "Leonidas Guibas",
+        "Gordon Wetzstein",
+        "Zhiwen Fan"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06280",
+      "abstract": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-cell product of an appearance prior and a kinematic likelihood to yield a dense posterior. To ensure the kinematic likelihood extracts physical properties exclusively from motion, we introduce counterfactual mid-training, which adapts a pretrained video generator on counterfactual groups of simulated clips sharing an identical initial frame while varying a single attribute. Because both the appearance prior and the kinematic likelihood predict their own variance, the resulting posterior naturally weights each cue by its precision and handles scenes both with and without physical interaction. IPE outperforms the strongest closed-source baseline GPT-6 Astra across most real-world video benchmarks.",
+      "external_ids": [
+        "arxiv:2612.06280"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06313",
+      "arxiv_version": "v1",
+      "title": "Constructive Resurgence in Multi-well Systems: All Nonperturbative Physics from Perturbation Theory",
+      "authors": [
+        "Gerald V. Dunne",
+        "Mustafa Türe",
+        "Mithat Ünsal"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06313",
+      "abstract": "We show that for a multiwell quantum potential with $N$ different harmonic vacua, all nonperturbative effects can be decoded from perturbation theory by a simple and constructive algebraic procedure. Pairing $\\hbar$ with the energy and the moduli parameters associated with the locations of the vacua gives $N-1$ quantum Riemann bilinear identities. These identities imply that even though the actions of wells and barriers are quantum corrected at each perturbative order, their symplectic form is not. This fact enables an algebraic algorithm to generate all nonperturbative data.",
+      "external_ids": [
+        "arxiv:2612.06313"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06289",
+      "arxiv_version": "v1",
+      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+      "authors": [
+        "Aditya Dutt",
+        "Rong Xue",
+        "Benjamin J Kolligs",
+        "Junjie Ye",
+        "Yuliang Guo"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06289",
+      "abstract": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during post-training reveals two properties. First, transfer flips sign across action-denoising noise levels: tasks that aid coarse motion at high noise can interfere with fine control at low noise. Second, transfer differs across vision, language, and action modules: tasks cooperating in one module can clash in another, while larger modules mask these local clashes in the whole-model gradient. Guided by these findings, we present SuGA (Surgical Gradient Alignment), an online post-training framework with zero inference overhead. On the forward pass, a constrained controller jointly schedules task probabilities and per-task noise distributions without degrading individual tasks. On the backward pass, module-wise gradient gating and task-routed LoRA damp conflicting trunk updates and isolate task-specific adaptations only where modules clash. Across $π_{0.5}$, ABC-DiT, and 5B XR-1, SuGA closes 51%-95% of the simulation specialist gap on conflicting skills and gains up to 12.8 points over joint fine-tuning under visual randomization with zero added parameters. On physical bimanual robots, SuGA raises success from 20.0% to 55.0% on $π_{0.5}$ and from 55.0% to 66.7% on XR-1, where it outperforms single-task specialists on every task.",
+      "external_ids": [
+        "arxiv:2612.06289"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06259",
+      "arxiv_version": "v1",
+      "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+      "authors": [
+        "Kehlani Fay",
+        "Michael Tolley",
+        "Sha Yi",
+        "Xiaolong Wang"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06259",
+      "abstract": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts. L2D introduces 1) prompt-to-design proposals grounded in measured physics, where language decides what to change and simulation decides how much; 2) a general co-design space across arms, grippers, hands, quadrupeds, and humanoids, spanning kinematics, motors, added joints, and continuous contact shapes; and 3) a training-free path from prompt to fabrication, in which added parts are optimized under simulated loads, 3D printed, and deployed on hardware. We demonstrate L2D on 15 tasks across five robot families, with two tasks on real hardware. Real and simulation results are available on our project website.",
+      "external_ids": [
+        "arxiv:2612.06259"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06252",
+      "arxiv_version": "v1",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "authors": [
+        "Xinyue Zhu",
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Uksang Yoo",
+        "Yuke Zhu",
+        "Linxi Fan",
+        "Spencer Huang",
+        "Ken Goldberg"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06252",
+      "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+      "external_ids": [
+        "arxiv:2612.06252"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06242",
+      "arxiv_version": "v1",
+      "title": "Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids",
+      "authors": [
+        "Shanshan Wang",
+        "Junjie Zhou",
+        "Menglin Huang",
+        "Shiyou Chen"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06242",
+      "abstract": "First-principles calculations of defect dynamics in solids rely on accurate potential-energy surfaces (PESs) of defects away from equilibrium. Lattice displacements can change the relative energies of localized defect states and extended conduction-band (CB) states, making the electronic structure and PES sensitive to Brillouin-zone (BZ) sampling. Here, using a $k$-resolved two-state Hamiltonian, we identify two mechanisms underlying this sampling sensitivity. First, in the presence of finite coupling between the defect and CB states, lattice displacements that bring the defect level closer to the CB reduce the localization of the defect state and cause it to inherit the CB dispersion. This leads to substantial differences in the calculated PES even when the electronic occupations remain unchanged. In this regime, the widely used $Γ$-only sampling in regular defect calculations underestimates the gradient of the PES. We demonstrate this mechanism for electron capture at the selenium vacancy in Sb$_2$Se$_3$, where the underestimation of the PES by $Γ$-only sampling removes the intersection of the two PESs in the configuration-coordinate diagram, yielding a capture coefficient 3-4 orders of magnitude lower than that obtained using an off-center $k$-point. Second, in the weak-coupling regime, the defect level crosses the CB at different lattice configurations at different $k$ points. Different BZ samplings can thus lead to different electronic occupations despite the same nominal supercell charge. For the neutral nitrogen vacancy in GaN, we show that such occupation changes are accompanied by pronounced differences in the local lattice dynamics obtained from ab initio molecular dynamics simulations.",
+      "external_ids": [
+        "arxiv:2612.06242"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06235",
+      "arxiv_version": "v1",
+      "title": "Testing parity-odd trace anomalies with conformal three-point functions",
+      "authors": [
+        "Claudio Corianò",
+        "Stefano Lionetti"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06235",
+      "abstract": "In four dimensions, the gauge and gravitational Pontryagin densities are candidate contributions to the parity-odd trace anomaly. We test their compatibility with conformal symmetry through the momentum-space correlators \\(\\langle JJT\\rangle\\) and \\(\\langle TTT\\rangle\\), retaining the contact terms that are invisible at separated points. For \\(\\langle JJT\\rangle\\), the longitudinal component of the special conformal Ward identity requires the gauge anomaly to vanish. For \\(\\langle TTT\\rangle\\), the gravitational anomaly contributes both to the trace and to the special conformal Ward identity. Consistency between these contributions requires the gravitational coefficient to vanish as well. Under the assumptions of our analysis, conformal three-point functions cannot support parity-odd trace anomalies.",
+      "external_ids": [
+        "arxiv:2612.06235"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06223",
+      "arxiv_version": "v1",
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "authors": [
+        "Andy Zeyi Liu",
+        "Haoran Sun",
+        "Yagiz Devre",
+        "Lukas Kuhn",
+        "Michael Li",
+        "Lucas Maes",
+        "Lucas Baker",
+        "Randall Balestriero",
+        "John Sous"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06223",
+      "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
+      "external_ids": [
+        "arxiv:2612.06223"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.06309",
+      "arxiv_version": "v1",
+      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "authors": [
+        "Ryo Sakai",
+        "Kohei Suzuki"
+      ],
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06309",
+      "abstract": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. With the standard truncation of the singular values, which follows the singular value decomposition after each two-site gate, the TNRC with $χ\\geq 2$ is chaotic in all our tests and thus does not forget its initial condition; \\textit{i.e.} it lacks the echo-state property that a reservoir requires. We introduce a tapered truncation, which damps the kept singular values that are close to the largest discarded one, and find that, with a suitable taper exponent, it restores the echo-state property for chains of up to 64 qubits. At a fixed number of features, the memory capacity of the TNRC grows with the width of the chain, its number of qubits, as that of a delay line grows with its length. At 64 qubits, it exceeds that of an echo state network with as many nodes as the TNRC has features. Meanwhile, the state remains nearly pure, and the entanglement across each bond, which cannot exceed $\\logχ$, stays far below this bound. Together, these results indicate that the memory is provided by the width of the chain and requires little entanglement. The bond dimension still matters: both the memory capacity and the information processing capacity grow with $χ$, although the latter remains below that of the echo state network.",
+      "external_ids": [
+        "arxiv:2612.06309"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-05T16:47:19+08:00",
+      "last_seen_at": "2026-12-05T16:47:19+08:00"
+    }
+  ]
+}
