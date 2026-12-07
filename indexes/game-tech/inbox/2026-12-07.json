@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-07",
+  "run": {
+    "at": "2026-12-07T17:24:49+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 102,
+    "merged": 24,
+    "new": 13
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07982",
+      "arxiv_version": "v1",
+      "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
+      "authors": [
+        "Mary Gerhardinger",
+        "Tanvi Karwal",
+        "Justin Khoury",
+        "Meng-Xiang Lin",
+        "Jeremy Sakstein",
+        "Mark Trodden"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07982",
+      "abstract": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim$10\\% of the total energy density around $z \\sim 3000$ and rapidly becomes negligible thereafter. Doing so, however, requires tuning the field's initial conditions so that it becomes dynamical at this epoch and demands an unnaturally small scalar mass. We study a variant in which the scalar couples to the Standard Model neutrinos: as neutrinos become non-relativistic near equality, their energy density sources the field, supplying a physical trigger for the EDE epoch and potentially alleviating the coincidence problem. We investigate several realizations of this mechanism. For convex potentials and trajectories that adiabatically track the effective-potential minimum, the balance between the bare potential and the neutrino coupling bounds the scalar energy density in terms of the neutrino stress-energy trace. Combining this with the effective field theory (EFT) restriction on the coupling yields an estimated upper bound on the peak EDE fraction of order $10^{-2}$ for a benchmark interacting-neutrino mass of $0.5\\,\\mathrm{eV}$, which is below the $f_{\\rm EDE}\\sim0.1$ typically required to appreciably alleviate the Hubble tension. We test this prediction numerically using background-level Monte Carlo Markov Chain (MCMC) analyses for quartic and axion-like potentials, supplemented by background evolution calculations for a sextic potential. The numerical results favor small EDE fractions for the representative models considered, with the inferred Hubble constant remaining close to its $Λ$CDM value. Our results therefore place significant constraints on these realizations of neutrino-assisted EDE, while leaving open the possibility of more general potentials and dynamical trajectories.",
+      "external_ids": [
+        "arxiv:2612.07982"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "ray tracing global illumination",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07980",
+      "arxiv_version": "v1",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "authors": [
+        "Jaden Park",
+        "Yiqun Mei",
+        "Yong Jae Lee",
+        "Shraman Pramanick"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07980",
+      "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model. In each round, we roll out the latest policy on the composite training tasks. For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task. Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution. Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB. We will release all code, data, and model checkpoints.",
+      "external_ids": [
+        "arxiv:2612.07980"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07965",
+      "arxiv_version": "v1",
+      "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
+      "authors": [
+        "Myron Theocharakis",
+        "Hannah Lange",
+        "Tizian Blatz",
+        "Annabelle Bohrdt"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07965",
+      "abstract": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. Yet, these parameters are not known a priori. Spectroscopic measurements such as the dynamical spin structure factor resolve magnetic excitations in momentum and energy and are highly sensitive to such couplings. However, inferring the parameters from a measured spectrum is a hard inverse problem, as every candidate parameter set requires an expensive many-body simulation and distinct sets can produce nearly indistinguishable spectra. We introduce a machine-learning-driven inference pipeline that reconstructs microscopic Hamiltonian parameters from a single measured spectrum. It has four steps: i) Space-filling sampling designs and tensor-network simulations generate a database of spectra, from which ii) a convolutional network distills multi-scale features, iii) a Gaussian process locates the optimal parameters globally, iv) and a differentiable neural surrogate refines them locally. Benchmarked on simulated spectra of doped cuprate ladders with known parameters, the pipeline recovers the couplings of extended Fermi-Hubbard and $t$-$J$ models accurately, although the nearest-neighbor interaction between holes remains difficult to determine from the spin spectrum. Applied to resonant inelastic x-ray scattering data on the cuprate ladder compound Sr$_{14}$Cu$_{24}$O$_{41}$, the pipeline infers parameters in agreement with previous studies of the extended Fermi-Hubbard description, among them an attractive interaction between doped holes, and extends the analysis to $t$-$J$ models that had not been examined in this context. Being agnostic to the model and the probe, the pipeline opens a route to systematic Hamiltonian reconstruction across quantum materials.",
+      "external_ids": [
+        "arxiv:2612.07965"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "ray tracing global illumination",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07964",
+      "arxiv_version": "v1",
+      "title": "The 1:2:3 scaling relation for SOS level lines",
+      "authors": [
+        "Joseph Chen",
+        "Milind Hegde",
+        "Yujin H. Kim",
+        "Christian Serio"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07964",
+      "abstract": "We study the $(2+1)$D Solid-on-Solid (SOS) model above a hard wall in a box of side length $L$ and zero boundary conditions. This is a classical integer-valued random surface model for the formation of crystals. The macroscopic geometry of the surface is described by $\\asymp \\log L$-many nested level lines, whose joint scaling limit features four flat facets and non-Gaussian fluctuations from these flat facets. We prove that the fluctuations of the level lines of the SOS model from their flat facets satisfy a 1:2:3 scaling relation: they are typically of size $L^{1/3}$ and have correlation length $L^{2/3}$. This resolves a question from Caputo--Martinelli--Lubetzky--Sly--Toninelli (2012). We also establish Tracy--Widom-type upper-tail bounds for the one-point distribution of every level line. Towards these results, we develop a collection of estimates for Ising-type polymers and 2D random walks in a half-space holding uniformly over boundary conditions that can be superdiffusive. These extend results of many previous works on Ising-type polymers. We expect these estimates to find applications in several similar problems involving 1D interfaces in lattice models.",
+      "external_ids": [
+        "arxiv:2612.07964"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07947",
+      "arxiv_version": "v1",
+      "title": "Toward turbulence closure without Reynolds decomposition: momentum transport by vortical disturbances in plane Couette flow",
+      "authors": [
+        "Tsung-Chow Su"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07947",
+      "abstract": "Can a velocity field built from vortical elements reproduce the mean profile and drag of turbulent plane Couette flow? The plates have separation H and relative speed U. With fluid kinematic viscosity nu, the Reynolds number is Re = (U H)/nu. Four hairpin-shaped elements and a wavy spanwise tube form a divergence-free disturbance with adjustable strengths and geometry. For each initial arrangement, the unsteady incompressible Navier-Stokes equations advance the three-dimensional velocity subject to the plate velocities. Averaging the instantaneous momentum flux closes the resolved mean streamwise momentum balance without a Reynolds decomposition or a turbulence model. At Re = 3000, the late mean profiles for two tube placements differ from direct numerical simulation by 0.85 to 1.28 percent of U in root-mean-square error. The signed two-wall shear errors are -2.8 percent at 90 degrees and +5.0 percent at 270 degrees. Shear is 0.6 percent below the matched benchmark at 4000, 1.3 to 2.4 percent below a nearby 5200 benchmark at 5000, and 3.0 to 3.4 percent below the matched benchmark at 6000. At 6000 the profile error is 1.08 to 1.24 percent of U. At Re = 10,000 the finer-grid profile errors are 1.49 to 1.77 percent of U, while shear remains 6.7 to 9.7 percent below a reference interpolated between simulations at 8600 and 12,800. These comparisons target fully developed turbulence. At 1500, one initial placement loses disturbance energy over the observation window, motivating a separate transition study. Finite spatial and temporal resolution and limited averaging time constrain the accuracy of the drag estimates.",
+      "external_ids": [
+        "arxiv:2612.07947"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07920",
+      "arxiv_version": "v1",
+      "title": "Decorrelated inputs let uncoupled STDP neurons divide a hidden spike pattern",
+      "authors": [
+        "Mohammad Danesh",
+        "Alireza Valizadeh"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07920",
+      "abstract": "A leaky integrate-and-fire neuron with spike-timing-dependent plasticity (STDP) learns to detect a spike pattern hidden in Poisson activity. A population of such neurons could divide a longer pattern among its members, but neurons that read the same afferents receive input correlated at 0.74 and learn copies of one another: 200 neurons settle on about five effective positions and leave 43% of the pattern unread. The usual remedy is lateral inhibition between the neurons. We show that decorrelating their inputs is enough. If each neuron reads a random half of the afferents and each contact has a fixed random delay of up to 10 ms, the input correlation falls to 0.29, as a closed-form expression predicts, copies disappear, and 200 uncoupled neurons spread over $38\\pm6$ effective positions that cover $94\\pm3$% of the pattern, with no false alarms. Across a sweep of the shared fraction of afferents and the range of delays, the outcome follows the correlation of the input driven by the pattern itself more closely than that of the background. The three-phase STDP window derived for a single neuron in a companion paper is needed: with a plain exponential window the decorrelated neurons stop copying each other but drift to the pattern onset and fire in bursts. Lateral inhibition on shared inputs cannot stop neurons that fire on the same input spike from copying each other, while fast inhibition added to decorrelated inputs raises the number of positions further, so the two mechanisms are complementary. The population turns 2000 noisy channels into a sparse sequence of events, each integrating about 5 ms of input and timed to a millisecond.",
+      "external_ids": [
+        "arxiv:2612.07920"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07912",
+      "arxiv_version": "v1",
+      "title": "Movable Antenna-Enabled Multistatic ISAC under Sensing-Directed Jamming",
+      "authors": [
+        "Aya El Bokhary",
+        "Ali Amhaz",
+        "Sanaa Sharafeddine",
+        "Chadi Assi"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07912",
+      "abstract": "Integrated sensing and communication (ISAC) has emerged as a key enabling technology for future 6G networks. However, despite significant progress in ISAC system design, the robustness of the sensing function under malicious interference remains largely unexplored. This paper proposes a jamming-aware multistatic ISAC framework equipped with movable antennas (MAs) to enhance sensing performance under sensing-directed jamming attacks. A multi-antenna transmitting base station, equipped with MAs, simultaneously serves communication users and probes a sensing target, while multiple spatially distributed receiver base stations (Rx-BSs), also equipped with MAs, collect the reflected echoes for centralized fusion. To this end, we formulate an optimization problem that maximizes the fused echo signal-to-interference-plus-noise ratio (SINR) subject to transmit power and user quality-of-service constraints. To solve the resulting high-dimensional non-convex optimization problem, a gradient-based meta-learning (GML) framework is proposed to jointly optimize the beamforming vectors and antenna positions. Simulation results demonstrate that the proposed MA-enabled architecture can more than double the echo SINR (up to $2.23\\times$) compared with conventional fixed-position antenna (FPA) architectures, while remaining robust to sensing-directed jamming and retaining up to 99\\% of its no-jamming performance under severe interference conditions. Moreover, the proposed GML approach achieves close-to-optimal sensing performance (up to 91.5\\% of the optimal) while reducing the optimization runtime by up to $7\\times$. The proposed MA-enabled framework is further benchmarked against conventional FPA architectures, confirming the benefits of antenna mobility in improving sensing performance and mitigating jamming interference. These results demonstrate the potential of the model and solution approach.",
+      "external_ids": [
+        "arxiv:2612.07912"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07878",
+      "arxiv_version": "v1",
+      "title": "Solivagant Planets with Moons as Interstellar Vessels of Life",
+      "authors": [
+        "Valeri V. Makarov"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07878",
+      "abstract": "Theory and observations suggest that a large number of solivagant (free-floating) planets roam the Galaxy without being gravitationally attached to any host star. Planets detached through stellar mass loss or ejected by more massive peers can retain gravitationally bound moons. It is shown in this study that the tidal dissipation of orbital and librational energy in such a moon can keep a layer of liquid water warm beneath an insulating ice crust, with no input from stellar radiation. The two principal sources of this energy are quantified: the circularization of the moon's eccentric orbit and the despinning of the planet's rapid primordial rotation. The heat fluxes are comparable to those that sustain the subsurface oceans of Enceladus and Europa, maintainable over a large fraction of the age of the Galaxy. In contrast to previous models of exomoons around free-floating planets, this habitat requires no thick CO$_2$- or hydrogen-dominated atmosphere, because the water is confined to a subsurface ocean, closely resembling the icy moons of the outer Solar System. Such a dark, high-pressure ocean in contact with a warm, chemically reactive rocky floor is similar to some of the most robust habitats known on Earth, populated by chemosynthetic extremophiles and deep-sea piezophiles that thrive without sunlight. A solivagant planet carrying such a biosphere could act as a mobile, self-heated, and well-shielded vessel of life. If later captured into a young star-forming region, it could contaminate protoplanetary disks and nascent planets with these rogue ecosystems, offering a planet-scale route to interstellar panspermia.",
+      "external_ids": [
+        "arxiv:2612.07878"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07978",
+      "arxiv_version": "v1",
+      "title": "The Fay-Feuer gamma interval for weighted sums of Poisson counts is not always conservative",
+      "authors": [
+        "Yuta Nonomiya"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07978",
+      "abstract": "The Fay-Feuer gamma interval for weighted sums of independent Poisson counts has long been recommended for its hypothesized conservativeness. We disprove this hypothesis and characterize the resulting undercoverage through analytic and computer-assisted proofs. For the nominal 95% interval, we give an explicit finite counterexample, proved analytically, with one-sided coverage of the upper limit below 0.975 and two-sided coverage below 0.95. At a weight ratio of 100:1, computer-assisted proofs establish upper-limit undercoverage for the 95% interval and two-sided undercoverage for the 99% interval. Analytic arguments show that counterexamples exist to one-sided conservativeness for every $α<0.317$ and to two-sided conservativeness for every $α<0.053$. In a joint limit in which the small-weight contribution has diverging mean and vanishing variance, the limiting upper noncoverage probability exhibits a sawtooth structure, with supremum $e^{-(1+z)}$ for every $α\\le 0.10$, where $z=Φ^{-1}(1-α/2)$. For the nominal 95% interval, this supremum is 2.07 times its nominal value, and the infimum of limiting two-sided coverage is approximately 94.47%. In this limit, the failure arises because the gamma approximation loses the skewness correction retained by the exact Poisson upper limit. We also examine published simulation designs and configurations calibrated to public data to assess the practical implications.",
+      "external_ids": [
+        "arxiv:2612.07978"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07970",
+      "arxiv_version": "v1",
+      "title": "Bubble hydrodynamics with a conserved particle number",
+      "authors": [
+        "Matti Heikinheimo",
+        "Martin Vasar",
+        "Hardi Veermäe"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07970",
+      "abstract": "The hydrodynamics of expanding bubbles in first-order phase transitions typically assumes a plasma in chemical equilibrium. We show that it changes qualitatively when the particle number is conserved during the transition, as in dark sectors with slow number-changing interactions. We construct the stationary fluid profiles for Bose, Fermi and Boltzmann gases whose particles acquire a mass inside the bubble. If these particles dominate the plasma and are sufficiently heavy, $m \\gtrsim 4 T_n$, they cannot enter the bubble. For strong phase transitions, $α> 1/3$, we then find piston-like solutions in which all the plasma is pushed ahead of the wall. This is the hydrodynamic counterpart of the filtering and trapping of dark matter. For weaker phase transitions the bubbles cannot expand steadily in this regime. In chemical equilibrium the flow through the wall persists up to masses that are orders of magnitude larger. We also consider entropy production at the wall and show that the second law of thermodynamics excludes a further range of wall velocities and masses. In contrast, we find that the kinetic energy fraction of the fluid, which sets the gravitational-wave signal, is only weakly sensitive to number conservation, with the strongest effect for bosons.",
+      "external_ids": [
+        "arxiv:2612.07970"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07952",
+      "arxiv_version": "v1",
+      "title": "Efficient pretty good measurements",
+      "authors": [
+        "Maxwell West",
+        "Vladyslav Visnevskyi",
+        "Dmitry Grinko",
+        "Martin Larocca"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07952",
+      "abstract": "Optimally discriminating elements of a known set of states is a central problem in quantum information theory. When the target set of states is uniformly distributed over the orbit of a compact group acting on a reference state, the so-called pretty good measurement (PGM) is sample-complexity optimal for this task. Unfortunately, it is not known how to efficiently implement the PGM in general, nor in many cases of interest. Here we develop a new approach to implementing the PGM, showing that it may be simulated via a short sequence of weak measurements, combined with some classical post-processing. As two applications of our framework we give the first efficient implementation of Keyl's measurement for mixed state tomography, and the first efficient implementation of sample-optimal pure fermionic Gaussian state tomography.",
+      "external_ids": [
+        "arxiv:2612.07952"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07950",
+      "arxiv_version": "v1",
+      "title": "Manifold-Weighted Neural Networks",
+      "authors": [
+        "Junyu Ren",
+        "Lek-Heng Lim"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07950",
+      "abstract": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds in geometry and physics, and that is complete in a qualified sense, namely, if one desires closed-form expressions for Riemannian optimization. Our manifolds are embedded as smooth submanifolds of $\\mathbb{R}^{d \\times k}$, and equipped with a Lie group action that leads to closed-form expressions in terms of standard matrix functions and matrix decompositions. We emphasize that only such matrix submanifolds, but not matrix quotient manifolds, may serve as weight space for a neural network. Our centerpiece is a universal approximation theorem: For any manifold $\\mathcal{M}$ in our catalog, real-valued $\\mathcal{M}$-weighted ReLU networks with residual connections are $L^p(K)$-universal for every compact $K$ and every $p\\in [1,\\infty)$. To prove this, we introduce two sufficient conditions corresponding to distinct approximation constructions; universality follows from verifying one or the other for each $\\mathcal{M}$ in our catalog. We also show that residual connections are generally indispensable for universality, i.e., manifold-weighted ResNets are generally universal, but manifold-weighted MLPs are generally not.",
+      "external_ids": [
+        "arxiv:2612.07950"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.07939",
+      "arxiv_version": "v1",
+      "title": "Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids",
+      "authors": [
+        "Ibrahim Ibrahim",
+        "Wilm Decré",
+        "Jan Swevers"
+      ],
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07939",
+      "abstract": "We present an effective solution for computing locally optimal Reeds-Shepp distances and paths for kinematically-constrained vehicles in environments represented as obstacle-rich 2D Cartesian occupancy grids, addressing the reliance of current methods on discretization and approximation techniques. Our solution leverages a visibility-based marching architecture with continuous analytical expressions for propagating the Reeds-Shepp distance function. We introduce a model to identify reachable and unreachable regions for Reeds-Shepp vehicles, accompanied by a comprehensive representation of the Reeds-Shepp distance function in both cases. Unlike existing approaches, our method computes locally optimal distances and smooth paths globally without discretizing vehicle orientations, motion primitives, or the PDE, and without gradient descent (GD) backtracking, ensuring both accuracy and computational efficiency. Extensive simulations in various environments demonstrate effective improvements over state-of-the-art methods, particularly in complex obstacle-rich scenarios. To facilitate adoption, we provide an open-source solver implemented in C++.",
+      "external_ids": [
+        "arxiv:2612.07939"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:24:49+08:00",
+      "last_seen_at": "2026-12-07T17:24:49+08:00"
+    }
+  ]
+}
