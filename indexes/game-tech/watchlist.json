@@ -1,6 +1,433 @@
 {
-  "updated_at": "2026-12-07T17:24:49+08:00",
+  "updated_at": "2026-12-08T19:37:45+08:00",
   "candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11717",
+      "arxiv_version": "v1",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "authors": [
+        "Yujie Guo",
+        "Lingteng Qiu",
+        "Yihui Yang",
+        "Yudong Jin",
+        "Rui Peng",
+        "Zilong Dong",
+        "Xiaowei Zhou"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11717",
+      "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly per-scene optimization limits low-latency applications. To bridge this gap, we introduce PointSplatV2, a query-based feed-forward framework for reconstructing 4D Gaussians. Given multi-view temporal observations, PointSplatV2 first uses a multi-view image encoder to construct a latent field from the input frames. It then builds key-spatiotemporal queries that sparsely yet completely cover the spatial projection of the 4D scene at a key timestep. Each query then aggregates features from this latent field via cross-attention and directly decodes a 4D Gaussian representation. This simple yet effective formulation gathers temporal observations onto shared queries to avoid dense per-frame discrete prediction, and lets the continuous representation render stably across time. To extend this formulation to longer sequences, we introduce the Boundary-Aware Sequential Training (BAST) strategy, which enforces temporal coherence at sequence interfaces. Experiments show that PointSplatV2 outperforms the evaluated feed-forward 4D baseline in quality and compactness at low latency.",
+      "external_ids": [
+        "arxiv:2612.11717"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11699",
+      "arxiv_version": "v1",
+      "title": "Coherent covariance-scaled quantum random walks on an adaptive mesh",
+      "authors": [
+        "Amelia Fargason",
+        "Rasmit Devkota"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11699",
+      "abstract": "A summary of the methods proposed in this work for generating covariance-scaled quantum random walks. (Left) For each step of the random walk, we pair sample parameter vectors $\\bmξ^{(a)}$ and $\\bmξ^{(b)}$ from the full history $X_N$, compute their differences, and multiply by a random sign. For our pair sum method, we sum over all pair differences; for our single random pair method, we only use a single random pair. After renormalization, this gives a single substep $\\bmΔ$, which may not necessarily have the desired distribution. Over many such steps $\\bmΔ$, however, the accumulated step distribution approaches the desired Gaussian with covariance proportional to that of the history plus a regularizer, $νI_d + γ^2 \\widehatΣ_N$. On a quantum computer, this corresponds to modular addition of parameter values encoded in multi-qubit states. (Right) Before each step of the walk, we choose for each group of histories the finest mesh spacing on which every history and every point the next step can reach still fit. The mesh keeps the same number of points and stays centered on the initial parameter vector $\\bmξ^{(0)}$, so the resolution increases around it without adding qubits to label regions which are anyway not explored. This method comes with its own overhead: a small counter register and repeated additions controlled on it.",
+      "external_ids": [
+        "arxiv:2612.11699"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11706",
+      "arxiv_version": "v1",
+      "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+      "authors": [
+        "Zixiang Zhao",
+        "Yanfei Gong",
+        "Hyojun Go",
+        "Ping Liu",
+        "Konrad Schindler"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11706",
+      "abstract": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate, while reward guidance on decoded videos incurs repeated reconstruction and differentiation costs. We propose PALA (Physics-first, Aesthetics-Later Alignment), a framework that reallocates inference compute across denoising stages to efficiently align physical plausibility and visual quality. Motivated by the observation that, during denoising, structure and motion emerge before detailed appearance, PALA separates physics-based selection from aesthetic refinement. Many independent trajectories are explored but ranked and pruned early with the help of a learned surrogate function for a physics reward, derived from a latent world model. Pruning avoids completing implausible candidates, thus enabling a larger initial candidate pool under the same inference budget. PALA then applies late denoising steps with aesthetic gradients only to the best candidate trajectory, limiting interference with structure and motion. Both stages adapt reward stitching to score noisy video latents directly and avoid intermediate video decoding, while keeping the generator parameters fixed. Experiments with Wan2.2 and Cosmos3-Nano demonstrate that PALA improves both physical plausibility and aesthetic quality, while at the same time reducing inference cost. Systematic analyses further support PALA's staged alignment strategy across denoising stages.",
+      "external_ids": [
+        "arxiv:2612.11706"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11705",
+      "arxiv_version": "v1",
+      "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+      "authors": [
+        "Lifang Liang",
+        "Leiyao Cui",
+        "Lecheng Ruan",
+        "Zihang Zhao"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11705",
+      "abstract": "Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. Motivated by this insight, we propose ContactForge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable world model. By explicitly forecasting contact evolution, the world model captures reusable hand-object dynamics from interactions collected across policies. Each policy, in turn, is independently optimized by backpropagating through imagined trajectories in the shared model, thereby benefiting from experience acquired by other policies. This design decouples reusable physical knowledge from demonstration-specific control strategies, facilitating subsequent skill acquisition. Experiments on 100 pick-and-place and 60 in-hand rotation trajectories demonstrate that ContactForge reduces the computational cost of dexterous skill acquisition, with more pronounced benefits in complex, contact-rich manipulation tasks. Furthermore, reusing learned contact dynamics substantially accelerates policy learning for unseen demonstrations compared to training from scratch. These results highlight shared contact dynamics as a promising foundation for scalable human-to-robot dexterous skill transfer.",
+      "external_ids": [
+        "arxiv:2612.11705"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11663",
+      "arxiv_version": "v1",
+      "title": "A Reciprocal Approach to Coupling Design: Tuning the Brightness of Modes and the Influence of Silent Modes",
+      "authors": [
+        "Warren Kincaid",
+        "Alec Beaton",
+        "Eldon Hard",
+        "John M Franck"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11663",
+      "abstract": "This paper outlines a unique and comprehensive strategy for novel microwave resonator design. This strategy is required because, when performing certain types of spectroscopy, it becomes necessary to excite molecules at two very different frequencies. For example, when transferring polarization from electron spins onto nuclear spins, as in Overhauser Dynamic Nuclear Polarization, one must design a microwave resonator that focuses the microwave magnetic field, $B_1$, on the sample, while also integrating a lumped circuit element into the cavity to focus a much lower frequency (rf) magnetic field on the sample. In the specific example here, inserting a metal coil into a microwave resonator risks dramatically disturbing the desired field patterns of the mode. Eigenmode simulations offer a distinct advantage over waveport simulations in that they can reveal the underlying mathematical structure of the resonator design and provide intuitive guidance about how to optimize design parameters. However, they pose challenges in terms of understanding how this design can be coupled to a waveguide or other transmission line, in terms of quantifying how well the coupled power gives rise to desired fields at the sample. Python scripting drives the parametric variations of the eigenmode simulation, while PML boundaries model coupling to the transmission line, and a simple mathematical analysis predicts the resonator efficiency ($Λ$). These tools overcome these challenges and demonstrate the resulting strategy with the simulation of an X-band microwave resonator that successfully integrates a solenoidal NMR coil without degrading the performance of the microwave resonator. This design strategy will open up opportunities for creative new resonator designs for ENDOR, DNP in SSNMR, high frequency MRI applications, as well as many other areas that employ microwave resonators.",
+      "external_ids": [
+        "arxiv:2612.11663"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11664",
+      "arxiv_version": "v1",
+      "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+      "authors": [
+        "Jayanth Shreekumar",
+        "Sabine Brunswicker"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11664",
+      "abstract": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in system dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly detection that combines a variational autoencoder with a state-space structural causal model (SCM) that encodes the functional relationship of the system's physics. Physical priors constrain latent-state dependencies, while learned nonlinear mechanisms capture unknown causal interactions and temporal evolution. A structure-aware gated propagation mechanism enables context-only reconstruction for anomaly scoring and missing-measurement recovery. \\model also supports counterfactual ``what-if'' analyses for human-in-the-loop diagnosis. We evaluate PIC-VAE on real-world heavy-lift drone telemetry and the DAMADICS industrial actuator benchmark. On the drone data, we obtain lower nominal prediction errors than a fine-tuned Moirai transformer baseline. Ablations show that gated state propagation helps sustain anomaly detection under persistent corruption. On DAMADICS, we adapt the graph and retrain \\model to detect annotated real-world actuator faults. These results demonstrate that the PIC-VAE framework's potential to integrate physical causal knowledge with deep generative learning for robust anomaly detection across complex cyber-physical systems.",
+      "external_ids": [
+        "arxiv:2612.11664"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11634",
+      "arxiv_version": "v1",
+      "title": "R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects",
+      "authors": [
+        "Uksang Yoo",
+        "Shamak Gowda",
+        "Nikhil Jain",
+        "Daehwa Kim",
+        "Shutong Jin",
+        "Ziyang Chen",
+        "Holly Dinkel",
+        "Yuki Shirai",
+        "Devesh Jha",
+        "Kris Hauser",
+        "Ken Goldberg"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11634",
+      "abstract": "Routing hoses and tubing requires predicting dynamics for hollow deformable linear objects (HDLOs) that are difficult to capture reliably with any single simulator. We present R-HDLO, a framework for goal-conditioned hose routing that learns predictive dynamics across heterogeneous physics formulations and adapts them to previously unseen hoses through interaction. R-HDLO trains an object-centric graph dynamics model using data from AVBD, XPBD, articulated capsule-chain, and FEM simulators, then infers and refines a latent mechanics representation from observed hose interactions. Under a matched total training-data budget, multi-physics HDLO training reduces node RMSE across held-out simulation backends by 9.6% relative to the best single-source model and by up to 16.4% across single-source models. We integrate the adapted dynamics model with sampling-based model predictive control for closed-loop routing. In simulation, R-HDLO achieves 81.3% routing success across multiple hose mechanics and routing goals, compared with 25.0% for the best single-source learned model and 20.8% for the fixed-parameter direct-physics reference. On the physical system, R-HDLO achieves 62.5% average success across two routing goals while enabling replanning in approximately 1.07 s per step, over 280x faster than direct simulation. Additional results and experimental details are available on the project website at https://routing-hose.github.io/",
+      "external_ids": [
+        "arxiv:2612.11634"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11619",
+      "arxiv_version": "v1",
+      "title": "Friction changes the temperature partition in a liquid with nonreciprocal forces and reveals the memory of interspecies energy exchange",
+      "authors": [
+        "Carlos Rey"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11619",
+      "abstract": "In a binary mixture in which the interspecies action is not equal to the reaction, $F_{A\\leftarrow B} = (1+Δ)F$ and $F_{B\\leftarrow A} = -(1-Δ)F$, the two species reach different kinetic temperatures, in the ratio $(1+Δ)/(1-Δ)$ predicted by Ivlev and co-workers. Using molecular dynamics of a three-dimensional Lennard-Jones liquid, we show that friction with the surrounding medium, previously regarded as irrelevant for this ratio, reduces it measurably already for a weak bath [$-(1.29\\pm0.01)\\%$] and drastically for a strong one (from $1.857$ to $1.207$). The mechanism is exact: in the description with pseudomasses, a common bath is equivalent to two baths at different temperatures, and the correction is the heat flow between them. A two-temperature model with a single parameter, the interspecies energy-exchange rate $ν_{\\rm ex}$, describes the ratio over more than two decades of friction with an error below $1.3\\%$, and obeys an exact sum rule that all simulations satisfy. The rate, measured independently in relaxations without a bath, depends on the nonreciprocity as $ν_{\\rm ex}(Δ)/ν_{\\rm ex}(0) = 1-(1.78\\pm0.11)Δ^2$: the kinematic factor $1-Δ^2$ of collisions between pseudomasses, plus a contribution from the attraction that disappears for the purely repulsive WCA potential. Finally, the exchange has memory: free relaxation has a slow tail, characteristic of the dense liquid and present with and without attraction, which the steady state sees only when the bath is weak. A two-scale model, in which the bath erases the slow part of the memory kernel but not the collisional one, describes the steady-state $ν_{\\rm ex}$ between $γ= 0.1$ and $3$ in three liquids with a single parameter, and places the crossover at about the same friction, $γ\\approx 0.3$-$0.4$, in all of them.",
+      "external_ids": [
+        "arxiv:2612.11619"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11564",
+      "arxiv_version": "v1",
+      "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
+      "authors": [
+        "Yohan Abeysinghe",
+        "Gershom Seneviratne",
+        "Jianyu An",
+        "Dinesh Manocha"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11564",
+      "abstract": "Vision-Language-Action (VLA) models for goal-conditioned navigation rely heavily on robot demonstrations, which are costly to collect and provide limited coverage of dense clutter. In-the-wild egocentric videos offer a scalable source of diverse navigation data, but lack action annotations and goal-conditioned trajectory labels. We introduce GEAR-Nav (GEAR), which adapts a pretrained VLA for navigation using these videos without robot demonstrations or planner-generated target paths. Offline 3D reconstruction and metric goal localization define an analytic training energy for collision avoidance, clearance, goal reaching, progress, and motion smoothness. For each candidate path, the training oracle differentiates the energy with respect to the waypoints and uses a line search to select the correction step. The action head learns these waypoint updates and applies them repeatedly to refine a sampled initial path. An iterative dataset aggregation procedure collects geometric supervision at model-induced intermediate paths, expanding training coverage throughout trajectory generation. GEAR distills spatial reasoning from geometric objectives into the action head, enabling deployment from RGB observations and navigation goals without scene reconstruction, distance maps, or energy supervision at inference. Across 300 frame--goal pairs from held-out videos, 14 refinement steps reduce median endpoint distance to the goal from 8.87 to 1.26 m. Despite training without target trajectories, GEAR achieves 89.0% goal-reaching success in NVIDIA Isaac Sim and 86.7% success without contact or safety intervention in real-world trials. On collision-free trials, GEAR's mean minimum obstacle clearance exceeds VEGA's by an average of 6.7 cm across the three real-world scenarios.",
+      "external_ids": [
+        "arxiv:2612.11564"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11544",
+      "arxiv_version": "v1",
+      "title": "A matrix-free differentiable framework for soft elastohydrodynamic lubrication",
+      "authors": [
+        "Jacopo Bilotto",
+        "Joaquin Garcia-Suarez",
+        "Jean-François Molinari"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11544",
+      "abstract": "When lubricated soft solid interfaces approach contact, a strong coupling between fluid flow and elastic deformation emerges. These phenomena, referred to as soft elastohydrodynamic interactions, arise in many natural and industrial systems of interest in soft matter, bio-physics, and robotics. Here we present a framework combining the Fast-Fourier-Transform boundary element method for elasticity with a finite volume implementation for the lubrication, to unify 3D EHL transient impact, load-controlled sliding, and elastic Leidenfrost regimes. Motivated by discrete energy stability analysis we introduce an implicit kinematic scheme with pressure splitting that guarantees positive energy dissipation in normal impacts. The solution is accelerated by an adaptive geometric multigrid preconditioner with Haar detail splitting. Leveraging GPU acceleration and automatic differentiation, our solver scales up to 268 million degrees of freedom on a single NVIDIA B200 and enables tackling inverse problems such as gradient-based optimization and parameter identification. We validate the framework across several benchmarks and demonstrate forward simulations and shape optimization of rough and patterned interfaces.",
+      "external_ids": [
+        "arxiv:2612.11544"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11714",
+      "arxiv_version": "v1",
+      "title": "Low-overhead quantum memories with higher-weight stabilizers",
+      "authors": [
+        "Zijian Liang",
+        "Guangqi Zhao",
+        "Yiqiu Han",
+        "Xiaotong Ni",
+        "Yu-An Chen"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11714",
+      "abstract": "Bivariate bicycle codes can encode more logical qubits than the surface code. Allowing each stabilizer check to act on more qubits can improve both the encoding rate and the code distance, but measuring a larger check requires more gates and might create more faults. In this work, we investigate this tradeoff for bivariate bicycle codes with check weights from 6 to 14, combining an algebraic search for codes with exact distance verification that exploits their translation symmetry. At fixed weight $w$, several of our constructions encode more logical qubits $k$ and achieve larger code distances $d$ than previously known codes, while using no more data qubits $n$. For example, the weight-14 $[[360,64,30]]$ code has $kd^2/n=160$, compared with $kd^2/n = 1$ for a surface-code patch. Among the codes we found, $kd^2/n$ grows approximately linearly with $n$ at fixed $w$, and the slope of each line increases approximately linearly with $w$. We simulate seven codes with $120$ data qubits and check weights 6 through 12 under a circuit-level noise model. At a physical error rate of $0.3\\%$, the weight-8 $[[120,18,12]]$ code gives the largest estimated reduction in data-qubit overhead among the seven codes. We estimate that 18 rotated surface-code patches would require about $4{,}000$ to $5{,}000$ data qubits to achieve a comparable normalized logical error rate. Our circuit-level simulations suggest that the increase in block logical error rate mainly arises from the number of two-qubit gates needed to measure higher-weight checks. We also outline a neutral-atom implementation plan and show that the number of collective moves per measurement round is bounded above by a linear function of the check weight. These results support treating check weight as a design resource for quantum memories that balance logical capacity, error suppression, and measurement cost.",
+      "external_ids": [
+        "arxiv:2612.11714"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11708",
+      "arxiv_version": "v1",
+      "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
+      "authors": [
+        "Nathan Steinle",
+        "Aaron Rossi",
+        "Pablo Misael Contreras Barron",
+        "Margherita Maria Ferrari",
+        "Samar Safi-Harb"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11708",
+      "abstract": "Bayesian networks are probabilistic graphical models built from conditional probability distributions (CPDs) and are widely used in science. We present a formalism that combines operator theory and graph theory by representing each CPD of a Bayesian network as the transition kernel of a bounded Markov operator. This formalism is motivated by gravitational-wave astronomy, where growing catalogs of binary black hole (BBH) mergers are analyzed with hierarchical Bayesian inference whose structure and computational cost remain open problems for future detectors, and by the observation that a BBH population model defines a Bayesian network on a directed acyclic graph (DAG). We prove that, under regularity conditions, hierarchical Bayesian inference of a BBH population with selection effects admits an exact spectral representation: the posterior factors through a spectral embedding, an explicit bijection maps it to a spectral posterior, hyperparameter values are indistinguishable by the data exactly when their spectral coordinates coincide, and the singular values measure the information carried by the data. This opens a new direction in the mathematics of Bayesian networks and provides a new way to do BBH population inference. Population models differ either by their CPDs on a fixed DAG (Level A) or by the DAG itself (Level B), and eliminating the per-event microphysics of population-synthesis models yields a subalgebra of their operator algebra. We present, to our knowledge, the first comprehensive classification of BBH population models, from parametric to population-synthesis models, and we show that formation-channel fractions are spectral coordinates whose identifiability and information content are set by the singular values of the forward operator, including when such fractions cannot be distinguished by the data. Numerical applications to BBH catalogs are deferred to a companion paper.",
+      "external_ids": [
+        "arxiv:2612.11708"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11676",
+      "arxiv_version": "v1",
+      "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+      "authors": [
+        "Pedro Chumpitaz-Flores",
+        "Oscar Miranda"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11676",
+      "abstract": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup definitions across horizons without substantially reducing predictive accuracy? We compare horizon-specific trees with a common-partition tree at matched per-tree size. The common tree minimizes a censoring-adjusted Brier loss and assigns each leaf a nonincreasing survival profile. Across ten right-censored datasets, held-out prediction differences are small on most datasets. The difference in minimum training loss between horizon-specific and common-partition trees varies across datasets, while imposing monotonicity adds negligible loss. Simulations further show that the predictive effect of requiring a common partition is not determined solely by whether the underlying partition changes over time. A mortgage termination application illustrates the resulting representation: one tree with a survival profile for each subgroup.",
+      "external_ids": [
+        "arxiv:2612.11676"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11669",
+      "arxiv_version": "v1",
+      "title": "Scenario-Adaptive Power Allocation for Channel-Charting-Based Secure Cell-Free MIMO",
+      "authors": [
+        "Muhammad Iqbal",
+        "Tabinda Ashraf",
+        "Ali Hassan Sodhro",
+        "Mohaned Adel Alamer",
+        "Ayaz Ahmad",
+        "Adel Aldalbahi",
+        "Jen-Yi Pan"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11669",
+      "abstract": "Channel charting (CC) enables secure transmission without explicit eavesdropper channel state information (CSI) by constructing an exclusion region from CSI-derived neighborhood relations. However, existing CC-based secure precoding frameworks rely on fixed or conservative power allocation strategies when enforcing multi-point leakage constraints. In this paper, we consider a cell-free multi-antenna downlink system employing projected zero-forcing (pcZF) precoding to suppress leakage toward a CC-inferred exclusion region, while allocating a scalar protection power $p_n$. To overcome the conservatism of closed-form allocation, we propose a scenario-adaptive policy based on Soft Actor--Critic (SAC), which learns to select $p_n$ from a compact observation capturing channel conditions and leakage statistics. Simulation results demonstrate that the proposed method consistently improves the secrecy-rate proxy (Bob sum-rate under leakage constraints) compared to CC-only baselines, with the largest gains observed in medium-to-high SNR regimes. The results highlight the importance of adaptive power allocation in leakage-limited scenarios while preserving the model-driven structure of CC-based secure precoding.",
+      "external_ids": [
+        "arxiv:2612.11669"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.11640",
+      "arxiv_version": "v1",
+      "title": "DRL for Joint UAV Trajectory, Active RIS Configuration, and Power Control in CoMP Networks",
+      "authors": [
+        "Muhammad Iqbal",
+        "Tabinda Ashraf",
+        "Mohaned Adel Alamer",
+        "Ali Hassan Sodhro",
+        "Ayaz Ahmad",
+        "Adel Aldalbahi",
+        "Jen-Yi Pan"
+      ],
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11640",
+      "abstract": "This paper proposes a deep reinforcement learning (DRL) framework for joint optimization in active reconfigurable intelligent surface (RIS)-assisted terrestrial--non-terrestrial (TN--NTN) networks. A multi-output Proximal Policy Optimization (PPO) architecture is developed to simultaneously control UAV trajectory, RIS phase--amplitude configuration, and user power allocation under both non-orthogonal multiple access (NOMA) and orthogonal multiple access (OMA) schemes. The resulting non-convex problem is formulated as a constrained Markov decision process and solved via a Lagrangian-based policy optimization approach that enforces sensing and mobility constraints during training. Simulation results demonstrate stable convergence and show that the proposed framework achieves up to 60\\% higher spectral efficiency than OMA, while significantly improving edge-user performance through coordinated UAV positioning and active RIS amplification. These results highlight the effectiveness of DRL-based joint control for next-generation TN--NTN and 6G networks.",
+      "external_ids": [
+        "arxiv:2612.11640"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-08T19:37:45+08:00",
+      "last_seen_at": "2026-12-08T19:37:45+08:00"
+    },
     {
       "source": "arxiv",
       "arxiv_id": "2612.07982",
@@ -8408,7 +8835,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-07T17:24:49+08:00",
+    "at": "2026-12-08T19:37:45+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -8424,9 +8851,9 @@
       "MLS-MPM",
       "projective dynamics cloth"
     ],
-    "fetched": 102,
-    "merged": 24,
-    "new": 13
+    "fetched": 112,
+    "merged": 33,
+    "new": 15
   },
   "topic": "game technology: physics simulation, real-time rendering, global illumination",
   "schema_version": 1
