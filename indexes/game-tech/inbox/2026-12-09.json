@@ -1,0 +1,413 @@
+{
+  "date": "2026-12-09",
+  "run": {
+    "at": "2026-12-09T20:20:40+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 112,
+    "merged": 26,
+    "new": 13
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13700",
+      "arxiv_version": "v1",
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "authors": [
+        "Mengting Chen",
+        "Zuan Gao",
+        "Taihang Hu",
+        "Yefeng Shen",
+        "Xingjian Wang",
+        "Zhao Wang",
+        "Zhengtao Wu",
+        "Hao Yan",
+        "Ge Wu",
+        "Hao Sun",
+        "Tao Liu",
+        "Yaqi Cai",
+        "Wei Li",
+        "Bo Zheng"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13700",
+      "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
+      "external_ids": [
+        "arxiv:2612.13700"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13693",
+      "arxiv_version": "v1",
+      "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
+      "authors": [
+        "Joseph Tindall",
+        "Johnnie Gray",
+        "Siddhant Midha",
+        "Matthew T. Fishman",
+        "Michael P. Zaletel",
+        "Dmitry A. Abanin",
+        "Garnet Kin-Lic Chan",
+        "E. Miles Stoudenmire"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13693",
+      "abstract": "Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present tensor network BP and its extensions from a single viewpoint: the region-based approximation of the free energy $F = -\\log Z$ associated with a tensor network. BP makes the simplest such approximation, the Bethe free energy, stationary. Its stationary point then provides the environments, gauges and gate updates at the heart of many practical tensor network algorithms used for quantum simulation. Building the free energy from larger regions opens up two routes beyond the Bethe approximation. One makes the corresponding enlarged free energy stationary, giving generalized message passing procedures within which algorithms such as CTMRG can be formulated. The other route evaluates the larger-region free energy at the BP messages, giving loop and cluster corrections whose convergence can, under suitable conditions, be rigorously established. We survey applications to quantum dynamics and to the equilibrium physics of challenging quantum models, and close with our outlook on the open problems and opportunities in the fields of many-body physics, quantum computation, error correction and statistical physics.",
+      "external_ids": [
+        "arxiv:2612.13693"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13687",
+      "arxiv_version": "v1",
+      "title": "DESIgning the Multimodal Cosmos: constrained realization of CMB lensing, galaxy weak lensing, and kSZ from neural reconstruction of DESI DR1 LRGs",
+      "authors": [
+        "Adrian E. Bayer",
+        "Daniel J. Eisenstein",
+        "Liam Parker"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13687",
+      "abstract": "We present the first constrained realization of the Universe based on observations from the Dark Energy Spectroscopic Instrument (DESI), using luminous red galaxies (LRGs) from Data Release 1 (DR1). We run an N-body simulation to gravitationally evolve initial conditions inferred from these galaxies by the Linear Field Transformer (LiFT)--a neural, implicit field-level reconstruction method--to produce constrained matter density and velocity lightcones. We predict cosmic microwave background (CMB) lensing, galaxy shear, and velocity templates for the kinetic Sunyaev-Zel'dovich (kSZ) effect. Cross-correlations detect the predicted matter distribution in Planck Public Release 4 (PR4) and Atacama Cosmology Telescope (ACT) Data Release 6 (DR6) CMB lensing with amplitude signal-to-noise ratios ($S/N$) 16.0 and 19.3, respectively. The predicted convergence achieves correlations of $r\\simeq0.15$ and $0.27$ with these maps around $\\ell=150$. Hyper Suprime-Cam (HSC) Year 3 galaxy shear provides complementary detection across source-redshift bins, with a combined $S/N$ of 28.1, reaching correlations of $r\\simeq0.26$-$0.28$ around $\\ell=550$ in the two highest source bins. Velocity-weighted ACT temperature profiles give an $S/N$ of 10.44 using 825,580 DESI galaxies. To our knowledge, these are the highest reported $S/N$ of CMB-lensing and kSZ cross-correlations, and the first galaxy-lensing cross-correlation, from a constrained realization of an external galaxy survey. We use HalfDome mocks to forecast the future sensitivity of Simons Observatory (SO) and the Legacy Survey of Space and Time (LSST). These results connect neural reconstruction of DESI to dynamical predictions for observed cosmic structure, providing a digital twin of our Universe, and a foundation for joint analyses of matter clustering, velocities, and baryonic physics.",
+      "external_ids": [
+        "arxiv:2612.13687"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13678",
+      "arxiv_version": "v1",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "authors": [
+        "Niladri Shekhar Dutt",
+        "Hyeonho Jeong",
+        "Niloy J. Mitra",
+        "Jakub Fiser"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13678",
+      "abstract": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the programs directly, either as text or through an interactive control UI. For training, we extract keyframes from augmented professional motion-graphics templates, whose deterministic execution gives the exact geometry and timing of every entity, and fine-tune a pretrained video diffusion transformer with low-rank adapters. Trained solely on motion graphics, the model follows these programs more closely than existing controls, including on realistic videos and editing. On realistic and motion-graphics benchmarks with exact spatiotemporal references, Program2Video achieves better geometric and temporal accuracy than multiple baselines and commonly used input representations, which a user study and a VLM judge additionally confirm. On Physics-IQ Verified, it lifts the base model Wan 2.2 by +12 pts. Code and benchmarks will be released upon acceptance. Project webpage at https://program2video.github.io/",
+      "external_ids": [
+        "arxiv:2612.13678"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13646",
+      "arxiv_version": "v1",
+      "title": "Dynamical BTZ black holes surrounded by an anisotropic null fluid",
+      "authors": [
+        "Gilberto Aguilar-Pérez",
+        "Cuauhtemoc Campuzano",
+        "Miguel Cruz",
+        "J. F. Saavedra"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13646",
+      "abstract": "We revisit dynamical BTZ black holes surrounded by a Type II anisotropic null fluid with tangential equation of state $p_{\\perp}=wρ$. The solutions recover the three--dimensional Husain family and its static Kiselev--type counterpart. We complete the usual power--law parametrization by identifying a logarithmic branch at the resonant value $w=1$, corresponding to the charged--BTZ--type geometry, while $w=-1$ renormalizes the effective AdS curvature scale. We establish the energy conditions, curvature properties and trapping--horizon structure, and formulate dynamical horizon thermodynamics within the Kodama--Hayward framework, recovering the Bekenstein--Hawking entropy and distinguishing two quasilocal energy definitions. An exact first law is obtained in the static limit, where the matter parameter is interpreted as anisotropic hair. In the extended phase space, we derive the Joule--Thomson inversion law $T_i\\propto P_i^{w/(1+w)}$ and establish an exact criterion relating the sign of the tangential pressure to the existence of maxima or minima along isenthalpic curves, with $w=0$ representing the marginal case.",
+      "external_ids": [
+        "arxiv:2612.13646"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13654",
+      "arxiv_version": "v1",
+      "title": "A model-independent likelihood for the DES 3x2pt analysis",
+      "authors": [
+        "Marco Raveri",
+        "Rojin Bayati",
+        "Giulia Campailla",
+        "Neel Shah",
+        "Kazuya Koyama",
+        "Sujeong Lee",
+        "João Rebouças",
+        "Otávio Alves",
+        "Agnès Ferté",
+        "Joann Jones",
+        "Meng-Xiang Lin",
+        "Jessica Muir",
+        "Judit Prat",
+        "Paul Rogozenski",
+        "David Sanchez Cid",
+        "Jonathan Blazek",
+        "Aurelio Carnero Rosell",
+        "Anna Porredon",
+        "Eusebio Sanchez",
+        "Noah Weaverdyck"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13654",
+      "abstract": "We present a model-independent likelihood for the Dark Energy Survey Year 6 3x2pt analysis, implemented in Cobaya. It queries the theory code only for distances and the spectra of the fields each observable responds to: the Weyl potential for lensing, density and velocity for clustering and the Newtonian potential for intrinsic alignments. Its defaults reproduce the official pipeline and in LCDM the model-independent options leave the posteriors unchanged, while being faster. We show a worked example beyond LCDM that uses the likelihood to constrain a dark energy fluid with clustering. In this example we find, as expected, that the standard likelihood assumptions can significantly bias the constraints. We then discuss the statistical properties of the posteriors we obtain: their goodness of fit as a whole and in their parts, the compatibility with the calibration priors, their best-measured parameter combinations and their agreement with the cosmic microwave background.",
+      "external_ids": [
+        "arxiv:2612.13654"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13642",
+      "arxiv_version": "v1",
+      "title": "Improved Bounds for Two Unit Disk Covering Problems",
+      "authors": [
+        "Shuya Bundo",
+        "Takuto Nakai"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13642",
+      "abstract": "We improve the known bounds for two problems of covering finite point sets in the plane by open unit disks. Let $σ$ and $\\widehatσ$ be the largest integers $n$ such that every $n$-point set can be covered by pairwise disjoint unit disks and, respectively, by unit disks covering each point exactly once. We prove $12\\leσ\\le42$ and $18\\le\\widehatσ\\le137$. Previously, $σ\\le49$ and $17\\le\\widehatσ\\le656$ were known, and $σ\\le43$ was shown in a recent extended abstract. The bound $σ\\ge12$ had been claimed, but the published argument relies on an incorrect numerical estimate. The upper bounds are witnessed by a 43-point and a 138-point configuration, designed using contact conditions on the four points of a lattice cell and verified non-coverable by exact computation. For the lower bounds, we strengthen Inaba's argument, which shows by an area estimate that any ten points are covered by some translate of the densest packing. We replace area by nonnegative weights: the relative positions of a closest pair are split into finitely many cases, each with weights found by linear programming and verified in integer arithmetic.",
+      "external_ids": [
+        "arxiv:2612.13642"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13602",
+      "arxiv_version": "v1",
+      "title": "Kinematic misalignment between the stars and gas in morphologically identified merger remnants: a MaNGA study of early-type galaxies in Stripe 82",
+      "authors": [
+        "Saili Keshri",
+        "Sudhanshu Barway",
+        "Gourab Giri",
+        "Somak Raychaudhury"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13602",
+      "abstract": "Morphologically identified merger remnants provide a unique opportunity to investigate the impact of galaxy mergers on the stellar and gas kinematics of early-type galaxies (ETGs). We present an SDSS-IV MaNGA integral-field spectroscopic (IFS) study of 53 merger remnants selected from the deep Stripe 82 imaging survey. Combining deep optical imaging with spatially resolved stellar and ionised-gas kinematics, we investigate the connection between merger features, star-gas kinematic (mis)alignment, star formation, and environment. We find that of the 53 ETGs, 42 have reliable position angle (PA) estimates, and 26 (62 +/- 8%) show significant kinematic misalignment (Delta PA > 30 deg). Comparing merger-feature lifetimes with misalignment timescales from cosmological simulations, we find comparable timescales (~1 Gyr for minor and ~2.3 Gyr for major mergers), suggesting that misaligned gas acquired during mergers can persist throughout the lifetime of remnant features, potentially explaining the high fraction (62 +/- 8%) of merger remnants exhibiting star-gas kinematic misalignment. Shell galaxies constitute the largest subclass (30/42), with 19 (63 +/- 9%) showing kinematic misalignment. Other features, including stellar streams and plumes, dust lanes, X-shaped structures, isophotal twisting, and disky isophotes, exhibit both aligned and misaligned kinematics, highlighting diverse merger histories and gas acquisition pathways. The galaxies span the star-forming, green valley, and quenched regions of the sSFR-M* plane, with the largest fraction being quenched, while most reside in intermediate-density environments. Our results show that combining deep optical imaging with IFS connects observable merger remnants with the kinematic signatures of past interactions, providing new constraints on the assembly history of ETGs.",
+      "external_ids": [
+        "arxiv:2612.13602"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13591",
+      "arxiv_version": "v1",
+      "title": "Percolation and contact correlations in fractal polymer networks",
+      "authors": [
+        "Artem Vergazov",
+        "Vladimir Palyulin",
+        "Kirill Polovnikov"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13591",
+      "abstract": "How many spatial contacts between monomers are needed to connect a folded polymer on the scale of its entire contour? We address this question by considering networks of polymer contacts, excluding the bonds along the backbone. As a reference, we introduce polymer Poisson--binomial networks, a class of inhomogeneous random graphs in which contacts are formed independently with probability $P(s)=c_N/s^γ$, where $s$ is the contour separation and $c_N$ fixes the mean contact degree $\\langle k\\rangle$. The exponent $γ=1$ marks the boundary between two regimes: for $γ\\leq1$, the network becomes locally tree-like with Poissonian degree statistics and exhibits Erdős--Rényi-like percolation, whereas for $γ>1$, the underlying contour geometry remains relevant in the thermodynamic limit. Using fractional Brownian conformations and randomized contact networks with identical distributions of contact lengths, we show that spatial correlations strongly suppress the growth of the largest connected component. We demonstrate analytically that the geometry of spatial contacts gives rise to a finite conditional probability of triangle closure, even when individual contact probabilities become vanishingly small. This leads to a nearly universal linear growth of the fraction of cycle-closing contacts at small mean degrees, $f_{\\rm cyc}\\simeq15\\langle k\\rangle/64$, in contrast to the cubic onset $f_{\\rm cyc}^{\\rm ER} \\simeq (4/3)\\left(\\langle k\\rangle-1\\right)^3$ above the percolation threshold in the Erdős--Rényi graph. Finally, analysis of single-cell Hi-C data reveals a substantially weaker suppression of connectivity in experimental chromatin networks, suggesting a role of coarse-graining and sparse contact sampling.",
+      "external_ids": [
+        "arxiv:2612.13591"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13590",
+      "arxiv_version": "v1",
+      "title": "Linear Stability in the Finite-Dimensional $P_λ$ Problem near $λ=1$",
+      "authors": [
+        "Beata Deregowska",
+        "Barbara Lewandowska"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13590",
+      "abstract": "Let $V$ be an $n$-dimensional real Banach space with absolute projection constant at most $1+\\varepsilon$, where $0\\leq\\varepsilon<1/21$. We show that $$ d(V,\\ell_\\infty^n)\\leq 1+\\frac{22\\varepsilon}{1-21\\varepsilon}. $$ This gives a dimension-independent linear rate in Zippin's stability theorem. The linear order is optimal, since $d(V,\\ell_\\infty^n)-1\\geqλ(V)-1$ and $λ(V)$ can approach one from above even in dimension two. The proof combines a selection argument for contact points of John's ellipsoid with a projection estimate for subspaces of $\\ell_\\infty^N$. We also disprove Makeev's conjecture that every $n$-dimensional real normed space contains $n$ unit vectors all of whose pairwise sums and differences have norm $\\sqrt2$. Our counterexamples can be chosen arbitrarily close to Euclidean space in each dimension $n\\geq3$.",
+      "external_ids": [
+        "arxiv:2612.13590"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13698",
+      "arxiv_version": "v1",
+      "title": "Radial chevrons in the Milky Way: not driven by mergers or bar resonance alone",
+      "authors": [
+        "Hai Zhu",
+        "Juntai Shen",
+        "Rui Guo",
+        "Iulia T. Simion",
+        "Xiang-Xiang Xue",
+        "Vasily Belokurov"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13698",
+      "abstract": "Chevron-like overdensities in the radial phase-space $(r,v_{r})$ of the Milky Way's kinematic halo have been attributed either to phase-mixed merger debris or to resonant trapping by a decelerating bar. Using the Gaia Radial Velocity Spectrograph (RVS) sample with XP metallicities in the radial range $r\\in[4,16]$~\\kpc, we quantify the asymmetry of the chevrons comprising stars with low angular momentum ($|L_{z}|<500$~\\kpc~\\kms) about $v_{r}=0$ with a noise-debiased global causticality $C$. Prograde chevrons are asymmetric ($C=0.54\\pm0.02$), with more stars with $v_{r}<0$, whereas retrograde chevrons are symmetric ($C=0.10\\pm0.08$). The asymmetry is carried by metal-rich prograde stars ($-1<{\\feh}<-0.25$, $C\\approx0.8$), while metal-poor chevrons are symmetric for both prograde and retrograde stars. In N-body simulations of an ancient Gaia-Sausage-Enceladus (GSE)-like merger, with and without a recent Virgo Radial Merger (VRM)-like merger, the asymmetry of the debris and the perturbed host decays to $C\\lesssim0.1$ within $\\sim2$--$3$~Gyr of each merger. Mergers therefore account for the symmetric chevrons but cannot sustain the prograde asymmetry. In test-particle simulations, only a bar forming with a high initial pattern speed and decelerating slowly ($η\\approx0.003$) produces significant asymmetric chevrons, while steadily rotating and rapidly decelerating bars form much weaker asymmetric chevrons. We suggest that the symmetric chevrons are related to phase-mixed accreted debris, while the asymmetric prograde chevrons are formed by heated in-situ stars trapped by the decelerating bar. The asymmetry then constrains the bar's history and does not require a recent merger. However, the predicted asymmetry is weaker than observed, and the predicted retrograde resonant chevron is not observed.",
+      "external_ids": [
+        "arxiv:2612.13698"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13688",
+      "arxiv_version": "v1",
+      "title": "Assessing waveform errors for aligned-spin massive black hole binaries observed with LISA",
+      "authors": [
+        "Sylvain Marsat"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13688",
+      "abstract": "LISA is expected to detect signals from the coalescences of Massive Black Hole Binaries (MBHBs) with large signal-to-noise ratios, up to several thousands. This will open an unprecedented science case, but poses stringent requirements on the accuracy of our approximate waveform models used in data analysis, in order to ensure that systematic errors do not bias these high-precision measurements. In this work, we explore the effect of waveform systematics on MBHBs in LISA, considering only the simple case of spin-aligned, quasi-circular systems, including a limited set of higher harmonics in the waveforms. We inject numerical relativity (NR) surrogate waveforms taken as a reference and recover with various state-of-the art Fourier-domain waveform templates.. We use both Bayesian parameter esimation and approximate estimations of the biases. Significant biases are found to be common with the waveform templates tested, with a strong dependency on total mass, heavier systems being more merger-dominated on top of having a higher signal-to-noise ratio. For a smaller set of high-mass systems with short merger-dominated signals, we also inject NR simulations and recover with an NR surrogate in the time domain; we obtain biases that are significantly reduced, but still non-negligible at the high-mass end of our test. We find that a mismatch-based approximate measure of the importance of biases to be typically pessimistic, but sometimes saturated. We highlight the interplay between systematics and multimodalities in the sky posteriors: systematic errors can reverse the hierarchy between modes in the sky, leading to biased posteriors favoring the wrong sky mode.",
+      "external_ids": [
+        "arxiv:2612.13688"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.13657",
+      "arxiv_version": "v1",
+      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+      "authors": [
+        "Yong Sheng Koay",
+        "Thorsten Glüsenkamp",
+        "Stefano Moretti",
+        "Prashant Singh"
+      ],
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13657",
+      "abstract": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately optimizing the region itself, despite all three coming from the same simulation and statistics. We introduce a region-aware framework that conditions a shared backbone on the signal region definition, so that signal detection, parameter inference, and region ranking come from a single model. This is amortized over both candidate regions and candidate parameters, so a single trained model serves any in-distribution candidate region without retraining. Its backbone also provides a starting point that can be adapted to a chosen region by fine-tuning with far less data than training from scratch. We test the approach on an idealized Gaussian bump-hunt, and on a more realistic non-resonant mono-jet dark matter search at the Large Hadron Collider. These results thus motivate a unified learning approach with collider simulations as we head towards building a foundation model for collider analysis in the near future.",
+      "external_ids": [
+        "arxiv:2612.13657"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-09T20:20:40+08:00",
+      "last_seen_at": "2026-12-09T20:20:40+08:00"
+    }
+  ]
+}
