@@ -1,6 +1,506 @@
 {
-  "updated_at": "2026-12-09T20:20:40+08:00",
+  "updated_at": "2026-12-10T23:05:18+08:00",
   "candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15492",
+      "arxiv_version": "v1",
+      "title": "One Wheel Is Enough: Control Strategies for the 3+1 Actuator Architecture Across Small Satellite Mission Profiles",
+      "authors": [
+        "Niclas Scheuer",
+        "Patrick McKeen",
+        "Kerri Cahoy"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15492",
+      "abstract": "Small satellites commonly employ either magnetorquers alone or a full reaction-wheel set for attitude control, leaving intermediate actuator architectures comparatively unexplored. This paper investigates one such architecture, the \"3+1\" architecture, consisting of three orthogonal magnetorquers and a single variable-speed reaction wheel. Geometric analysis shows that the additional wheel substantially expands the instantaneous control authority of the magnetorquer system: in most attitudes, the combined actuators can generate three-axis torque while the wheel contributes to disturbance rejection. The 3+0, 3+1, and 3+3 architectures are compared in disturbance-inclusive 6U simulations using both vector and quaternion attitude objectives. Across the disturbance-inclusive 6U simulations, median final attitude errors ranged from 89$^\\circ$--135$^\\circ$ for 3+0, 0.72$^\\circ$--0.97$^\\circ$ for 3+1, and 0.72$^\\circ$--0.96$^\\circ$ for 3+3, demonstrating that one reaction wheel recovers most of the full configuration's nominal pointing performance. First-order sizing studies relate actuator authority to disturbance-rejection and momentum-management requirements, providing practical design guidance for the 3+1 architecture. The principal limitation of 3+1 is not nominal pointing authority but momentum management. We compare discrete pointing/desaturation mode switching, continuous pointing-and-unloading co-allocation, and a finite-horizon planner that exploits predicted magnetic geometry to jointly manage attitude error, wheel momentum, and actuator constraints. The results show that the progression from 3+0 to 3+3 is strongly nonlinear: under the conditions studied, a single reaction wheel moves system performance much closer to 3+3 than to 3+0, making 3+1 a potentially attractive SWaP-C architecture for missions whose pointing requirements are compatible with active momentum management.",
+      "external_ids": [
+        "arxiv:2612.15492"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15473",
+      "arxiv_version": "v1",
+      "title": "Fast and differentiable integrals over products of Bessel functions for cosmological inference with pylevin",
+      "authors": [
+        "Robert Reischke"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15473",
+      "abstract": "We present an update to pylevin that evaluates integrals over products of up to three Bessel functions using Levin's collocation method. Because the method is linear in the integrand, each integral becomes a fixed quadrature rule after the first call. Repeated evaluations on a CPU are two orders of magnitude faster than previously. Via JAX, the exported rules make the integrals differentiable and ready for GPUs. Additionally, we improved convergence. We benchmark pylevin on non-Limber angular power spectra, comparing with SwiftCl, Blast.jl, cloelib, and CCL, using the N5K challenge and versions of it with narrower redshift bins. On the default N5K, pylevin is the most accurate code and 3-6 times faster than the next fastest. It stays accurate for narrow bins, where codes with a fixed comoving-distance grid lose accuracy, and resolves Gaussian kernels down to $σ_χ= 25\\,$Mpc. For GLASS-like top-hat shells projected onto a $3\\times2$pt data vector for Rubin-LSST Y10, it biases the cosmological parameters by at most $0.003σ$ at $16\\,$ms per call. The Gaussian real-space $3\\times2$pt covariance of an N5K-like survey takes $4.5\\,$s on a single core, at $10^{-6}$ accuracy. For correlation-function multipoles, pylevin is 10-100 times faster than hankl on a CPU and more accurate. On a single L4 GPU, a chain of redshift-space multipoles takes $48\\,$s, about $19\\, μ$s per likelihood evaluation, of which $2\\,μ$s come from the integration with pylevin, and automatic differentiation gives the Fisher matrix at almost no extra cost. With pylevin, oscillatory integrals are no longer the bottleneck in cosmological inference.",
+      "external_ids": [
+        "arxiv:2612.15473"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15470",
+      "arxiv_version": "v1",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "authors": [
+        "Xvyuan Liu",
+        "Honglin Zhang",
+        "Zhiheng Zheng",
+        "Zhaolu Wang",
+        "Zhuohang Li",
+        "Jingbo Xu",
+        "Yuwei Du",
+        "Jianjie Fang",
+        "Xin Zhang",
+        "Rongze Tang",
+        "Wentao Jiang",
+        "Zinuo Zhang",
+        "Changxi Wen",
+        "Xinchang Zhang",
+        "Zekai Chen",
+        "Lihong Wang",
+        "Liangwei Qin",
+        "Yiping Ma",
+        "Shuohang Zhang",
+        "Haisheng Su",
+        "Fengli Xu",
+        "Chen Gao",
+        "Wei Wu",
+        "Yong Li"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15470",
+      "abstract": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Inside a constant Markov state of live RGB views and verified physical receipts, Phycoder compiles scene understanding into executable 6-DoF motion chunks while preserving native <think>, optimized by SPARK through state-aligned credit assignment, balanced thought-action gradients, and frontier self-replay with zero demonstrations, zero 3D tools, and zero manual curricula. Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow. It further reaches 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 percentage points overall and doubling initial-state robustness to 80.0%.",
+      "external_ids": [
+        "arxiv:2612.15470"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15469",
+      "arxiv_version": "v1",
+      "title": "Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping",
+      "authors": [
+        "David Cerdeño",
+        "Marina Cermeño",
+        "Karen Macías Cárdenas"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15469",
+      "abstract": "We present a general method to compute supernova cooling bounds on particles pair-produced from a thermal background, by solving the stationary Boltzmann equation from free streaming to trapping. We apply it to neutrinophilic dark fermions coupled through a $Z'$ vector mediator. For light mediators, dark fermions escape ballistically at the couplings that set the cooling bounds, so no blackbody approximation can be made, and the bounds are stronger than previous ones by up to an order of magnitude. For intermediate mediator masses, dark fermions of each energy decouple from their own surface with partners that are out of local equilibrium, and the bounds are weaker than previous ones by up to three orders of magnitude. For heavy mediators, contact annihilation and isoenergetic scattering dominate, and our bounds agree in order of magnitude with previous ones. In this regime, the full numerical solution shifts the bounds by tens of percent to a factor of a few, mainly due to in-scattering. The numerical implementation is publicly available in the code DarkCooling.",
+      "external_ids": [
+        "arxiv:2612.15469"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15479",
+      "arxiv_version": "v1",
+      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+      "authors": [
+        "Pang-Chi Lo",
+        "Kashu Yamazaki",
+        "Yash Jangir",
+        "Brian Yang",
+        "Yidi Zhang",
+        "Katerina Fragkiadaki"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15479",
+      "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotArena$\\infty$ 360 further introduces agentic scoring: rather than using foundation models to evaluate rollout videos directly, we harness a coding agent to translate natural-language tasks into deterministic programs over simulator state. These programs decompose tasks into interpretable physical milestones and measure both binary success and continuous progress without model inference at evaluation time. We instantiate 20 environments from DROID and benchmark six state-of-the-art policies spanning diverse architectures. Our experiments uncover substantial performance differences obscured by binary success alone and show that agent-generated evaluators align more closely with human judgment than VLM-based scoring does. We also pinpoint key sources of simulation-evaluation mismatch, including shadows, controller dynamics, and inference latency. Together, RobotArena$\\infty$ 360 turns existing robot datasets into programmable evaluation platforms even under limited camera views or lack of complete environment or object scans, while substantially reducing human effort and cost.",
+      "external_ids": [
+        "arxiv:2612.15479"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15477",
+      "arxiv_version": "v1",
+      "title": "An Intrinsically Active Ordered Phase on a Tree",
+      "authors": [
+        "Zac Tobias",
+        "Charles Stahl",
+        "Vedika Khemani"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15477",
+      "abstract": "We introduce a simple, spatially uniform nonreciprocal majority-vote rule on the Cayley tree that stabilizes long-range order (LRO) that cannot exist in equilibrium. The Ising model on a tree with free boundary conditions, like its one-dimensional counterpart, cannot host LRO in thermal equilibrium because it has no loops, so arbitrarily large domains can be flipped at a finite energy cost. This also limits memory times in both the chain and the tree to at most polynomial in the number of spins $N_s$, with memory loss on the tree driven by fluctuations at its extensive boundary. The possibility of overcoming such obstructions with active dynamics has a long history in one dimension, but known constructions involve complicated rules that either vary in space and time or require extremely large local state spaces. In contrast, we show that the Cayley tree provides an alternative setting in which a much simpler rule suffices: each spin just weights its parent by a factor $R$ relative to each of its $K$ children. For $R>1$, the dynamics is nonreciprocal and suppresses the inward propagation of errors, while $R< K$ preserves bulk erosion. The dynamics exhibits a rich hierarchical structure governed by nested, flipped subtrees growing and shrinking. Exploiting the self-similarity of these processes, we develop a self-consistent model that predicts an ordered phase with a strong emergent separation of timescales between successive generations, spontaneous magnetization, long-range correlations extending to the leaves, and a stretched-exponential memory time $τ_{\\mathrm{mem}} \\sim\\exp(aN_s^b)$, with $b=\\log_K R$. Numerical simulations support this picture and reveal a continuous transition out of the ordered phase. Our results demonstrate how simple local active dynamics can overcome geometric obstructions to equilibrium ordering.",
+      "external_ids": [
+        "arxiv:2612.15477"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15454",
+      "arxiv_version": "v1",
+      "title": "Chiral tuning of the Tavis-Cummings model to protect geometric phases against dissipation",
+      "authors": [
+        "Ali Martin Zynda",
+        "Fernando C. Lombardo",
+        "Paula I. Villar"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15454",
+      "abstract": "The geometric phase of an open quantum system is usually fragile, since the environment tends to make it drift away from its unitary value. In the Jaynes-Cummings model, however, it has been observed that this does not happen when the atom and the cavity are on resonance, and the structural reason for it has remained unclear. In this work we look for that reason in a more general setting, with many identical emitters coupled to a cavity with a Kerr nonlinearity and interacting with each other through Ising and dipole-dipole terms. Each sector with a fixed number of excitations and a fixed total spin behaves like a chain, in which the bare energies depend quadratically on the number of excited emitters. Two conditions on the parameters are therefore enough to make all these energies equal, for any number of emitters, and the chain then acquires a chiral symmetry. The symmetry singles out a family of states that the dynamics never leaves, and on which the geometric phase can only be zero or $π$. We show that this remains true when the system loses energy to a zero-temperature environment. Dissipation deforms the trajectory and changes its speed, but it cannot take the state out of the protected family: it can only change when the phase jumps from one value to the other, or, for states with weight on several modes, remove some of the jumps. For states of the family built from a single pair of eigenstates with opposite energies, the jumps are only slightly shifted, and the open and closed phases are identical except in the short intervals between them. We confirm this with full master-equation simulations and work out the case of two emitters in detail, where it also becomes clear that the protection is lost for initial states outside the family.",
+      "external_ids": [
+        "arxiv:2612.15454"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15453",
+      "arxiv_version": "v1",
+      "title": "VoltEDA: Nonlinear Electrodermal Activity Decomposition Using Volterra-Laguerre Modeling",
+      "authors": [
+        "Youngsun Kong",
+        "Yongbin Lee",
+        "I-Ping Chen",
+        "Ki H. Chon"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15453",
+      "abstract": "Common decomposition methods for electrodermal activity (EDA), which reflects sympathetic sudomotor activity, assume linear driver-response dynamics. We developed VoltEDA, a Volterra-Laguerre framework modeling nonlinear interactions among delayed sudomotor inputs. We compared VoltEDA with seven benchmarks using synthetic recordings, experimental heat-pain data (87 participants), and clinical dental-pain data (103 participants). In clean simulations, VoltEDA achieved significantly lower phasic errors than all benchmarks and lower tonic errors than most. The nonlinear third-order model achieved significantly higher median driver F1 (0.68) than the linear first-order model and all benchmarks (up to 0.49). Across pain datasets, VoltEDA captured significantly greater increases in phasic activity relative to prestimulus baseline than several benchmarks, particularly during stronger stimulation, suggesting improved isolation of stimulus-evoked responses. Nonlinear second- and third-order models showed favorable driver sparsity compared with the linear first-order model and most benchmarks. These findings suggest nonlinear modeling improves EDA decomposition, supporting affective state assessment and physiological monitoring.",
+      "external_ids": [
+        "arxiv:2612.15453"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15431",
+      "arxiv_version": "v1",
+      "title": "Immersa.jl: an auto-differentiable 2D/3D fluid-structure interaction solver",
+      "authors": [
+        "Nick O'Brien",
+        "Arturo Machado Burgos",
+        "Azzurra Meo",
+        "Andres Goza"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15431",
+      "abstract": "Immersa.jl is a Julia simulation package for problems where a moving or deforming body interacts with a surrounding fluid. Examples include flexible wings, vibrating structures, and engineered materials whose motion changes the surrounding flow. These problems are challenging because the fluid domain changes as the structure moves, and resolving this moving boundary can make conventional body-fitted mesh approaches expensive or difficult to automate. Immersa.jl addresses this challenge using immersed boundary (IB) methods. In these methods, the fluid is solved on a fixed Cartesian grid while the immersed structure is represented by a set of Lagrangian points. The fluid and structure exchange force and velocity, allowing the solver to handle moving boundaries without regenerating the fluid mesh. The package implements the Immersed Boundary Projection Method (IBPM), as introduced by Taira and Colonius (2007) and further developed by Colonius and Taira (2008), together with the strongly coupled fluid-structure interaction (FSI) approach described by Goza and Colonius (2017). The software is designed for research workflows involving, among other applications, fluid-metamaterial interaction (FMI), fundamental aerodynamic problems, and the development and assessment of novel IB methodologies, providing support for prescribed structural motion in both two and three dimensions, as well as strongly coupled FSI in two dimensions. The framework enables execution on both CPUs and GPUs through backend-agnostic kernels and incorporates forward-mode automatic differentiation to facilitate sensitivity analysis and gradient-based workflows. Support for expanded automatic differentiation capabilities, such as reverse-mode differentiation, and extended GPU functionality, is planned for future releases.",
+      "external_ids": [
+        "arxiv:2612.15431"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15406",
+      "arxiv_version": "v1",
+      "title": "Screened massive expansion of Yang-Mills theory in first-order form",
+      "authors": [
+        "S. Martins-Filho",
+        "G. Krein"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15406",
+      "abstract": "Yang-Mills theory has long served as a laboratory for exploring gravity. In its first-order formulation, this analogy becomes particularly structural: in both theories, the introduction of an auxiliary field reduces all self-interactions to a single momentum-independent cubic vertex. Here, we consider Yang-Mills theory, whose infrared behavior is known from lattice simulations, to test in this formulation the screened massive expansion, a nonperturbative approach that uses only perturbative tools. First, we show that renormalizing the gauge field, the ghosts and the coupling as in the second-order theory makes all Green's functions of the gauge field finite to all orders, while the auxiliary field needs no renormalization. In the screened massive expansion at one loop order, the divergent mass terms cancel, so that no mass counterterm is needed, and the gluon propagator is finite and nonzero at zero momentum, a behavior usually interpreted as the dynamical generation of a gluon mass. Moreover, we show that graphs with external auxiliary-field legs do not contribute to this screened mass, to all orders. With the mass scale $m$ fixed by the lattice data for $\\mathrm{SU}(3)$, the gluon and ghost dressing functions are well reproduced. This allows us to compute, without further parameters, the Taylor coupling and the Schwinger function, both in agreement with the lattice in the infrared. The latter shows that the gluon propagator violates reflection positivity, changing sign at $t \\simeq 1.2$ fm. Although the mass parameter $m$ differs considerably between the first- and second-order formulations, the gauge-independent poles of the gluon propagator remain close.",
+      "external_ids": [
+        "arxiv:2612.15406"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15442",
+      "arxiv_version": "v1",
+      "title": "Intertwined Substructures and Hub-Filament Systems Associated with Star Formation in the Massive Filament G351.77$-$0.53",
+      "authors": [
+        "A. K. Maity",
+        "L. K. Dewangan",
+        "Ram K. Yadav",
+        "O. R. Jadhav",
+        "N. A. Sandoval-Garrido",
+        "D. K. Ojha",
+        "Amelia M. Stutz",
+        "H. Sano",
+        "Saurabh Sharma"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15442",
+      "abstract": "We present a detailed observational study of the massive filament G351.77$-$0.53 (hereafter G351). The spatial distribution of young stellar objects (YSOs) indicates active star formation along the filament, with enhanced activity concentrated in localized regions. G351 hosts several massive clumps identified as potential or ongoing sites of massive star formation. The critical line-mass analysis suggests that the filament is near-critical to marginally supercritical, consistent with its relatively low star formation efficiency. The Spitzer 8$μ$m image reveals filamentary substructures in G351, while ALMA N$_2$H$^{+}$(1-0) observations reveal that the velocity-coherent filamentary structures exhibit an intertwined morphology within the massive filament. The intersections of these substructures are spatially associated with massive clumps and peaks in the YSO surface density. Using N$_2$H$^{+}$(1-0) data, we identify multiple parsec-scale candidate hub-filament systems (HFSs) in G351. Fitting the N$_2$H$^{+}$(1-0) spectra with SCOUSEPY reveals multiple Gaussian velocity components. The number of velocity components and the velocity dispersion both increase toward the hubs. In the outer filamentary regions, relative motions between distinct velocity components make a substantial contribution to the kinetic energy. These kinematic features are possibly associated with the merging of parsec-scale filaments during HFS formation. Overall, G351 is an intriguing massive filament with intertwined filamentary substructures and several parsec-scale candidate HFSs. These intertwined substructures, together with small-scale (~1 pc) filamentary gas flows, may contribute to the formation of high-density regions conducive to massive star formation.",
+      "external_ids": [
+        "arxiv:2612.15442"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15435",
+      "arxiv_version": "v1",
+      "title": "MAICoS: A toolkit for the Molecular Analysis of Interfacial and Confined Systems",
+      "authors": [
+        "Henrik Stooß",
+        "Philip Loche",
+        "Adyant Agrawal",
+        "Maximilian R. Becker",
+        "Kira Fischer",
+        "Simon Gravelle",
+        "Philipp Stärk",
+        "Alexander Schlaich"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15435",
+      "abstract": "We present MAICoS (Molecular Analysis for Interfacial and Confined Systems), an open-source Python library for analyzing molecular simulations of interfacial and confined systems. Built on MDAnalysis, MAICoS computes density, velocity, orientation, and dielectric profiles in planar, cylindrical, and spherical geometry as well as planar and cylindrical pair distribution functions. All analyses build on common geometric base classes, which provide the coordinate transformation, the spatial discretization, and statistical error estimates that can include the covariances between observables. New analyses inherit this infrastructure directly. Physical unit tests against analytically known results safeguard all modules. Since all geometries are treated within the same framework, interfacial quantities of different systems become quantitatively comparable. Here, we demonstrate this for water at a lipid bilayer, in carbon nanotubes, between graphene sheets, and for a water droplet in hexane. Consistently constructed Gibbs and dielectric dividing surfaces show that the axial dielectric dividing surface in a carbon nanotube lies $2.0 \\pm 0.1\\,\\mathring{\\mathrm{A}}$ outside the Gibbs dividing surface, as at planar graphene, whereas at the lipid bilayer both dielectric dividing surfaces lie inside it. For the droplet, the Laplace compression of the water core yields an interfacial tension of $49\\,\\mathrm{mN\\,m^{-1}}$, close to the experimental value, and the electrostatic interfacial potential of $-0.35\\,$V agrees with that of the planar water-hexane interface. Spatially resolved pair distribution functions show how the hydrogen-bond network flattens at graphene and how water in narrow nanotubes forms stacked rings and helical chains. Besides presenting MAICoS itself, we show how the performed analyses can serve as input for effective models relevant for coarse-graining and analytical theories.",
+      "external_ids": [
+        "arxiv:2612.15435"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15416",
+      "arxiv_version": "v1",
+      "title": "\\item Line-shaped heater reduces the dimensionality of heat flow",
+      "authors": [
+        "Simon Freund",
+        "Pubali Chaudhury",
+        "Mariano Campoy Quiles",
+        "Markus Retsch",
+        "Juan Sebastián Reparaz"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15416",
+      "abstract": "Heat transport in low-symmetry crystals, layered materials, and nanostructures is inherently direction-dependent. Quantifying the in-plane and cross-plane thermal conductivity requires measurements that isolate heat flow along a well-defined direction, ideally without contact. Frequency-domain thermoreflectance (FDTR) with a line-shaped heater confines heat flow perpendicular to the line, and its beam-offset variant (BO-FDTR), probing at offsets much larger than the beam widths, is highly sensitive to in-plane heat flow. Here, we extend the analysis of BO-FDTR in three respects. First, we develop a multilayer Green's function analysis that accounts for the finite heater length; restricting the fit to large offsets with a free constant at each frequency makes it insensitive to the beam widths. For gold-coated glass, a crossover between gold- and glass-dominated lateral heat flow enables the simultaneous determination of the thermal conductivities of transducer and substrate, and we give an empirical criterion predicting the crossover frequency. Second, line- and point-shaped heaters on a 2 μm thick Si membrane yield diffusivities that agree within 5 %, and their independent extraction from amplitude and phase provides an internal validation. We further establish the minimum heater length for undistorted phase and amplitude trends, approximately ten and four thermal penetration depths, respectively. This material-independent design rule quantitatively explains the low-frequency deviations observed on two membranes with very different diffusivities. Third, we introduce an ultrathin, non-percolating gold nanoparticle transducer that ensures sample-dominated in-plane heat transport, preserving a single-material analysis for transparent samples, as demonstrated for a 50 nm thick SiNx membrane.",
+      "external_ids": [
+        "arxiv:2612.15416"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15488",
+      "arxiv_version": "v1",
+      "title": "On the science of autonomous research and discovery I",
+      "authors": [
+        "Tianze Jiang",
+        "Dayal Singh Kalra",
+        "Dhruva Karkada",
+        "Ethan Lake",
+        "Noam Levi",
+        "Boris Shigida",
+        "Sanae Lotfi",
+        "Andrey Gromov"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15488",
+      "abstract": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details of the task and agent, monitor the idea diversity of solutions, and tune the task structure from fully sequential to fully parallelizable. We (empirically and theoretically) find that continual learning monotonically increases up to a certain time and compute scale, after which it saturates and switches to an extremal value behavior, where growth is driven by generation of novel ideas. Looking into where fresh ideas are generated, we define core diversity metrics that allow us to measure diversity collapse and cluster ideas into identifiable families. Finally, we characterize multiagent acceleration by a tradeoff between computational cost and time and show that compute efficiency and acceleration exhibit a power law scaling with the agent count. In our synthetic model, we find that a tuned single agent is almost always more compute efficient than a multiagent team, while the computational cost of acceleration from parallelization depends on the communication pattern, agent strategy, and the task.",
+      "external_ids": [
+        "arxiv:2612.15488"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15458",
+      "arxiv_version": "v1",
+      "title": "Sharp mediation analysis with recanting witnesses",
+      "authors": [
+        "Alexander W. Levis",
+        "Matteo Bonvini"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15458",
+      "abstract": "Causal mediation analysis invariably relies on strong untestable identifying assumptions. The standard approach for point identifying natural direct and indirect effects assumes that there are no recanting witnesses, that is, post-treatment confounders of the mediator-outcome relationship; in practice, we argue that one should expect there to be many such variables. Alternatives include replacing estimands with less interpretable but identifiable randomized analogues, or assuming the treatment decomposes into components that do not simultaneously affect the same post-treatment confounders. Here, we pursue partial identification of readily interpretable mediation quantities: (i) natural path-specific effects under a nonparametric structural equation model with independent errors, and (ii) separable effects under a weaker model but assuming that the treatment can be decomposed into two distinct components. For (ii), we allow both components to impact the same set of post-treatment confounders. For path-specific effects, we show that sharp bounds arise as solutions to a challenging optimal transport problem. We provide a general solution by regularizing the bound functionals using entropic optimal transport, and derive flexible, nonparametric efficient estimators for the smoothed bounds. Under the separable effects model, we show that sharp bounds can remain quite uninformative. As a partial remedy, we propose a new, interpretable sensitivity analysis model that can improve inference, and develop nonparametric estimators of the resulting bound quantities. Our development demonstrates the added identifying strength of the cross-world independence assumptions in the independent errors model. Finally, we illustrate the proposed methods in simulations and in the National Job Corps Study, examining pathways from randomized program assignment to year-3 earnings through second-year employment.",
+      "external_ids": [
+        "arxiv:2612.15458"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15457",
+      "arxiv_version": "v1",
+      "title": "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement",
+      "authors": [
+        "Adrià Delhom",
+        "Álvaro Parra-López",
+        "Patricia Ribes-Metidieri",
+        "Ivan Agullo"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15457",
+      "abstract": "Quantum field theory predicts that any two disjoint spatial regions are entangled in the vacuum, regardless of their separation. This structure has not been tested experimentally. We propose a protocol to measure entanglement between local field modes in atomic Bose--Einstein condensates (BECs) and quantum fluids of light, whose long-wavelength acoustic excitations realize a quantum field. The protocol combines existing Gaussian tomography techniques that reconstruct the state of this acoustic field with recent theoretical results on which localized modes are entangled. We assess it on the platforms used in three recent experiments, accounting for thermal noise and finite measurement precision. In the one- and two-dimensional atomic BECs, we find that temperature---rather than measurement precision---is the limiting factor. Subsystems made of many localized modes remain entangled up to 5.4 and 6.8 nK, respectively, and, using a Gaussian error model, we find that their entanglement can be detected at three standard deviations up to 4.8 and 5.6 nK, a factor of two to three below the operating temperatures. Both threshold temperatures are of the order of $\\hbar c_s/k_B R$, with $R$ the size of the modes and $c_s$ the speed of sound, so smaller modes raise the signal. In one dimension, an imaging resolution of about 1$μ$m would bring the detection threshold to 12 nK, close to the 14 nK at which the experiment operates. In a driven-dissipative polariton fluid, whose steady state is not thermal, the requirement is on precision instead. Neglecting the excitonic reservoir and the lattice phonons, and within the same error model, entanglement can be detected at three standard deviations for relative errors in the reconstructed second moments below 13\\%. Our analysis thus provides a quantitative roadmap toward the first direct observation of vacuum entanglement in quantum field simulators.",
+      "external_ids": [
+        "arxiv:2612.15457"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.15404",
+      "arxiv_version": "v1",
+      "title": "Gaussian and Brownian limits in real-analytic dynamics of zero topological entropy",
+      "authors": [
+        "Matthew J. Colbrook",
+        "George Stepaniants"
+      ],
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15404",
+      "abstract": "We construct a real-analytic flow on a closed five-dimensional manifold. The flow and its time-$1/m$ maps, $m=1,2,\\ldots$, have zero topological entropy and preserve a common analytic volume form of mass one. For each system we prove joint Brownian limits for the rescaled paths of centred smooth observables and the classical scalar central limit theorem (CLT) for centred $C^5$ observables. Each system admits an analytic observable of positive limiting variance. The flow solves a problem posed by Dolgopyat, Fayad and Kanigowski, and its time-one map answers Thouvenot's question of whether a smooth volume-preserving diffeomorphism with the classical CLT for all smooth observables must have positive metric entropy. The time-$1/m$ maps converge to the identity in $C^\\infty$ as $m\\to\\infty$. Sublinear Birkhoff sums of a step function over a self-similar interval exchange give the entropy bound. Counting partial sums near their maximum controls close returns of the fibre cocycle and hence correlations. Abel--Jacobi coordinates give explicit equations on a compact real-analytic five-dimensional submanifold of $\\mathbb R^{20}$. On the chosen base surface, the cohomology classes of closed one-forms of mean zero along the base flow have a single expanding direction under Rauzy induction. The flow associated with a mean-zero closed analytic one-form satisfies the weak invariance principle for all smooth observables exactly when the form's class has a nonzero component in this direction. When this component vanishes, an observable from a Laplace eigenfunction has a nondegenerate limit on the scale $T^s$, $1/2<s<1$. We determine how its limiting variance grows as the form tends to zero along the expanding direction. Varying the interval exchange gives infinitely many growth exponents for the integral of the form along the base flow.",
+      "external_ids": [
+        "arxiv:2612.15404"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-10T23:05:18+08:00",
+      "last_seen_at": "2026-12-10T23:05:18+08:00"
+    },
     {
       "source": "arxiv",
       "arxiv_id": "2612.13700",
@@ -9222,7 +9722,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-09T20:20:40+08:00",
+    "at": "2026-12-10T23:05:18+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -9238,9 +9738,9 @@
       "MLS-MPM",
       "projective dynamics cloth"
     ],
-    "fetched": 112,
-    "merged": 26,
-    "new": 13
+    "fetched": 92,
+    "merged": 23,
+    "new": 17
   },
   "topic": "game technology: physics simulation, real-time rendering, global illumination",
   "schema_version": 1
