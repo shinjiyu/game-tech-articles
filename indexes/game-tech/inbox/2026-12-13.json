@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-13",
+  "run": {
+    "at": "2026-12-13T22:16:48+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 56,
+    "merged": 24,
+    "new": 1
+  },
+  "new_candidates": [
+    {
+      "source": "semanticscholar",
+      "arxiv_id": "",
+      "doi": "10.1115/detc2026-193768",
+      "title": "Physics-Based Origami Simulation With Material Point Method",
+      "authors": [
+        "Nicolas Hochuli",
+        "Pawel Golla",
+        "T. Stanković"
+      ],
+      "published": "2026-08-23",
+      "url": "https://www.semanticscholar.org/paper/58cfd4a34e41fbcc6467ebbf85fc39f505175f2c",
+      "abstract": "This paper investigates the use of the Moving Least Squares Material Point Method (MLS-MPM) for the simulation of multi-material origami structures with stiff faces and compliant hinges. An origami-specific modeling pipeline is developed to convert an arbitrary crease pattern into a material-point representation suitable for MLS-MPM, including geometry initialization, face-hinge material assignment, kinematic prefolding using the Principle of Three Units (PTU), boundary conditions, quasi-static loading, and stress post-processing. The objective is to assess whether MLS-MPM can provide a physics-based simulation framework for origami that captures material response and continuum effects beyond purely kinematic descriptions. The approach is first validated on a cantilever beam benchmark under quasi-static loading by comparison with linear static finite element simulations. The results show that MLS-MPM reproduces beam displacement and von Mises stress distributions with close agreement across stiffness values representative of the hinge and face materials. The validated MLS-MPM is then applied to three origami patterns. For these case studies, the simulated folding behavior is compared against the PTU kinematic simulation in terms of fold angles and qualitatively against multi-material fused-filament fabricated origami prototypes. The results show that MLS-MPM captures the overall folding kinematics while additionally resolving hinge-localized stress concentrations, face compliance, and continuum-related deviations from ideal rigid folding.",
+      "external_ids": [
+        "s2:58cfd4a34e41fbcc6467ebbf85fc39f505175f2c",
+        "doi:10.1115/detc2026-193768"
+      ],
+      "sources": [
+        "semanticscholar"
+      ],
+      "matched_keywords": [
+        "MLS-MPM"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-13T22:16:48+08:00",
+      "last_seen_at": "2026-12-13T22:16:48+08:00"
+    }
+  ]
+}
