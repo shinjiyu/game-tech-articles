@@ -1,0 +1,411 @@
+{
+  "date": "2026-12-14",
+  "run": {
+    "at": "2026-12-14T23:14:39+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 102,
+    "merged": 22,
+    "new": 14
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.19021",
+      "arxiv_version": "v1",
+      "title": "Individualized predictive uncertainty via distributional random forests",
+      "authors": [
+        "Erin Craig",
+        "Jeffrey Näf",
+        "Snigdha Panigrahi"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.19021",
+      "abstract": "Reliable prediction requires knowing not only what to predict but how much to trust each prediction. Yet, under latent heterogeneity, conformal methods targeting marginal coverage can undercover where predictions are least reliable, yield unnecessarily wide intervals where predictions are accurate, or both. Pretrained foundation models offer distributional predictions but lack calibration guarantees and are black boxes, preventing users from inspecting, assessing, or tuning uncertainty estimates. We propose distributional random forest prediction intervals (DRF-PI), a method for constructing prediction intervals around any base model without parametric distributional assumptions. DRF-PI fits a single forest to construct and locally recalibrate intervals, requiring no additional data splitting or model fitting. Our construction uses scalar-valued forest weights that capture similarity in conditional residual distributions between test points and observed data points, revealing subgroups with similar uncertainty. Our theory guarantees asymptotic conditional coverage at any given test point, uniformly over miscoverage levels. Across simulations, real-world benchmarks, and a large pan-cancer study, DRF-PI adapts to unknown heterogeneity, achieving more reliable coverage across test points than competing methods while consistently producing narrower intervals where the base model predicts accurately.",
+      "external_ids": [
+        "arxiv:2612.19021"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.19022",
+      "arxiv_version": "v1",
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "authors": [
+        "Guoyue Xu",
+        "Renzheng Zhang",
+        "Yuhan Liu",
+        "Sobin Alosious",
+        "Mengzhao Jia",
+        "Zehong Wang",
+        "Qian Ouyang",
+        "Yanfang Ye",
+        "Meng Jiang",
+        "Tengfei Luo"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.19022",
+      "abstract": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. In each round, the agent defines a candidate polymer family with a substructure query and selects a batch of polymers ranked by a graph neural network (GNN) trained on MD data. It then revises its search from categorical MD outcomes, which indicate whether each result is above, near, or below a set target. We ran two independent campaigns, each with four thermal-conductivity targets from 0.45 to 0.60 W/(m K) and a budget of 80 MD evaluations. The agent cleared all four targets with 27 and 30 evaluations, respectively. In the first campaign, it explored aramids in all three rounds, and 12 of its 27 candidates were at or above 0.45 W/(m K), whereas none of 30 randomly selected polymers was. In the second, it explored para-aramids for three rounds without clearing 0.50 W/(m K), then switched to rigid-rod polyimides and cleared the remaining targets in one round. As a control for this switch, we continued down the GNN ranking of the para-aramid family without the agent. None of the 26 further candidates cleared the 0.55 W/(m K) target. Because the harness recorded each query, batch, and rationale before MD, the record shows how the agent made these search decisions.",
+      "external_ids": [
+        "arxiv:2612.19022"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18995",
+      "arxiv_version": "v1",
+      "title": "Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control",
+      "authors": [
+        "Juan E. Arias-Martinez",
+        "Mi'Kayla Word",
+        "Patrick J. Skrodzki",
+        "Pamela Bowlan",
+        "Mark W. Smith",
+        "Laura M. McCaslin",
+        "Constantin Brif"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18995",
+      "abstract": "Since the early days of ultrafast pulse shaping technology, scientists have sought to tailor laser pulses to precisely control molecular dynamics. Theoretical calculations have played a key role towards this goal by providing insights into the control mechanisms. However, accurately modeling the laser-driven quantum dynamics in molecules remains a challenge and particularly so for the outstanding problem of spectroscopically differentiating the dynamics of isotopologues containing heavy elements. In this work, we present a theoretical framework for isotope-selective quantum control of ultrafast vibrational processes in the uranyl ion, enabling us to design optimally shaped IR pulses that steer the dynamics in a manner that enhances, on demand, a spectroscopic signature of $^{235}$UO$_{2}^{2+}$ over $^{238}$UO$_{2}^{2+}$ or vice versa. Our approach combines high-level electronic structure theory, simulations of vibrational quantum dynamics driven by a time-dependent IR pulse in a non-perturbative regime, and global methods for multiobjective optimization. Through this numerical analysis, we discover an optimal control mechanism that employs ultrafast vibrational excitation of the IR-active asymmetric stretch mode of UO$_{2}^{2+}$ followed by isotope-selective de-excitation, producing a large relative difference in the residual population of the first excited vibrational state between the two isotopologues. This effect, which can be detected spectroscopically, is stronger if ions are initially aligned by a preliminary pulse. While the isotope-selective spectral enhancement reported here is calculated in a small, gas-phase model system, the key findings can translate to larger uranyl complexes and condensed-phase environments, provided that vibrational coherence times are extended to about $2$~ps by cooling.",
+      "external_ids": [
+        "arxiv:2612.18995"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "ray tracing global illumination",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18977",
+      "arxiv_version": "v1",
+      "title": "Quantum Correlations Beyond Entanglement Generated in a Raman-Driven Quantum Beat Laser",
+      "authors": [
+        "Faiza Saleem",
+        "Shakir Ullah",
+        "Fazal Ghafoor"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18977",
+      "abstract": "Entanglement and quantum discord characterize distinct forms of quantum correlations that serve as resources in various quantum information processing protocols. In this work, we investigate their dynamics in a Raman-driven quantum beat laser with initially uncorrelated single-mode Gaussian states of the cavity field. Using the covariance matrix formalism, we find that the correlations exhibit damped oscillations. Within the driving range considered, increasing the Rabi frequency of driving Raman-fields enhances both correlations and advances the first entanglement extinction, while their relative phase facilitates controlled switching between entangled and separable states. Gaussian discord remains nonzero during finite intervals in which the cavity modes are separable, providing an explicit example of quantum correlations beyond entanglement. Greater nonclassicality of the input modes strengthens entanglement, whereas input purity has little influence at fixed nonclassicality within the regimes studied. It is further observed that cavity losses suppress the revivals of entanglement. The numerical study uses experimentally motivated cavity scales together with stated gain-medium and input-state assumptions. These results identify coherent driving as a means of controlling continuous-variable quantum correlations beyond entanglement.",
+      "external_ids": [
+        "arxiv:2612.18977"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18953",
+      "arxiv_version": "v1",
+      "title": "Resilient Planning of Heterogeneous Robot Teams Under Signal Temporal Logic Specifications",
+      "authors": [
+        "Yibo Zhang",
+        "Naifu Zhang",
+        "Jinting Guan",
+        "Xiao Yu"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18953",
+      "abstract": "Online emergency-response missions necessitate heterogeneous robot teams to adapt to dynamic task arrivals and deletions under stringent temporal constraints while ensuring safety. However, directly solving the coupled task-allocation and trajectory-optimization problem is computationally intractable due to its inherent combinatorial complexity. This paper investigates the resilient planning problem for heterogeneous multi-robot teams subject to signal temporal logic (STL) specifications. We propose a hierarchical two-layer framework: at the mission level, a task planner updates robot queues by lexicographically minimizing temporal-relaxation (TR) metrics for bounded dwell-window shrinkage; at the execution level, a path planner guarantees inter-robot safety via a control barrier function (CBF)-based safety filter. The synergy between these layers enables real-time adaptation to safety-induced delays and dynamic mission updates. Simulation results demonstrate the efficacy and resilience of the proposed framework, achieving high budget-admissible task completion rates while maintaining collision-free execution.",
+      "external_ids": [
+        "arxiv:2612.18953"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18932",
+      "arxiv_version": "v1",
+      "title": "Emergent trade-offs between expansion and separation phases for orientational order of proliferating disks",
+      "authors": [
+        "Tobias Büchner",
+        "Lukas Hupe",
+        "Jonas Isensee",
+        "Philip Bittihn"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18932",
+      "abstract": "Collective dynamics in proliferating cellular matter are driven by volumetric growth, steric repulsion, and division-induced fluidization, which generate macroscopic orientational order when coupled with shape anisotropy. While this is well established for permanently elongated cells, many dividing cells, including cocci and eukaryotic cells, are born roughly spherical and acquire shape anisotropy only transiently before division. Here, we investigate collective alignment when cellular anisotropy is transient, using a minimal model of initially round cells that undergo isotropic expansion and anisotropic elongation sequentially without inheriting their division orientation. Under self-generated shear in confinement, we find an optimum in the nematic order parameter when cells grow isotropically for approximately 40% of their lifetime. We attribute this maximum to the interplay between finite alignment times and microscopic shear-rate fluctuations: randomized orientations at birth and brief elongation times limit alignment with the shear flow, while rapid isotropic expansion and undirected elongation locally perturb it. Our results demonstrate how transient growth dynamics control macroscopic ordering and suggest a purely mechanical pathway by which cells could regulate alignment with external cues.",
+      "external_ids": [
+        "arxiv:2612.18932"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18982",
+      "arxiv_version": "v1",
+      "title": "Why $\\sqrt{2}$ has no Ford circle",
+      "authors": [
+        "Oleg N. Kirillov"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18982",
+      "abstract": "The Ford circles over the convergents 1, 3/2, 7/5, 17/12, ... of $\\sqrt{2}$ form a chain of touching circles, and their contact points all lie on the semicircle $x^2+y^2=2$, $y>0$. If $\\sqrt{2}$ were a fraction $a/b$, its Ford circle would rest at the endpoint $(\\sqrt{2},0)$ of this semicircle, and a short circle inequality shows that it would contain the contact point $T_{b-1}$. This contradicts the fact that Ford discs have disjoint interiors, and so gives a visual proof that $\\sqrt{2}$ is irrational, with the contradiction located at an explicit point. The concyclicity, a case of a theorem of Piña, follows in two lines from Lagrange's identity. The note compares the argument with Ford's classical vertical-line picture and ends with classroom questions, among them the same proof for $\\sqrt{m^2+1}$. It is aimed at sixth-form and first-year university students.",
+      "external_ids": [
+        "arxiv:2612.18982"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18981",
+      "arxiv_version": "v1",
+      "title": "An average-atom formulation of angular-dependent potentials for random alloys",
+      "authors": [
+        "Joni Kaipainen",
+        "Lassi Linnala",
+        "Anssi Laukkanen",
+        "Tatu Pinomaa"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18981",
+      "abstract": "Average-atom interatomic potentials describe random substitutional alloys by effective host atoms, making configurationally averaged properties accessible without extensive sampling. We derive an average-atom formulation of angular-dependent potentials for independent site occupations at fixed atomic positions, describing average sites and real atoms within one model. The pair and angular energies are averaged exactly, including an additional pair interaction arising from occupation fluctuations. The nonlinear embedding energy is approximated by a parameter-free Gaussian-averaged embedding, evaluated in closed form for tabulated potentials. At the reference lattices of four W-Mo-Nb compositions, the resulting host differs from the fixed-position random-alloy reference means by at most 0.1 meV/atom in energy and about 0.3 GPa in the clamped-atom elastic constants, substantially improving upon mean-field embedding. After independent relaxations, we distinguish averaging errors from configuration-dependent relaxation effects, which produce property-dependent offsets reaching approximately 0.1 eV for vacancy formation energies and up to 17 % for individual elastic constants. At stacking faults, the homogeneous host relaxes collectively, whereas the local chemical environments of the random alloy distribute the onset of relaxation over a range of slip displacements. Real solutes embedded in the host provide efficient estimates of solute energies, misfit volumes and solute-fault interactions, enabling composition maps and high-throughput screening of alloy properties and strengthening inputs.",
+      "external_ids": [
+        "arxiv:2612.18981"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18961",
+      "arxiv_version": "v1",
+      "title": "Inverse design of graphen-based subwavelength photothermoelectric detectors",
+      "authors": [
+        "Mikhail Lukianov",
+        "Dmitry Svintsov",
+        "Kirill Kapralov"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18961",
+      "abstract": "Graphene photodetectors with geometrically designed metal contacts provide a zero-bias photothermoelectric response and are now realized systematically from the infrared to the sub-terahertz range. Still, their contact geometry is chosen intuitively or by parameter sweeps, which become computationally expensive as the number of design parameters grows. Here, we develop an adjoint inverse-design pipeline for subwavelength detector arrays that couples the quasistatic electrodynamics of the patterned graphene-metal sheet, the heat flow in the sheet and the substrate, and the photocurrent generation described by the Shockley-Ramo theorem. We apply it to maximize the photocurrent per unit area of a 130~GHz graphene detector and find simple rules for its geometry. The sharpest source tip, set on a thin rod, should face the drain as closely as lithography allows, and the cell should match the sheet impedance to its electromagnetic environment, which brings the absorption to its matching limit. Surprisingly, a small gap does not cancel the signal, because the photocurrent is set by current-weighted edge temperatures rather than by peak temperatures. Beyond the photocurrent, the pipeline can be used to optimize subwavelength photothermoelectric detectors for other figures of merit, such as the noise-equivalent power or the responsivity averaged over a frequency band.",
+      "external_ids": [
+        "arxiv:2612.18961"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.19020",
+      "arxiv_version": "v1",
+      "title": "Landau model of the electroweak phase transition",
+      "authors": [
+        "Johann Rafelski",
+        "Jeremiah Birrell"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.19020",
+      "abstract": "We show that Landau's theory of continuous phase transitions, developed for magnets and superconductors, describes the melting of the Higgs vacuum condensate in the hot early Universe. We take the transition temperature from lattice simulations of the Standard Model and the coefficient of the thermal Higgs mass from textbook thermal field theory. The lattice condensate between $140$ and $155$ GeV then follows the Landau law with an effective Higgs self-coupling equal to its vacuum value within a few per cent, once a constant that relates the lattice observable to the condensate is allowed for. Without further input the Landau condensate predicts that baryon-number violation stops between $130$ and $139$ GeV, in agreement with the lattice value $131.7\\pm2.3$ GeV; at the lattice value the Landau condensate gives a sphaleron barrier of $43.5$ times the temperature, in the middle of the range expected from the semiclassical rate. We explain why such a simple description is effective: the electroweak plasma screens the gauge fields, and this removes each term that would otherwise spoil the Landau form.",
+      "external_ids": [
+        "arxiv:2612.19020"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18976",
+      "arxiv_version": "v1",
+      "title": "Universal logic with the toric code",
+      "authors": [
+        "Kiran Amin",
+        "Andrew Patterson",
+        "Ophelia Crawford",
+        "Annie Ray",
+        "Daniel Sabsovich"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18976",
+      "abstract": "In this work, we introduce a novel technique we call cylindrisation to decouple the two logical qubits of the toric code during syndrome extraction, and present a unified framework for addressable logic with the toric code. We report numerical simulations of our addressable transversal Clifford operations under $p=0.1\\%$ circuit-level, uniform depolarising noise and find that they consistently outperform the corresponding logical operations on the rotated planar code, while being competitive with existing methods for addressable logic in the toric code. Moreover, for a fixed target logical error probability at $p=0.1\\%$, we find that the toric code is $1.3$-$5\\times$ more qubit efficient than the rotated planar code for logic and memory. We also introduce novel techniques for magic state cultivation in the toric code that outperform previous methods for cultivation in the planar code. In particular, we achieve a logical error probability of $5.9\\times10^{-7}$ per $|T\\rangle$ state at an expected volume cost of $1.6\\times10^{3}$ qubit-rounds for $p=0.1\\%$. Combined with the known transversal global Clifford operations of the toric code, this allows fast and parallel teleportation of T gates into the toric code, including an addressable S correction as necessary. We use our novel framework for addressable logic to present a universal gate set for the toric code enabling flexible, low-depth compilation that exploits the parallelisability as well as addressability of the toric code.",
+      "external_ids": [
+        "arxiv:2612.18976"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18971",
+      "arxiv_version": "v1",
+      "title": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization",
+      "authors": [
+        "Ayan Kumar Dutta",
+        "Ketan Rajawat"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18971",
+      "abstract": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluations are expensive. Local generative surrogates provide approximate gradients, but learning them in the full parameter space can require many evaluations. To address this issue, we put forth two surrogate-based stochastic subspace descent algorithms, SSD-STORM and SSD-AdaSTORM, that combine local learning in random subspaces with recursive variance reduction. A key ingredient is the construction of a common surrogate around two successive iterates, which provides the coupled gradient estimates required by the momentum update. Under smoothness and surrogate-gradient assumptions, we establish iteration complexities of $\\tilde{\\mathcal{O}}(α/ε^2+ασ/ε^3)$ and $\\mathcal{O}(α/ε^3)$, respectively, for obtaining $\\mathbb{E}\\|\\nabla f(\\hat{\\mathbf{x}})\\|\\leqε$, where $α=d/\\ell$ is the ratio of the ambient dimension to the sampled-subspace dimension and $σ^2$ is the reduced-gradient variance parameter. The adaptive variant does not require bounded gradients or prior knowledge of the smoothness and variance constants. Numerical experiments on synthetic and real-world benchmarks demonstrate improved target attainment and simulator-evaluation efficiency over the considered baselines.",
+      "external_ids": [
+        "arxiv:2612.18971"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18947",
+      "arxiv_version": "v1",
+      "title": "Evidence for the First GeV Gamma-ray Signal from a Thermonuclear Supernova",
+      "authors": [
+        "Milena Crnogorčević",
+        "Ariel Goobar",
+        "Tim Linden"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18947",
+      "abstract": "Type Ia supernovae that interact with dense circumstellar material (SNe Ia-CSM) can drive fast shocks into dense gas. Such collisions could efficiently produce $γ$-rays. However, GeV emission has not yet been observed from a thermonuclear supernova. Using 154 days of Fermi-LAT data, we search for $γ$-rays from SN 2026sqf, the closest observed SN Ia-CSM (19 Mpc), in the starburst galaxy NGC 3310. We find a hard $γ$-ray excess at the supernova position that appears only after its discovery, with a local significance of $3.8σ$ above 1 GeV. Optimizing the time window and energy threshold, and correcting for the resulting trials factor, yields an estimated post-trial significance of $\\approx3.7σ$. The photon arrival times within these 154 days are consistent with a constant source, but 17.9 years of pre-discovery data at the same position limit any constant emission above 5 GeV to less than 4% of the post-discovery flux. The same search applied to 42 non-overlapping pre-discovery intervals of equal length reaches at most half the observed test statistic obtained for SN 2026sqf. Assuming a hadronic origin for the excess, the $γ$-ray luminosity requires $\\gtrsim5\\%$ of the shock power to go into protons. A leptonic origin would need a similar fraction in electrons ($\\gtrsim2\\%$), at the upper end of the efficiencies found in kinetic simulations of strong shocks. If confirmed, this would be the first GeV $γ$-ray signal from a thermonuclear supernova.",
+      "external_ids": [
+        "arxiv:2612.18947"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.18991",
+      "arxiv_version": "v1",
+      "title": "The OpenPhysics Research Environment",
+      "authors": [
+        "Ruben Monten",
+        "Richard M. Myers"
+      ],
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18991",
+      "abstract": "Large language models have recently become useful tools for theoretical physics, and their rapidly evolving capabilities make it unclear how they will impact the future of our field. By focusing on the needs of human physicists, we propose a set of principles for building AI tools that empower the researcher. Guided by these ideas, we introduce OpenPhysics, an open source research environment built by and for working theoretical physicists. In OpenPhysics, the user and LLM agents work on a shared research record, with results organized as a dependency graph that grows at the user's direction and only after adversarial review. We illustrate this workflow with an example project which studies the connection between soft scalar theorems and asymptotic symmetries. The main result relates the Adler zero to a Carrollian charge conserved in null time, which follows by extending transformations of the asymptotic data into the bulk, where they need not be symmetries.",
+      "external_ids": [
+        "arxiv:2612.18991"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-14T23:14:39+08:00",
+      "last_seen_at": "2026-12-14T23:14:39+08:00"
+    }
+  ]
+}
