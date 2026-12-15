@@ -1,6 +1,412 @@
 {
-  "updated_at": "2026-12-14T23:14:39+08:00",
+  "updated_at": "2026-12-16T04:03:29+08:00",
   "candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22956",
+      "arxiv_version": "v1",
+      "title": "Spontaneous Symmetry Breaking on Quantum Impurities in Critical Heisenberg Magnets",
+      "authors": [
+        "Meng Cheng",
+        "Jiechao Feng",
+        "Wei Li",
+        "Ian Moult",
+        "Gordon Rogelberg",
+        "Bo Wang",
+        "Taige Wang"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22956",
+      "abstract": "We show that an easy-axis impurity in a two-dimensional quantum critical Heisenberg magnet spontaneously breaks its $\\mathbb{Z}_2$ symmetry. We extend the endpoint bootstrap to include domain walls as external operators. Under conservative gap assumptions supported by fuzzy-sphere spectra, we prove that the lowest domain-wall operator is irrelevant. Additionally, we perform fuzzy-sphere and Monte Carlo simulations, which provide a consistent picture of spontaneous symmetry breaking. This provides an experimentally accessible example of spontaneous symmetry breaking by a single impurity in a quantum critical medium.",
+      "external_ids": [
+        "arxiv:2612.22956"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22942",
+      "arxiv_version": "v1",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "authors": [
+        "Jini Yang",
+        "Chenglin Cui",
+        "Seungryong Kim",
+        "Changjae Oh"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22942",
+      "abstract": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Keeping dense track supervision during action learning improves both forecasting accuracy and task success.",
+      "external_ids": [
+        "arxiv:2612.22942"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22948",
+      "arxiv_version": "v1",
+      "title": "A cyber-physical platform for aeroelastic system evaluation and its application to rigid inverted flags",
+      "authors": [
+        "Winthrop Townsend",
+        "Cecilia Huertas-Cerdeira"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22948",
+      "abstract": "The characterization, data-driven modeling and optimization of aeroelastic systems require evaluation of their dynamics for large parametric spaces, but obtaining comprehensive datasets of such systems is challenging both numerically and experimentally. This work develops a cyber-physical platform that enables fast evaluation of the two-way coupled fluid-structure interactions of a torsional-spring-mounted plate for a wide range of non-linear parameters without requiring modification of experimental hardware. The platform is used to evaluate the dynamics of a rigid inverted flag -- a promising aeroelastic configuration for wind energy harvesting. The complete resulting flow-excited dynamics are thoroughly validated with novel experiments performed on a matching fully-physical system. The effect of introducing electromechanical hardware is characterized and mitigated via negative cyber-physical damping. The cyber-physical platform is shown to be capable of replicating both static and dynamic aeroelastic instabilities, limit cycle oscillations, and chaotic dynamics. Experimentally measured flag dynamics are analyzed in detail, showing the same main dynamical regimes as lower Reynolds number numerical simulations but highlighting several discrepancies, including differing asymmetric and chaotic states and increased oscillation amplitudes. The platform is then leveraged to obtain an extensive dataset of flow-excited system dynamics for complex non-linear structural behaviors. The ability to rapidly and accurately evaluate these dynamics will significantly facilitate the application of data-driven techniques to model, optimize and control many aeroelastic systems.",
+      "external_ids": [
+        "arxiv:2612.22948"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22961",
+      "arxiv_version": "v1",
+      "title": "A composite worldsheet axion in holographic QCD",
+      "authors": [
+        "Edwan Préau"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22961",
+      "abstract": "We study the worldsheet theory of the confining string in the Witten-Yang-Mills holographic model at large 't Hooft coupling $λ$, and identify its first massive excitations. Besides the two phonons, the fluctuations of the Green-Schwarz superstring at the tip of the cigar are massless Goldstone modes of the internal four-sphere, and massive bosons and fermions which all carry Kaluza-Klein charge. Massive excitations of the glue sector must therefore arise as bound states. A discrete symmetry of the static string forbids all vertices with an odd number of bosons, so that the interaction between two fermions near threshold is a contact term. We compute it from the type IIA Green-Schwarz action to fourth order in the fermions. It vanishes in all Kaluza--Klein charged channels, and is most attractive in the neutral pseudoscalar channel, which contains a narrow bound state with the quantum numbers of the worldsheet axion. Its decay into phonons is described by the coupling to the self-intersection density of the worldsheet.",
+      "external_ids": [
+        "arxiv:2612.22961"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22931",
+      "arxiv_version": "v1",
+      "title": "ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting",
+      "authors": [
+        "Yuemin Mao",
+        "Richard Xu",
+        "Uksang Yoo",
+        "Romina Mir",
+        "Kalie Ching",
+        "Jonathan Francis",
+        "Jeffrey Ichnowski"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22931",
+      "abstract": "Dexterous manipulation depends on how the hand interacts with an object and how the object interacts with its surroundings. Contact pressure provides a representation of these interactions and can guide their transfer from humans to robots. We present ImPress, a framework built around contact pressure for learning dexterous robot manipulation from immersive virtual reality (VR) human demonstrations. First, the ImPress demonstration collection pipeline lets operators demonstrate manipulation tasks directly inside a physics simulator, recording dense contact pressure fields without instrumenting the hands or objects. The resulting ImPress dataset contains 7,100 demonstrations of 71 contact-rich manipulation tasks. Each demonstration records hand-object and, where present, object-object contact pressure, and can be replayed directly in simulation. Second, the ImPress retargeting pipeline uses the recorded pressure to guide where each robot makes contact during model predictive path integral (MPPI) control, without requiring correspondence between human and robot hand parts. Across eight tasks and three robot end effectors, it achieves a success rate of 72.4% compared with 32.0% for the strongest baseline and leads on every task-embodiment pair. Third, the ImPress policy learning pipeline trains diffusion policies on the retargeted trajectories and fine-tunes them with reinforcement learning, using a reward that preserves the robot's contacts from its own successful executions. On unseen object configurations, contact-guided reinforcement learning improves average success from 32.9% with behavior cloning to 55.7%, versus 52.1% for motion-guided RL, with higher average success on all tasks. Project videos are at https://vr-impress.github.io/.",
+      "external_ids": [
+        "arxiv:2612.22931"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22889",
+      "arxiv_version": "v1",
+      "title": "Policy optimization under quantile constraints with an application to medical supply procurement for camps for forcibly displaced people",
+      "authors": [
+        "Dan Cunha",
+        "Muhammad H. Zaman"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22889",
+      "abstract": "Optimizing medical supplies for camps for forcibly displaced people is a difficult task. Orders typically need to be placed over a year in advance, accounting for 3-6 months before delivery. The number of people arriving to and departing from camp, as well as their morbidities, are functions of stochastic systems such as conflict, climate events, and economics. Furthermore, due to constrained resources, demographic and prescription data from camps are typically collected at the population level and at monthly time intervals, making it difficult to know which people have been treated and which people have departed from camp. We provide a causal framework for combining models of displacement and morbidity drivers, along with models of camp medical operations, to address the medical-demand forecasting and optimization problems. We provide identification of the forecasted quantiles of potential untreated cases within a Markov setting. The optimization problem is then formulated as minimizing the amount of ordered medical supplies, under the constraint that the quantile of potential untreated cases is 0, under an intervention that additional medical supplies are delivered months after ordering. The additional medical supplies are treated as a shift intervention from the remaining medical supplies in camp at the time of delivery. A gradient-based methodology is developed to scale medical supply optimization for large numbers of potential morbidities. A simulation framework is provided with an example of optimizing supplies for 100 morbidities under four different conflict-displacement scenarios. In the study, we compare the quantile based constraints against current UNHCR protocols and demonstrate the importance of uncertainty control using quantile constraints.",
+      "external_ids": [
+        "arxiv:2612.22889"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22865",
+      "arxiv_version": "v1",
+      "title": "LROM: Learned Reduced Order Model for single-neutron Optical Potentials",
+      "authors": [
+        "Daniel Shiu",
+        "Kyle Beyer",
+        "Edgard Bonilla",
+        "Pablo Giuliani",
+        "Kyle Godbey",
+        "Filomena M. Nunes"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22865",
+      "abstract": "Bayesian calibration of nuclear reaction models requires repeated evaluations of observables, making the cost of full-order calculations a practical limitation. In this article, we introduce a learned reduced-order model that represents solutions using reduced coordinates and learns a system of implicit equations that determines them. For neutron elastic scattering, we choose these coordinates as the amplitudes of a reduced basis constructed from full-order snapshots. The scattering equations guide the form of the implicit system, while the snapshots provide the data used to fit its coefficients. This hybrid physics and data-driven emulator enabled millions of full likelihood evaluations containing hundreds of cross section data sets in a few hours on commodity hardware for a global Bayesian calibration of a neutron optical potential. The freedom to choose reduced coordinates and tailor the form of their governing equations makes the approach straightforward to adapt to more computationally demanding models.",
+      "external_ids": [
+        "arxiv:2612.22865"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22859",
+      "arxiv_version": "v1",
+      "title": "A Next-Generation Bitter-Type Electromagnet for Cold Atom Experiments",
+      "authors": [
+        "Henry Ando",
+        "Leon Gold",
+        "Geyue Cai",
+        "Shaozhen Yang",
+        "Mohit Verma",
+        "David DeMille",
+        "Cheng Chin"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22859",
+      "abstract": "We present the design, construction, and characterization of an upgraded Bitter-type electromagnet optimized for generating large, continuous-duty magnetic fields in cold atom experiments. Building upon the design reported in Sabulsky et al. and our experience over the past decade, this iteration (1) improves water distribution to the coil, minimizing possible leaks, (2) reduces heating caused by rising electrical contact resistance, and (3) standardizes and simplifies components for 3D printing, laser cutting, and waterjet cutting. The new coil has a low electrical resistance of 7.3(2) mOhm and thermal resistance of 6.7 °C/kW. Overall, the design modifications presented here eliminate the bus-bar hot spot of the previous design and reduce operational risks, providing an easily maintainable magnetic field source for demanding ultracold atom experiments.",
+      "external_ids": [
+        "arxiv:2612.22859"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22850",
+      "arxiv_version": "v1",
+      "title": "Quiescent Maximus: A first look at the most massive quiescent galaxies with Roman",
+      "authors": [
+        "William M. Baker",
+        "Francesco Valentino",
+        "Claudia del P. Lagos",
+        "Gabriel Brammer",
+        "Jens Hjorth",
+        "Ángel Chandro-Gómez",
+        "Kei Ito",
+        "Pengpei Zhu"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22850",
+      "abstract": "Recent JWST observations have revealed an unexpectedly large population of high-redshift massive quiescent galaxies (MQGs), which appear to challenge our best galaxy formation and evolutionary models. We utilise the extraordinary wide-field capabilities of the Nancy Grace Roman Space Telescope to probe the most massive ($\\rm M_\\star\\geq10^{11}M_\\odot$) quiescent galaxies at $1\\leq z<3$. Using seven bands of Roman imaging spanning 0.48-2.30$μ$m (F062 to F213) over a combined area of $0.476\\,\\mathrm{deg}^2$, we select 836 extremely massive quiescent galaxy candidates at $1\\leq z<3$ from the first Roman commissioning data. Accounting for completeness and contamination, we find that the number density of MQGs with $\\rm M_\\star\\geq10^{11}M_\\odot$ increases by a factor of approximately 20 from $(1.1^{+0.4}_{-0.3})\\times10^{-5}\\,\\mathrm{cMpc}^{-3}$ at $2.5\\leq z<3$ to $(22.2^{+4.9}_{-4.7})\\times10^{-5}\\,\\mathrm{cMpc}^{-3}$ at $1\\leq z<1.5$. Comparing our measurements to the predictions of seven state-of-the-art galaxy formation simulations, we find that the majority of models substantially underpredict the abundances of $\\rm M_\\star\\geq10^{11}M_\\odot$ MQGs at $1\\leq z<3$. Our results reveal that the tension between the observed and predicted abundances of MQGs previously seen with JWST at high-redshifts extends to the most massive galaxies at cosmic noon, highlighting the potential of Roman to place stringent constraints on galaxy formation and evolutionary models.",
+      "external_ids": [
+        "arxiv:2612.22850"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22950",
+      "arxiv_version": "v1",
+      "title": "Non-Hermitian Percolation",
+      "authors": [
+        "Jun Wei Tan",
+        "Russell Yang",
+        "Ching Hua Lee"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22950",
+      "abstract": "Disorder is unavoidable in any real system, and understanding its effects has shaped much of modern lattice physics. Meanwhile, non-reciprocity, whereby interactions differ in their two directions, now pervades systems from photonic and mechanical metamaterials to quantum simulators and networks. Yet, how it interplays with disorder is not understood in generality. Here we introduce the new paradigm of non-Hermitian percolation, the minimal setting in which percolation, the paradigmatic model of disorder, meets non-reciprocity --- a setting whereby each bond of a lattice is present at random and non-reciprocal in a random direction. The resulting amplification defies the archetypical tenet that connectivity alone governs the behavior of a random medium, with our results being impervious to the percolation threshold and, paradoxically, sometimes strongest in a diluted rather than an intact lattice. Percolation theory then acquires a threshold of a fundamentally different kind. A qualitatively new question arises, namely not whether a random medium connects but whether it amplifies, with an answer sometimes decided by the rarest structures of a system rather than its typical ones. Our results open a new field of disorder physics that bridges parity-time symmetry breaking, stochastic amplification and the stability of directed networks, and offer platform-agnostic design rules for amplifiers and sensors that must withstand fabrication defects.",
+      "external_ids": [
+        "arxiv:2612.22950"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22941",
+      "arxiv_version": "v1",
+      "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+      "authors": [
+        "Manyuan Zhang",
+        "Pingrui Zhang",
+        "Jinjia Lin",
+        "Guanglu Wan",
+        "Jie Hu"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22941",
+      "abstract": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization while requiring slow, multi-second chain-of-thought (CoT) reasoning at every step. We present SPAR (Scaling Pre-training for native Agentic Robot-use), a full-pipeline training paradigm and real-time inference system spanning Continual Pre-Training (CPT), Multi-Task Multimodal Co-SFT, Multi-Turn Agentic RL, and Sub-100 ms Edge Deployment. Our closed-loop physical data engine converts ~500K real-robot trajectories across 7 hardware platforms (~16B unique robot tokens) and 7 simulation suites into replay-verified multi-turn action dialogues. Starting from Qwen3.5-9B, we train SPAR via two-stage embodied CPT (~45B joint tokens), 278K-context Co-SFT, and KL-regularized multi-turn RL with Frontier-Discounted Policy Optimization (FDPO). Despite 3x fewer parameters than PEAR-27B, SPAR-9B reaches 99.55% (zero-CoT Fast) and 99.15% (Think) on LIBERO, 89.71% on LIBERO-Plus, 80.25% on OOD LIBERO-Pro (+27.0 pp over pi_0.5), and 12.27% overall on full dual-arm RoboDojo with non-zero success on 24/54 tasks (2.95x PEAR-27B), while improving 16-benchmark VLM accuracy by +5.09 pp over Base. Scaling to Qwen3.8-27B lifts full RoboDojo to 16.20% overall with non-zero success on 26/54 tasks and VLM accuracy to 76.85% (+6.18 pp over Base). Full-lifecycle training internalizes 3D spatial control from System 2 into System 1: zero-CoT outperforms Think mode on LIBERO and LIBERO-Pro, and runs at 92.0 ms/step (>10 Hz, 12.3x speedup) on one consumer RTX 5090D GPU.",
+      "external_ids": [
+        "arxiv:2612.22941"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22923",
+      "arxiv_version": "v1",
+      "title": "FiberField: Adaptive information theory-guided neural fields for white matter microstructure",
+      "authors": [
+        "Adam M. Saunders",
+        "Gaurav Rudravaram",
+        "Elyssa M. McMaster",
+        "Michael E. Kim",
+        "Trent Schwartz",
+        "Yimeng Dou",
+        "Lianrui Zuo",
+        "Adam W. Anderson",
+        "Bennett A. Landman"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22923",
+      "abstract": "Diffusion magnetic resonance imaging (MRI) allows for modeling and estimation of white matter microstructural properties allowing us to study biological variation related to age, neurodegeneration, and trauma. Most of these models provide voxel-level diffusion properties and/or fiber-level geometry, and typically fit each voxel independently, ignoring regional context. Instead, we introduce FiberField, a two-stage model that first estimates the number of fibers in a voxel and their directions and next estimates microstructural parameters for each of the fibers. FiberField uses a neural field to incorporate spatial context and fit multiple candidate models based on different numbers of fibers. Then, it uses the Bayesian information criterion to select the number of fibers in each voxel. FiberField estimates Standard Model parameters and fiber directions accurately in simulation (angular error: $3.0 \\pm 3.9°$, intra-axonal diffusivity: $5.6 \\times 10^{-4} \\pm 5.6 \\times 10^{-4} \\text{mm}^2/\\text{s}$), and it resolves fiber crossings up to $10°$ smaller angular separation than MRtrix3's fod2fixel, which uses a peak finding on fiber orientation distributions calculated from constrained spherical deconvolution. On acquired diffusion MRI from the Human Connectome Project, FiberField's estimates of fiber-level properties show significantly more consistency along tracts than typical voxel-level estimates of the Standard Model within the intra-axonal compartment, though it was not significantly more consistent in the extra-axonal compartment. FiberField provides diffusivities per fiber instead of per voxel, and FiberField's adaptive learning framework provides a self-supervised method for discriminating the number of fibers.",
+      "external_ids": [
+        "arxiv:2612.22923"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22924",
+      "arxiv_version": "v1",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "authors": [
+        "Khiem Vuong",
+        "Nikhil Keetha",
+        "Johannes Schönberger",
+        "Lorenzo Bertoni",
+        "Christian Richardt",
+        "Samuel Rota Bulò",
+        "Deva Ramanan",
+        "Srinivasa Narasimhan",
+        "Peter Kontschieder",
+        "Peter Hedman"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22924",
+      "abstract": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-training. Perspective renders become empty when the camera leaves the input field of view, but 360° renders tend to keep the reconstructed points in view and thus continue to guide Surround. As the renders are sparse and lack appearance detail, Surround also takes the input images as context. We further distill Surround into a few-step autoregressive generator that streams long 360° video at up to 6.8 frames per second. Surround outperforms perspective NVS methods as well as a perspective version of itself, and produces temporally consistent videos, which we attribute to generating the whole scene at once. It also surpasses existing 360° generative methods in video quality and camera control, and its videos yield better 3D Gaussian Splatting reconstructions than those of perspective methods.",
+      "external_ids": [
+        "arxiv:2612.22924"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.22927",
+      "arxiv_version": "v1",
+      "title": "The high-energy SMEFT fit",
+      "authors": [
+        "Sourav Bera",
+        "Shankha Banerjee",
+        "Rick S Gupta",
+        "Satyajit Seth"
+      ],
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22927",
+      "abstract": "The strongest indirect bounds on the scale of new physics arise from effects that grow with energy with respect to the Standard Model (SM). Focussing on processes that probe the electroweak and Higgs sectors---namely the diboson production processes, $p p \\to W^+W^-,\\, W^{\\pm}Z,\\,W^{\\pm}h,\\, Zh$, and the weak boson fusion production of Higgs bosons, $pp \\to hjj$---we perform a combined fit to obtain projected constraints on the Wilson coefficients that give the leading contributions in the high-energy limit. In this limit, the dominant contributions to all the above processes in the dimension-6 SMEFT arise from a set of only four operators in the Warsaw basis. Combining the bounds from the above-mentioned processes is imperative to eliminate flat directions in this 4-dimensional space. For the $pp \\to W^+W^-$ process, we perform a dedicated collider analysis in the $W \\to \\ell ν$ $(\\ell = e, μ, τ)$ decay channels to obtain the bounds. For the other processes, we use results from previous studies. Our final projections are up to an order of magnitude stronger than the LEP results and can be translated into a lower bound on the scale of new physics of 3.5 -- 8 TeV at the HL-LHC.",
+      "external_ids": [
+        "arxiv:2612.22927"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T04:03:29+08:00",
+      "last_seen_at": "2026-12-16T04:03:29+08:00"
+    },
     {
       "source": "arxiv",
       "arxiv_id": "2612.19021",
@@ -10716,7 +11122,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-14T23:14:39+08:00",
+    "at": "2026-12-16T04:03:29+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -10733,7 +11139,7 @@
       "projective dynamics cloth"
     ],
     "fetched": 102,
-    "merged": 22,
+    "merged": 27,
     "new": 14
   },
   "topic": "game technology: physics simulation, real-time rendering, global illumination",
