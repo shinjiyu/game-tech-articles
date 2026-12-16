@@ -1,6 +1,133 @@
 {
-  "updated_at": "2026-12-16T04:03:29+08:00",
+  "updated_at": "2026-12-16T20:17:12+08:00",
   "candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.25145",
+      "arxiv_version": "v1",
+      "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
+      "authors": [
+        "Mehar Khurana",
+        "Nikhil Keetha",
+        "Khiem Vuong",
+        "Marcel Schreiber",
+        "Tarasha Khurana",
+        "Deva Ramanan"
+      ],
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.25145",
+      "abstract": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no signal to infer occluded geometry. We introduce MapSplat, an approach for extending feed-forward geometry engines to predict partially-occluded surfaces, or \"2.6D\" reconstructions. Our key insight is that instead of supervising individual 3D point predictions, we can instead predict 3D (Gaussian) primitives that can be differentiably rendered into depth maps and supervised with depth map losses beyond the visible extent. Because our 3D primitives are no longer individually supervised via a 1:1 mapping, they can potentially learn to model occluded geometry. To encourage this behavior, we train our models with rendering losses across N input views and K additional nearby views. From this perspective, differentiable rendering can be seen as a mechanism for \"cheaply\" scaling multi-view geometry predictions from N views into as if it were N+K inputs. In practice, we train MapSplat by adding a lightweight Gaussian prediction head to an existing N-view geometry predictor (MapAnything) and efficiently applying N+K depth rendering losses via splatting. While only requiring a small-scale training on ScanNet++V2, MapSplat achieves a 24% improvement in novel-region depth estimation over existing geometry estimators when evaluated on ScanNet++V2, ETH3D, and TartanAirV2.",
+      "external_ids": [
+        "arxiv:2612.25145"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T20:17:12+08:00",
+      "last_seen_at": "2026-12-16T20:17:12+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.25144",
+      "arxiv_version": "v1",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "authors": [
+        "Yuze Cai",
+        "Zehao Wen",
+        "Justin Ely",
+        "Tuhin Basu",
+        "Yash Jangir",
+        "Homanga Bharadhwaj"
+      ],
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.25144",
+      "abstract": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation. PokeBot provides the missing interaction measurements: a person pushing objects with a US$20 force probe and a phone/tablet with LiDAR depth. Our key insight is that foundation vision models can now recover object geometry and motion from a phone's color video and depth, while humans can choose informative pushes from our strong object interaction intuitions. Together, these enable system identification with a single force sensor, without motion capture, multi-axis force/torque sensors or robots. PokeBot scales to complex environments and objects. Paired with recent advances in monocular agentic scene-reconstruction methods, PokeBot identifies and produces entire structured scenes with sliding and articulated objects, such as a kitchen counter or an office desk. Across 404 held-out pokes on 35 objects and articulated parts, 21 of them in 3 scanned scenes, the fitted twins reduce the interaction motion prediction error on unseen pokes by 58-72% compared with assets whose physics come from VLM guesses. We also demonstrate sim2real transfer of PokeBot assets in 129 real robot rollouts across three different embodiments.",
+      "external_ids": [
+        "arxiv:2612.25144"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T20:17:12+08:00",
+      "last_seen_at": "2026-12-16T20:17:12+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.25045",
+      "arxiv_version": "v1",
+      "title": "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models",
+      "authors": [
+        "Zeyu Jiang",
+        "Xinhao Liu",
+        "Yubin Kuang",
+        "Yunsheng Tian",
+        "Jiayuan Mao",
+        "Jitendra Malik",
+        "Chen Feng"
+      ],
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.25045",
+      "abstract": "Vision-language models (VLMs) are increasingly used for robot navigation, yet evaluating them in the open world remains difficult: indoor simulations lack real-world visual complexity, real-robot trials are costly to scale, and episode-level success rates hide individual decision errors. We introduce NavMoments, a benchmark that decomposes navigation into step-level decisions across three core questions: where the robot can go now, where it should go next, and whether it remains on track. NavMoments spans six tasks and over 10K questions drawn from both real-world recordings and indoor simulators. To evaluate open-ended path planning without relying on reference trajectories, we annotate about 20K real frames with layered image-space masks of traversable terrain, embodiment-specific obstacles, and occluded ground. Evaluating sixteen proprietary and open-weight VLMs, we find that while simulation broadly preserves model rankings, it obscures critical failure modes that emerge on real footage. In real scenes, only six models outperform image-blind baselines across all tasks, and the strongest open-weight models still trail leading proprietary ones by 14 to 38 percentage points. Even the top-performing models frequently fail on partially occluded paths and need an estimated 6 to 110 seconds per decision, highlighting challenges in accurate open-world reasoning and real-time deployment.",
+      "external_ids": [
+        "arxiv:2612.25045"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T20:17:12+08:00",
+      "last_seen_at": "2026-12-16T20:17:12+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.25010",
+      "arxiv_version": "v1",
+      "title": "CSVR: Code as a World Simulator, Video Models as Real-Time Renderers",
+      "authors": [
+        "Junhao Chen",
+        "Saining Zhang",
+        "Weiqing Xiao",
+        "Mingjin Chen",
+        "Yuanbo Lyu",
+        "Ke Gui",
+        "Henghaofan Zhang",
+        "Mingze Sun",
+        "Jiawei Weng",
+        "Renkai Luo",
+        "Rui Qian",
+        "Jiarui Guo",
+        "Zichen Dang",
+        "Zongzheng Zhang",
+        "Chaojian Li",
+        "Hao Zhao"
+      ],
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.25010",
+      "abstract": "An action outside the camera view can determine what a player should do next. CSVR maintains a persistent 3D simulation and projects its state into shaded coarse RGB video for each camera. We train a causal LTX-2.5 renderer on paired engine videos, prioritize incoming guides early in denoising, and overlap generation with decoding. Across six worlds, motion endpoint error on sites where two simulator renders agree is 0.70 pixels with shaded RGB, 0.87 with white mesh and 1.03 with a structural proxy. On WorldDraft, the true timing ranks first among 15 alignments with a separate render in 40 of 48 scenes with simulation guides and 19 with abstract guides. After a viewpoint change, a controller using only displayed frames responds correctly to both action outcomes in seven of eight settings with current RGB guides and none with frozen target poses. A two-step renderer presents 24.01 FPS on one H800 at a median frame age of 1.62 s. With pre-encoded guides, two H800s deliver 25.45 FPS.",
+      "external_ids": [
+        "arxiv:2612.25010"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-16T20:17:12+08:00",
+      "last_seen_at": "2026-12-16T20:17:12+08:00"
+    },
     {
       "source": "arxiv",
       "arxiv_id": "2612.22956",
@@ -11122,7 +11249,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-16T04:03:29+08:00",
+    "at": "2026-12-16T20:17:12+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -11138,9 +11265,9 @@
       "MLS-MPM",
       "projective dynamics cloth"
     ],
-    "fetched": 102,
-    "merged": 27,
-    "new": 14
+    "fetched": 34,
+    "merged": 6,
+    "new": 4
   },
   "topic": "game technology: physics simulation, real-time rendering, global illumination",
   "schema_version": 1
