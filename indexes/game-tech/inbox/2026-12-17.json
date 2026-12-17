@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-17",
+  "run": {
+    "at": "2026-12-17T14:54:54+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 112,
+    "merged": 31,
+    "new": 15
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27223",
+      "arxiv_version": "v1",
+      "title": "Hierarchical Clustering in a Simulated NGC 628 Galaxy",
+      "authors": [
+        "Tamara R. Koletic",
+        "Rachel Pillsworth",
+        "Ralph E. Pudritz"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27223",
+      "abstract": "Spiral galaxies are characterized by their spiral arms. It is well documented that these arms host the majority of star formation in the galaxy, but how exactly star clusters form within the arms, and how the larger galactic environment affects their evolution is still a major question. In this paper, we simulated an NGC 628-like galaxy to investigate the hierarchical spacing of star cluster formation. Our analogue of NGC 628 has no fixed potential. Therefore, we first perform a verification of the galactic dynamics, finding our simulation agrees well with NGC 628. We investigate the cluster spatial two-point correlation function to determine the characteristic spacing of massive star clusters. Our massive clusters are most likely to be located 113 pc away from one another. This spacing matches the theoretical and observed spacing of kpc-scale fragmenting filament nodes, evidence for the theory that massive clusters fragment out of spiral arm-associated kpc-scale filaments. The spatial correlation of clusters on scales between 100 and 2500 pc follows a power-law fit of $-0.85 \\pm 0.11$, in agreement with embedded clusters in NGC 628 from JWST and HST observations. Over time clusters become more randomly distributed, following a shallower power-law slope of $-0.32 \\pm 0.04$ (80-100 Myr), following similar trends seen from observations. We attribute this increase in random distribution to spiral arm gas motions and shocks driven by supernovae and spiral arms.",
+      "external_ids": [
+        "arxiv:2612.27223"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27222",
+      "arxiv_version": "v1",
+      "title": "Quantum simulation of monopole dynamics in three-dimensional spin ice",
+      "authors": [
+        "Julian Boesl",
+        "Rafael Flores-Calderón",
+        "Eli Chertkov",
+        "David Hayes",
+        "Henrik Dreyer",
+        "Andrew C. Potter",
+        "Michael Knap",
+        "Frank Pollmann",
+        "Michael Foss-Feig"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27222",
+      "abstract": "The apparent lack of isolated magnetic monopoles in nature is a long-standing mystery: Electrodynamics allows for their existence, and even a single monopole would explain the observed quantization of electric charge, yet many attempts to find them have been unsuccessful. However, monopoles can exist as emergent quasiparticles in frustrated quantum magnets known as spin ice, and while individual monopoles have not been directly observed in these materials, there is strong indirect evidence for their presence. Here, we use the Helios 98-qubit trapped-ion quantum computer to simulate spin ice on a three-dimensional pyrochlore lattice, controllably preparing emergent monopoles and visualizing their dynamics. By tuning the Hamiltonian and the initial temperature, we use injected monopoles to probe the energetic and entropic mechanisms that drive a transition between confinement and deconfinement in the emergent $U(1)$ lattice gauge theory. Adapting a monopole detection experiment carried out at Stanford, we measure the magnetic flux through a plane after a quench into the deconfined phase. The $U(1)$ gauge structure and associated Gauss' law connects the fluctuations of this flux to fluctuations of charge density, heralding the presence of unbound monopoles. These results establish quantum computers as a platform for studying the dynamics of emergent gauge theories in three dimensions.",
+      "external_ids": [
+        "arxiv:2612.27222"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27218",
+      "arxiv_version": "v1",
+      "title": "Stellar and Planetary Oscillations including Rotation and Tides (SPORT): GPU-accelerated, non-perturbative calculations of normal modes and driven waves in rapid rotators",
+      "authors": [
+        "Janosz W. Dewberry",
+        "Christopher R. Mankovich",
+        "Guangyi Zhang",
+        "Yubo Su",
+        "Samantha C. Wu",
+        "Mithi Alexa C. de los Reyes"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27218",
+      "abstract": "Rapid rotation complicates the process of computing asteroseismic oscillations and tidally driven waves in stars and gaseous planets. Centrifugal flattening and the Coriolis force add significantly to the numerical expense of such calculations, by making the eigenvalue and boundary value problems governing linear oscillations irreducibly two-dimensional. We present a domain-decomposed collocation method for computing both the oscillation modes and dynamical tides of centrifugally flattened fluid bodies that is fully non-perturbative with respect to the effects of barotropic rotation. Our approach includes a new spheroidal coordinate mapping, a parallelizable method for building global solutions from discrete boundary Green's functions computed independently in local subdomains, and an improved treatment of viscous dissipation in distorted bodies. We provide an open-source implementation of our method that uses JAX to enable GPU-acceleration and automatic differentiation.",
+      "external_ids": [
+        "arxiv:2612.27218"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "ray tracing global illumination",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27198",
+      "arxiv_version": "v1",
+      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "authors": [
+        "Tom Hickling",
+        "Justin Sirignano",
+        "Jonathan MacArt"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27198",
+      "abstract": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emph{ad hoc} clipping or averaging. We propose online Germano learning (oGL), a new numerical method for calibrating closure models with a nonlinear dependence on their parameters (including, but not limited to, neural network-based ML-SGS models). For such models, existing dynamic methods cannot easily be used, and exactly minimizing the Germano identity error at every timestep would be computationally expensive. oGL optimizes the model parameters online, taking inexpensive stochastic gradient steps on the instantaneous Germano error as the simulation advances, using only the current resolved velocity field, so that they converge towards a minimizer of the Germano error's time average. The model implicitly averages over its input variables, stabilizing the simulation without \\emph{ad hoc} modifications. In forced homogeneous isotropic turbulence and wall-resolved channel flow, results for local-equilibrium eddy viscosity models are broadly consistent with the dynamic Smagorinsky model, and an anisotropic oGL-trained model outperforms all classical models tested in isotropic turbulence. The new methodology represents a promising direction for both reducing the data-dependency of ML-SGS models and extending the applicability of the dynamic modeling approach.",
+      "external_ids": [
+        "arxiv:2612.27198"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27185",
+      "arxiv_version": "v1",
+      "title": "Fermion network entanglement and its Gaussian solution",
+      "authors": [
+        "William Witczak-Krempa"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27185",
+      "abstract": "Which states can be built from sources shared by subsets of parties? Fermions raise this question: their two-point correlations require entanglement. We extend network entanglement to fermions and decide it for Gaussian states: on any network, such a state can be built from arbitrary sources iff its network load, computed by a semidefinite program on its covariance, is at most 1. Topology quantizes the load of 3 sectors of band insulators: its infimum over finite Gaussian rearrangements is 5/4 with a Chern number, 1 without. For interacting fermions, a hierarchy of higher correlators reveals what a Hubbard ring's covariance hides.",
+      "external_ids": [
+        "arxiv:2612.27185"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27224",
+      "arxiv_version": "v1",
+      "title": "NanoRelive: Interactive Video Replay in Real Time",
+      "authors": [
+        "Yue Chen",
+        "Xingyu Chen",
+        "Kaicheng Yu",
+        "Gerard Pons-Moll",
+        "Yuliang Xiu"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27224",
+      "abstract": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene builder predicts geometry, constructs a Gaussian proxy analytically, and aggregates source observations into compact scene tokens. These tokens provide global context in fewer tokens, while the rendered proxy guides one-step synthesis. Joint image and geometry supervision adapts the shared representation for generation while preserving geometric capabilities. Editing the Gaussian proxy provides object control through the same refinement interface. Across static and dynamic tasks, NanoRelive synthesizes novel views at 43 FPS, with 20.9x the rendering throughput and 43% less peak GPU memory than InSpatio 1.5.",
+      "external_ids": [
+        "arxiv:2612.27224"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "ray tracing global illumination",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27219",
+      "arxiv_version": "v1",
+      "title": "A dark matter halo in NGC 6397? The role of tides and stellar distances",
+      "authors": [
+        "Tariq Yasin",
+        "Gary A. Mamon",
+        "Eduardo Vitral"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27219",
+      "abstract": "Whether globular clusters (GCs) formed within their own dark matter halo remains an open question. One possible signature of a surviving halo is an elevated velocity dispersion in the cluster outskirts. We test this for NGC 6397, the second-closest GC, whose Gaia proper motion dispersion rises beyond $\\approx5$ effective radii ($R_{\\rm e}$). We introduce, in MAMPOSSt-PM, a proper motion space formulation of spherical Jeans modelling that forward models each star's raw proper motion, marginalises over its unknown depth within the cluster and includes the full Gaia covariance. We show that neglecting this depth biases the inferred dark mass upward, most severely for nearby, extended clusters with large bulk proper motions. We then apply our likelihood to NGC 6397, comparing models with and without a halo in samples reaching increasingly large projected radii. In those reaching $4$--$6\\,R_{\\rm e}$, well inside the Jacobi radius, where equilibrium modelling is most reliable, a halo is disfavoured. A halo is preferred within $2\\,R_{\\rm e}$, but the implied mass lies beyond the data and is disfavoured by wider samples. A halo is also preferred near the cluster edge, but a non-parametric profile places the extra mass in a shell near the Jacobi radius. Dark-matter-free $N$-body simulations show that tidally stripped stars produce a comparable outer rise in dispersion, and mock catalogues drawn from them return halo parameters similar to the data's at many orbital phases. On balance, our analysis finds that the present-day internal dynamics of NGC 6397 do not require an extended halo.",
+      "external_ids": [
+        "arxiv:2612.27219"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27206",
+      "arxiv_version": "v1",
+      "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+      "authors": [
+        "Anastasiia Lelekova",
+        "Alexandra Ovsyannikova",
+        "Anastasiia Leskova",
+        "Daniil Baryshev",
+        "Maksim Petukhov",
+        "Boris Kovalenko",
+        "Vlas Zyrianov"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27206",
+      "abstract": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity uses LLM agents to tune a procedural generator, which then creates new scenes without any further LLM inference. Our approach mimics how humans build simulators: (1) real driving sequences are reconstructed as 3D scenes, (2) high-quality assets are extracted from these reconstructions, and (3) the procedural generator is automatically tuned for each region. To produce a LiDAR scan, we generate a static scene with the tuned procedural model, insert animated dynamic assets, and perform raycasting. We validate our results on the KITTI-360 and Waymo Open datasets and demonstrate that our approach achieves competitive results while being significantly faster at inference time and using less than 4% of the training data. Our source code and video visualizations are available at https://zyrianov.org/lidarcity.",
+      "external_ids": [
+        "arxiv:2612.27206"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27172",
+      "arxiv_version": "v1",
+      "title": "Dynamical heterogeneity as quasiparticle spectroscopy",
+      "authors": [
+        "Malte Bieringer",
+        "Gianluca Teza",
+        "Claudio Castelnovo",
+        "Roderich Moessner"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27172",
+      "abstract": "Dynamical heterogeneity, in which different regions of a system relax at different rates, is widely regarded as a hallmark of glass formation and incipient dynamical arrest. Here we present a fully microscopic model in which it is equilibrium quasiparticle density fluctuations alone -- in the absence of quenched disorder, metastability, incipient dynamical arrest or a broad hierarchy of microscopic relaxation times -- which generate the peak in the four-point dynamical susceptibility characteristic of dynamical heterogeneity. For the topological magnet known as spin ice, we obtain a simple yet quantitative theory, without freely adjustable parameters, of line shape and temperature dependence of this susceptibility: it reflects quasiparticle nature, density and relaxation time, and it distinguishes diffusive from subdiffusive quasiparticle motion. Our theory accounts for the recent experiments in the paradigmatic spin ice compound $\\mathrm{Dy_2Ti_2O_7}$. More broadly, we present dynamical heterogeneity as a practical signal of quasiparticle deconfinement -- a highly desirable goal in materials experiment and quantum simulations. Our results extend the role of higher-order dynamical observables as simple yet powerful diagnostics of quasiparticle nature and properties, and suggest their use in an AI-enabled systematic materials discovery programme.",
+      "external_ids": [
+        "arxiv:2612.27172"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27151",
+      "arxiv_version": "v1",
+      "title": "Classification of Delaunay-type solutions to higher-order fractional Yamabe equations",
+      "authors": [
+        "João Henrique Andrade",
+        "Azahara DelaTorre",
+        "Tobias König",
+        "Jesse Ratzkin",
+        "Juncheng Wei",
+        "Hui Yang"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27151",
+      "abstract": "We classify all positive solutions of the critical fractional Yamabe equation on the punctured Euclidean space with a nonremovable singularity at the origin, in every dimension and for every order below half the dimension. Every such solution is either homogeneous or of Delaunay type, with a nonconstant periodic profile in the logarithmic radius. Up to translation, these periodic profiles are uniquely parametrized by their normalized minimum. At noninteger orders there is no finite factorization into second-order differential operators. For orders at least one, we first construct the entire family of symmetric single-peaked periodic profiles by a comparison of convolution kernels on a half-period. To establish the classification at noninteger orders above one, we develop two rigidity arguments. The first combines exponential weights with a conserved alternating form to obtain local uniqueness up to translation at fixed energy. The second uses first contact with a periodic phase curve and a lattice interpolation argument based on the extrema of the periodic profile. The second argument also excludes nonperiodic solutions that approach a periodic orbit along a sequence of translations.",
+      "external_ids": [
+        "arxiv:2612.27151"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27230",
+      "arxiv_version": "v1",
+      "title": "Pairing in models of high-$T_c$ superconductivity governed by an emergent resonance",
+      "authors": [
+        "Tizian Blatz",
+        "Pit Bermes",
+        "Hannah Lange",
+        "Ulrich Schollwöck",
+        "Fabian Grusdt",
+        "Annabelle Bohrdt"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27230",
+      "abstract": "Despite decades of numerical and experimental progress, the microscopic organizing principle underlying the rich pairing physics in Hubbard and $t$-$J$ models of high-$T_c$ superconductivity has remained elusive. Combining large-scale numerical simulations with analytical theory, we discover a crossover between extended and tightly bound pairs, common to both models. This crossover is governed by an emergent resonance between two qualitatively distinct microscopic pairing channels: magnetic-polaron pairs and tightly bound dopant pairs. A two-channel theory provides a quantitative framework for understanding the pair wavefunction and binding energy. Remarkably, Hubbard and $t$-$J$ models at cuprate-relevant parameters lie close to this resonance. Our results thus identify the emergent resonance as an organizing principle governing their low-energy pairing physics.",
+      "external_ids": [
+        "arxiv:2612.27230"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27211",
+      "arxiv_version": "v1",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "authors": [
+        "Ruirong Huang",
+        "Zhe Ou",
+        "Jienan Chen",
+        "Zihan Wang",
+        "Renjie Zhao"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27211",
+      "abstract": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in the failure modes and their quoted limits, and each simulated reading carries an error band. What simulation cannot decide becomes safe bench steps. The agent writes each simulation, but the harness computes the error band and grades the reading, so the agent cannot grade its own test. On 15 open-source boards, PCBUnit checked 2.8 times as many parts as a bare agent given the same simulators and datasheets, quoted every limit from the page it cited and took 25 times as many verdicts from validated simulators. Its bench plans would leave 0.1% of the risk (vs. 82%), with no step that could damage the board. More details can be found at https://hopwinslab.com/project/2027-MobiSys-PCBUnit.",
+      "external_ids": [
+        "arxiv:2612.27211"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27164",
+      "arxiv_version": "v1",
+      "title": "Depth-resolved characterization of charge-cloud transport in a CdTe-Timepix3 detector for Compton imaging and gamma-ray polarimetry",
+      "authors": [
+        "D. S. Rodrigues",
+        "J. M. Maia",
+        "A. M. F. Trindade",
+        "R. M. Curado da Silva",
+        "P. G. H. Carmo",
+        "M. Letra",
+        "J. F. Sousa"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27164",
+      "abstract": "Charge sharing in pixelated semiconductor detectors affects the reconstruction of gamma-ray interactions in Compton imaging and polarimetry. The initial ionization track and subsequent cloud expansion determine how deposited charge spreads across neighboring pixels. Herein, we investigate charge transport in a 2.0 mm-thick CdTe-Timepix3 detector laterally irradiated with linearly polarized, monochromatic synchrotron gamma-ray microbeams at 200 and 300 keV. Centroid-aligned charge projections and integrated Gaussian fits yield effective transverse cloud widths along the X- and Y-axes versus interaction depth. Independent drift-velocity measurements from muon tracks provide electron mobility and, using the Einstein relation, the thermal-diffusion contribution. A uniformly charged ellipsoid model, fitted to these widths, estimates the initial cloud size and Coulomb-expansion coefficients per drift distance and per drift time. Extending the depth dependence to a 2.0 mm drift yields maximum effective transverse widths of around 42 and 46 $μ$m at 200 and 300 keV, respectively. The corresponding maximum effective charge-cloud radii in the readout plane are around 177 and 195 $μ$m. The inferred initial semi-axes along the detector's X-, Y-, and Z-axes are around (55, 55, 53) and (62, 62, 56) $μ$m, respectively. At 200 and 300 keV, the Coulomb-expansion coefficients are $0.777 \\pm 0.027$ and $0.827 \\pm 0.025$ mm$^{-1}$ per drift distance, corresponding to $(1.22 \\pm 0.04) \\times 10^{-2}$ and $(1.30 \\pm 0.04) \\times 10^{-2}$ ns$^{-1}$ per drift time, respectively. These experimentally constrained parameters support detector-response simulations and future event-selection studies in sub-MeV gamma-ray astrophysics, including applications to the THOR-SR Compton telescope.",
+      "external_ids": [
+        "arxiv:2612.27164"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27156",
+      "arxiv_version": "v1",
+      "title": "Probing Baryonic Feedback with Fast Radio Bursts: Forward Modeling Dispersion Measures across Hydrodynamical Simulations",
+      "authors": [
+        "Ralf M. Konietzka",
+        "Daniel J. Eisenstein",
+        "Vadim A. Semenov",
+        "Oliver Zier",
+        "Liam Connor",
+        "Volker Springel",
+        "Romeel Davé",
+        "Lars Hernquist"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27156",
+      "abstract": "By tracing the ionized gas density, fast radio burst (FRB) dispersion measures (DMs) open a new window on baryonic feedback models in cosmological simulations. Forward modeling the FRB host and cosmic web DMs in TNG, Illustris, and Simba, we show that the shape of the DM distribution is a sensitive diagnostic of feedback. Stronger feedback, as in Illustris and Simba, removes baryons from halos more efficiently and results in a smaller cosmic DM variance and a lower host DM than the moderate feedback in TNG. Within the cosmic web, diffuse gas carries most of the mean DM, foreground halos of $10^{12}$-$10^{13.5}\\,\\mathrm{M}_{\\odot}$ dominate the distribution width, and more massive halos populate the high-DM tail. We compare the simulations with localized FRBs using a direct, model-agnostic approach and an indirect decomposition approach based on a new model for the cosmic DM distribution, $p(\\mathrm{DM}|z)$. For $10^{11}$-$10^{12.5}\\,\\mathrm{M}_{\\odot}$ halos, probed by the host, TNG provides an upper bound on the amount of ionized gas. For $10^{12}$-$10^{13.5}\\,\\mathrm{M}_{\\odot}$ halos, the cosmic DM distribution is consistent with TNG ($<1σ$), but disfavors the stronger gas redistribution in Simba and Illustris at $2$-$3σ$, and a no-feedback scenario at $3σ$. Constraints above $10^{13.5}\\,\\mathrm{M}_{\\odot}$ remain uncertain, as they depend on the sparsely sampled high-DM tail and the assumed distribution shape. We attribute the previously reported preference for strong feedback to modeling choices that are not supported by the simulations. Our results establish FRBs as a direct probe of baryonic feedback across a broad halo mass range, complementary to kSZ and X-ray observations.",
+      "external_ids": [
+        "arxiv:2612.27156"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.27141",
+      "arxiv_version": "v1",
+      "title": "High-redshift cosmic voids traced by DESI quasars: Statistical and CMB lensing analysis",
+      "authors": [
+        "Martín G. Richarte",
+        "Diego G. Lambas",
+        "Andrés N. Ruiz",
+        "Facundo Toscano"
+      ],
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27141",
+      "abstract": "We study the gravitational lensing of the cosmic microwave background (CMB) by cosmic voids traced by the 706,723 quasars of the first data release (DR1) of the Dark Energy Spectroscopic Instrument (DESI) at $1<z<2$, close to the peak of the lensing kernel. Since quasars are sparse tracers, many voids arise from Poisson fluctuations, and we calibrate this population with random catalogs and eight DR1 mocks. The refined Popcorn finder provides 1245 voids, $583\\pm35$ of them in excess of random controls, and a tomographic finder adds 1825 two-dimensional voids. Stacking the convergence maps of the fourth Planck release (PR4) and of the sixth data release of the Atacama Cosmology Telescope (ACT DR6), with covariances from 400 simulations per map, we detect CMB lensing by quasar voids at $7.5σ$, with amplitude $A=1.09\\pm0.14$ relative to a template built from the quasar profile and the linear quasar bias, consistent with the $Λ$ cold dark matter ($Λ$CDM) model. This gives $S_8=0.92\\pm0.16$ at $z\\simeq1.5$, in agreement with Planck and with galaxy weak lensing, and null tests show no spurious signal. The matter profile of the voids has central contrast $δ_c=-0.21\\pm0.05$ and compensation radius $r_s=(1.34\\pm0.16) R_{\\rm eff}$, as in an AbacusSummit box, and implies a quasar bias inside voids $b_v\\simeq2.5$. The 16,557 smaller Sparkling spherical voids produce a positive convergence, with amplitude $0.59\\pm0.19$, as expected for overcompensated voids. We find that the significance depends on the tracer density and not on the quasar luminosity. We conclude that quasar voids at $z>1$ lens the CMB as $Λ$CDM predicts, and that the number of real voids in future quasar surveys will be set by their density.",
+      "external_ids": [
+        "arxiv:2612.27141"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-17T14:54:54+08:00",
+      "last_seen_at": "2026-12-17T14:54:54+08:00"
+    }
+  ]
+}
