@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-18",
+  "run": {
+    "at": "2026-12-18T14:12:27+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 112,
+    "merged": 31,
+    "new": 15
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29436",
+      "arxiv_version": "v1",
+      "title": "Neither Hermitian nor Markovian: memory and exceptional points in exact post-selected quantum dynamics",
+      "authors": [
+        "Guglielmo Pellitteri",
+        "Antonio D'Abbruzzo",
+        "Vasco Cavina"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29436",
+      "abstract": "Non-Hermitian Hamiltonians naturally emerge when quantum dynamics is post-selected on the absence of quantum jumps. In this work, we establish a framework for the analysis of post-selected quantum systems in the non-Markovian regime, based on the Schwinger-Keldysh contour formalism. We start by introducing a notion of divisibility of post-selected maps, together with a set of associated witnesses. We proceed to establish a fundamental selection rule for the contour-valued correlators of post-selected environments. For the case of Gaussian systems post-selected on the environmental vacuum, we derive an exact non-Hermitian master equation valid at arbitrarily strong coupling. We employ the latter to study the exact dynamics and signatures of non-Markovianity in a post-selected Caldeira-Leggett model. Finally, we observe a time-dependent crossing of exceptional points in a dissipative dimer, driven exclusively by memory.",
+      "external_ids": [
+        "arxiv:2612.29436"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29445",
+      "arxiv_version": "v1",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "authors": [
+        "Tahira Kazimi",
+        "Connor Dunlop",
+        "Shubhankar Borse",
+        "Munawar Hayat",
+        "Fatih Porikli",
+        "Pinar Yanardag"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29445",
+      "abstract": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stick and honey dripping from a spoon\" may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoPhysBench, and Physics-IQ, covering both single and multiple physical events, show that OctoPhys substantially improves physical plausibility over the base model and outperforms existing approaches. We also release OctoPhysBench, a benchmark for evaluating the physical plausibility of generated videos depicting multiple concurrent physical events.",
+      "external_ids": [
+        "arxiv:2612.29445"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29429",
+      "arxiv_version": "v1",
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "authors": [
+        "Eliot Xing",
+        "Eric Heiden",
+        "Miles Macklin"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29429",
+      "abstract": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constraint formulation reduces the constrained primal problem to unconstrained convex optimization over accelerations, for which the resulting dynamics are analytically differentiable. In practice, however, MuJoCo XLA, which implements MuJoCo in the tensor framework JAX, differentiates its constraint solve in reverse mode by unrolling a fixed number of solver iterations. This differentiates the path the solver took rather than the solution it reached, with memory cost that grows with the iteration count, and empirically requires further modification to obtain stable and useful gradients. We introduce \\emph{hybrid analytic differentiability}, which composes implicit differentiation, auto-differentiation, and custom analytic derivatives to compute gradients of the full MuJoCo simulation step. Implicit differentiation of the converged solution takes one linear solve with the forward solver's own Hessian, at constant memory. Autodiff covers the loop-free kernels and the replayed contact geometry, while custom analytic derivatives handle kinematic and inertial tree recursions, where autodiff misses. Without modifying the forward dynamics in either code or formulation, we implement an efficient opt-in backward pass for MuJoCo Warp, a GPU-batched rewrite of MuJoCo in NVIDIA Warp, a framework that defines a kernel domain-specific language for physical simulation. Our experiments demonstrate their use in initial value problems, trajectory optimization, and system identification.",
+      "external_ids": [
+        "arxiv:2612.29429"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29419",
+      "arxiv_version": "v1",
+      "title": "Squeezing and upconversion with adiabatic guiding-center control",
+      "authors": [
+        "Wonyong Chung"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29419",
+      "abstract": "We give the theory of upconversion with no mandated quantum noise for a matter wave's internal quantum - the electron's cyclotron quantum, raised at frozen Landau index - and demonstrate it in simulated quantum transport. The mechanism is transport. The magnetic moment is the adiabatic invariant and the quantum number, so a transit to higher field raises the per-quantum energy $\\hbar\\wc$ by the traversed field ratio $R$ with the index conserved. The transit is a symplectic Gaussian channel with unit determinant and therefore a number-preserving converter, not an amplifier, i.e. the channel has no canonical gain and the mandated added noise is zero in both signal variables. It is the reverse-mode operation of single-electron adiabatic drift spectroscopy, the quantum theory and limits of which are given in a previous work. Any excess is environmental compound-Poisson radiation, which is absent for the cyclotron ground state in cold transits, or input occupation, which no depth of transit purifies. The same transit squeezes. The position quadrature contracts below the local vacuum as $s_y=e^{-Δx/2λ}$; one decade of field ratio is exactly 10~dB. No squeezed state of a single electron's motion exists as of yet on any platform. This transit prepares one and squeezes a ground-state electron in GaAs at 1~T against a 10~K port ceiling, well above helium-bath temperature. A chip-scale device runs exact Lorentz dynamics over four decades of field. The Landau index transits frozen across $R=10^4$, the energy gain equals $R$, the ensemble spread demonstrates 40~dB of absolute compression, and a cyclotron orbit entering at its zero-point radius follows $\\sqrt{2n{+}1}\\,\\lB(B)$ from $3.6\\,μ$m to 36~nm. The limit of compression is set at entry by the adiabatic bound $v_d\\le\\varepsilonλ\\wc(B_{\\rm entry})$, set statically by the injection profile of the electrodes.",
+      "external_ids": [
+        "arxiv:2612.29419"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29407",
+      "arxiv_version": "v1",
+      "title": "Broad Hierarchy of Relaxation Times at the Edge of Ergodicity Breaking in the Imbrie Model",
+      "authors": [
+        "Ashirbad Padhan",
+        "Thibault Scoquart",
+        "Fabien Alet",
+        "Michele Filippone",
+        "Nicolas Laflorencie"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29407",
+      "abstract": "Disorder averages can be deceptive, particularly near a localization transition where fluctuations across initial states, samples, and sites reveal the rich physics underlying ergodicity breaking. Here, building on GPU-accelerated Chebyshev propagation, we simulate the exact long-time evolution of the random mixed-field Ising chain - Imbrie model - up to $L=30$ spins ($\\approx10^9$ states) and resolve the local dynamics at the level of each individual spin. This allows us to reveal at strong disorder $W$ a broad power-law distribution $P(τ_j)\\proptoτ_j^{-z}$ of site-resolved characteristic time scales $τ_j$, with $1<z\\le2$. At large $W$, typical $τ_j$s are short ($\\sim1/W$) and size-independent, down to $W_c\\simeq5.5$. Below $W_c$, the typical $τ_j$ grows exponentially with $L$, and the distribution keeps broadening, with a width in $\\lnτ_j$ growing with $L$. Near $W_c$, the coexistence of fast-relaxing and long-lived memory-retaining sites can produce an apparent ultraslow decay of the imbalance at intermediate times, mimicking slow thermalization even within the MBL regime. The proposed site-resolved dynamics thus offers a sensitive and direct probe of ergodicity breaking, readily accessible to current quantum simulators.",
+      "external_ids": [
+        "arxiv:2612.29407"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29385",
+      "arxiv_version": "v1",
+      "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+      "authors": [
+        "Puyu Wang",
+        "Marcio Monteiro",
+        "Dennis Wagner",
+        "Junyu Zhou",
+        "Boris Ndjia Njike",
+        "Sophie Fellenz",
+        "Marius Kloft"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29385",
+      "abstract": "Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of inputs that never appear in the training objective remains poorly understood. We study the training dynamics of DOCC under gradient descent and derive a finite-time first-order description of the representation change of an unseen input. We show that its movement is determined by cumulative normal-sample updates transferred through gradient coupling, while the representations of normal training samples are progressively driven toward the center. This analysis identifies two key factors governing the behavior of unseen inputs: their initial separation from the center and the training-induced displacement. These factors explain representative success and failure cases for both unseen normal and anomalous inputs and yield a sufficient condition for an anomaly to remain detectable after training. We further extend the training-dynamics view to anomaly supervision and explain how labeled anomalies induce additional displacements that can correct anomalies missed by one-class training. Experiments support the predicted representation dynamics, anomaly scores, failure modes, and coupling geometry under Gaussian initialization.",
+      "external_ids": [
+        "arxiv:2612.29385"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29449",
+      "arxiv_version": "v1",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "authors": [
+        "Xiaoqian Liang",
+        "Hongyuan Chen",
+        "Yongshan Zhu",
+        "Binbin Huang",
+        "Anpei Chen"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29449",
+      "abstract": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the strongest baseline, and runs in 0.35 s per prediction. The code and data are available at https://yubel426.github.io/AMoMo",
+      "external_ids": [
+        "arxiv:2612.29449"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29387",
+      "arxiv_version": "v1",
+      "title": "Two-plane rigidity and regularity at branch points for~the~$p$-Bernoulli functional",
+      "authors": [
+        "Masoud Bayrami"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29387",
+      "abstract": "We study the scalar two-phase $p$-Bernoulli functional with positive, possibly unequal, phase costs. In every dimension $n\\ge2$ and for every $1<p<\\infty$, we prove that a globally Lipschitz global minimizer whose phases meet is a two-plane. For local minimizers, both free boundaries are $C^{1,η}$ near every two-phase point for each $0<η<1/3$. At each branch point the blow-up is unique and has the prescribed Bernoulli slopes. The main step is to find an interior two-phase point. In its absence, the gradient in each phase is bounded by the corresponding Bernoulli slope. A truncation then shows that locally removing part of either phase cannot decrease its perimeter. We prove that two disjoint open sets satisfying this inequality share a boundary of positive surface measure near every contact. Ordered perimeter minimizers allow us to apply the strict maximum principle even at singular contacts.",
+      "external_ids": [
+        "arxiv:2612.29387"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29351",
+      "arxiv_version": "v1",
+      "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+      "authors": [
+        "Yan Huang",
+        "Linqing Zhong",
+        "Yang Zhao",
+        "Yingqiao Wang",
+        "Xinyue Zhang",
+        "Yuan Xu",
+        "Ziyu Xiong",
+        "Jing Wu",
+        "Renxue Wan",
+        "Bingcheng Peng",
+        "Aogelijiang Niyazi",
+        "Daizhen Lv",
+        "Lianjin Ye",
+        "Zhiwen Hou",
+        "Bowen Jiang",
+        "Kunyu Yu",
+        "Guanghui Ren",
+        "Xuan Hu",
+        "Zhikai Cai",
+        "Geng Xi",
+        "Wenbo Ding",
+        "Maoqing Yao"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29351",
+      "abstract": "Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. Hence, careful design is required to harness the full potential of egocentric data. In this work, we investigate how to comprehensively incorporate egocentric data to effectively transfer human experience into robot skills. To begin with, we devise an automated data processing pipeline, which transforms raw recordings into a comprehensive training corpus spanning multiple dimensions of supervision: visual sequences capturing environmental dynamics, diverse visual question answering (VQA) pairs supporting semantic understanding and embodied grounding, and reliable action trajectories representing manipulation behaviors. Building on this pipeline, we introduce EgoCraft, a vision-language-action (VLA) model pre-trained on over 100,000 hours of egocentric human videos. A unified architecture is designed to enable joint, end-to-end learning of visual dynamics, language grounding, and manipulation from these heterogeneous data sources. Then, we perform extensive simulation and real-world evaluations, covering zero-shot transfer, few-shot adaptation, long-horizon execution, and dexterous manipulation. EgoCraft achieves 58.56% average success rate on RoboCasa365 and 87.08% on RoboCasa GR1 Tabletop, demonstrating the effectiveness of our approach. Moreover, detailed ablation studies are conducted to further evaluate the contributions of visual prediction and embodied grounding, as well as the effects of action supervision quality and representation granularity. These findings provide empirical guidance, from supervision design to training strategy, for effective use of egocentric data.",
+      "external_ids": [
+        "arxiv:2612.29351"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29425",
+      "arxiv_version": "v1",
+      "title": "Mixed electric-magnetic basis for Hamiltonian SU(3) simulations",
+      "authors": [
+        "Irian D'Andrea",
+        "Dorota M. Grabowska",
+        "Christian W. Bauer"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29425",
+      "abstract": "Hamiltonian lattice simulations of non-Abelian gauge theories near the continuum limit require resolving low-energy wave functions which have appreciable support over a large number of electric eigenstates. Consequently, conventional electric basis truncations become increasingly inefficient at weak coupling. The origin of this difficulty is the localization of the wave function near the identity element of the gauge group. To this end, we generalize the mixed basis construction for \\(\\mathrm{SU}(2)\\) to \\(\\mathrm{SU}(3)\\) lattice gauge theory, combining continuous magnetic coordinates with discrete electric quantum numbers. For an arbitrary number of lattice sites, we derive closed-form matrix elements of the magnetic loop operator, the left and right electric fields, and the electric Casimir. We construct and study a family of truncated Hamiltonians for the one-plaquette problem. With an adaptive sampling grid and 36 basis states, the relative ground-state energy error remains below \\(10^{-6}\\) at every sampled bare coupling in the range \\(0.001\\leq g\\leq1.5\\), and below \\(10^{-8}\\) for \\(g\\leq0.3\\).",
+      "external_ids": [
+        "arxiv:2612.29425"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29401",
+      "arxiv_version": "v1",
+      "title": "Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys",
+      "authors": [
+        "Tariq Yasin",
+        "Matt J. Jarvis",
+        "Natalia Stylianou"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29401",
+      "abstract": "Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering. Modern analyses must increasingly incorporate beyond-two-point statistics, photometric-redshift uncertainties, complex survey masks and cosmic variance to achieve the required precision and accuracy, but these often render the likelihood intractable. We therefore develop a catalogue-level simulation-based inference framework. We populate N-body lightcones with a halo occupation distribution (HOD), assign the mock galaxies redshift bins from the population scatter between true and photometric redshift, and pass them through the survey mask. A neural posterior estimator then learns the posterior of the HOD parameters from the angular two-point function, projected k-nearest-neighbour (kNN) distributions and number density, measured exactly as on the catalogue data. We apply the framework to the deep COSMOS and XMM-LSS fields in four redshift bins over 0.25 < z < 1.5, fitting each field separately and then one HOD to both. Adding the kNN statistics shrinks the posterior volume in all fits, by a median factor of 3.6 in the joint survey fits, consistent with the gain in mocks. The kNN statistics add information mainly on the satellite parameters: in the samples with the lowest stellar-mass thresholds they measure the halo mass below which no satellite galaxies are hosted, which the angular clustering and number density alone barely constrain. Because the galaxy-halo connection model and the summary statistics enter only through the simulator, either can be replaced without changing the inference method. The framework can be applied directly to the deep fields of Euclid and LSST.",
+      "external_ids": [
+        "arxiv:2612.29401"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29394",
+      "arxiv_version": "v1",
+      "title": "Reading the Court: A Nonparametric Framework for Testing and Localizing Differences in Shot Patterns",
+      "authors": [
+        "Yi-Syuan Yen",
+        "Guanyu Hu",
+        "Thomas C. M. Lee"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29394",
+      "abstract": "In modern basketball analytics, aggregate box-score metrics and predefined court zones routinely obscure where and how players' shooting patterns differ, limiting actionable insights for scouting, lineup construction, and player development. Addressing this requires a statistical framework that both tests whether two spatial point processes share the same underlying distribution and pinpoints where they diverge. We propose NESTS (Nonparametric Evidence-combining Spatial Test with Sharpened intensities), a unified testing and localization framework for comparing two spatial point processes. NESTS first estimates each intensity surface using our proposed Nearest-neighbor Sharpened Kernel Intensity Estimator (NSKIE), a bias-reduced nonparametric estimator. It then applies a permutation-based combination test that integrates complementary discrepancy measures, including the grey-scale Delta metric and a depth-based Kolmogorov-Smirnov statistic in polar coordinates, to capture distinct spatial variations. This framework offers two primary advantages: synthesizing complementary metrics yields higher statistical power than competing methods while maintaining Type I error control, and the discrepancy measures naturally produce interpretable visual maps localizing differences at a data-driven resolution. Simulation studies across diverse intensity surfaces confirm valid Type I error control and consistent power gains. Finally, an application to NBA shot-chart data demonstrates NESTS's ability to detect subtle shooting differences and identify the court regions where they are most pronounced.",
+      "external_ids": [
+        "arxiv:2612.29394"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29393",
+      "arxiv_version": "v1",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "authors": [
+        "Boyang Deng",
+        "Carl Vondrick",
+        "Raja Giryes",
+        "Santhosh Kumar Ramakrishnan",
+        "Kevin Chen",
+        "Gordon Wetzstein",
+        "Philipp Krähenbühl",
+        "Vladlen Koltun"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29393",
+      "abstract": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
+      "external_ids": [
+        "arxiv:2612.29393"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29396",
+      "arxiv_version": "v1",
+      "title": "Local statistical adaptation of the nonparametric maximum likelihood estimator in mixture models",
+      "authors": [
+        "Yanjun Han",
+        "Uriel Martínez León",
+        "Jian Qian"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29396",
+      "abstract": "We establish a local adaptation property of the nonparametric maximum likelihood estimator (NPMLE) for one-dimensional Gaussian and Poisson mixtures. Without knowledge of the target interval, the NPMLE achieves a nearly parametric rate for squared Hellinger risk on each fixed bounded interval, uniformly over all mixing distributions. More generally, the NPMLE's local Hellinger risk scales optimally with the interval length. Combined with a truncation argument, our local results recover, up to logarithmic factors, the known global Hellinger rates under support or tail restrictions on the mixing distribution. Our local bounds also show that a simple plug-in estimator based on the NPMLE attains a nearly optimal rate for Fisher's species problem. Our proof uses an empirical process argument that, crucially, compares the NPMLE with locally perturbed mixing distributions. A key step is to control the boundary effects arising from the difference between localizing the mixing distribution and localizing the mixture density. We bound this discrepancy by a new functional inequality that may be of independent interest.",
+      "external_ids": [
+        "arxiv:2612.29396"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.29370",
+      "arxiv_version": "v1",
+      "title": "False vacuum decay near a tricritical point on quantum hardware",
+      "authors": [
+        "Joana Fraxanet",
+        "James Ingoldby",
+        "Michael Spannowsky",
+        "Simon Williams",
+        "Matthew Wingate"
+      ],
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29370",
+      "abstract": "False-vacuum decay is a paradigmatic non-perturbative phenomenon whose real-time dynamics remain challenging to simulate classically. Quantum computers offer a promising alternative, but resolving these dynamics on noisy hardware requires careful validation. The O'Brien-Fendley spin chain provides a controlled setting to test semiclassical predictions and assess the capabilities of present-day quantum processors. The model supports a phase with three coexisting vacua, near to its tricritical point, whose degeneracy is lifted by a longitudinal symmetry-breaking magnetic field to produce metastable states. We show using tensor-network simulations that the decay rates exhibit the expected semiclassical scaling, consistent with predictions based on an independently calculated kink mass. We implement the corresponding Trotterised dynamics on an IBM quantum processor using 80 qubits. Benchmarking the hardware results against TDVP and noiseless Trotterised tensor-network simulations distinguishes Trotterisation errors from hardware noise and identifies the limitations imposed by circuit depth. Among the error-mitigation techniques tested, operator decoherence renormalisation substantially improves agreement with noiseless circuit simulations, enabling the hardware measurements to resolve how false-vacuum dynamics depends on the magnetic field strength.",
+      "external_ids": [
+        "arxiv:2612.29370"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-18T14:12:27+08:00",
+      "last_seen_at": "2026-12-18T14:12:27+08:00"
+    }
+  ]
+}
