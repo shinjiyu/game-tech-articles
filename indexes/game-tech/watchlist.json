@@ -1,6 +1,435 @@
 {
-  "updated_at": "2026-12-20T13:56:27+08:00",
+  "updated_at": "2026-12-21T14:50:08+08:00",
   "candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31345",
+      "arxiv_version": "v1",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "authors": [
+        "Rui Li",
+        "Zexin He",
+        "Chengkai Jin",
+        "Zhi Hou",
+        "Xingang Pan"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31345",
+      "abstract": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF$^2$T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF$^2$T guides the agent on both where to explore, by resuming exploration from the turn at the root of the failure, and how to explore, by leveraging reflections from an audit agent to discover more promising solutions. This enables more effective and targeted learning from failures. Trained with LIBERO assets in pure simulation with a single Franka arm, AuroRUA generalizes effectively to real-world unseen objects and tasks, using previously unseen AgileX Piper single-arm and bimanual setups. Quantitatively, AuroRUA achieves an 80.9% success rate on all four suites of LIBERO-PRO, with better generalization on ManiSkill3 than prior methods. Additionally, AuroRUA executes 5-50$\\times$ faster than prior methods with extensive reasoning.",
+      "external_ids": [
+        "arxiv:2612.31345"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31359",
+      "arxiv_version": "v1",
+      "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+      "authors": [
+        "Yifan Lin",
+        "Bowen Li",
+        "Ziyong Ma",
+        "Patrick Yin",
+        "Wenshan Wang",
+        "Sebastian Scherer"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31359",
+      "abstract": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain as the policy takes control. We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. At its core, agentic reset synthesis uses a coding agent to generate and validate forceful resets across the task's operating envelope. Each reset restores actuator targets and low-level controller history alongside the physical state of the robot and scene, preserving the effort needed to sustain load-bearing contacts. From these states, the policy explores in Cartesian space using a frozen behavior foundation model as a balance prior. Across diverse humanoid loco-manipulation tasks, we train policies with a shared reward. We evaluate ResetBot against baselines and study its learning dynamics. We further assessed sim-to-real transfer of the learned policy on a physical humanoid.",
+      "external_ids": [
+        "arxiv:2612.31359"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31351",
+      "arxiv_version": "v1",
+      "title": "Primordial Non-Gaussianity from the Open EFT of Inflation: from Theory to Observations",
+      "authors": [
+        "Santiago Agui Salcedo",
+        "Thomas Colas",
+        "Petar Suman",
+        "Bowei Zhang",
+        "E. Paul S. Shellard"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31351",
+      "abstract": "Primordial non-Gaussianities offer a unique window into the dynamics of inflation. Interactions with additional fields can induce dissipation and noise, leaving distinctive imprints on the primordial bispectrum. Even weak dissipation can produce a pronounced enhancement near folded triangle configurations. We develop a numerical pipeline that accurately resolves this enhancement and use it to characterise the bispectrum shapes and amplitudes predicted by the Open Effective Field Theory of Inflation. A principal component analysis reveals that three combinations of the fifteen cubic interactions capture most of the observational sensitivity of the Cosmic Microwave Background (CMB). Applying our pipeline to \\textit{Planck 2018} data, we find no statistically significant evidence for dissipative non-Gaussianities. We further perform a joint power spectrum and bispectrum analysis of a concrete model of dissipative inflation via scalar production. We find that current bispectrum measurements tighten the constraints on the microscopic mass scales, partially lifting the degeneracies left by the power spectrum alone. Our framework lays the groundwork for targeted searches for dissipative signatures in future CMB and galaxy surveys.",
+      "external_ids": [
+        "arxiv:2612.31351"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31346",
+      "arxiv_version": "v1",
+      "title": "MMSE-based Channel Conversion Across Zak-OTFS Configurations",
+      "authors": [
+        "Faraz Barati",
+        "Ronny Hadani",
+        "Jeffrey G. Andrews"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31346",
+      "abstract": "Zak-transform-based orthogonal time frequency space (Zak-OTFS) modulation is a recently discovered waveform that is stable in dynamic environments for both communication and sensing. Zak-OTFS is really a family of waveforms, depending on the choice of pulse-shaping filter, information grid, and Doppler period. Regarding pulse shaping, a Sinc (or Sinc-like) filter is well-suited for data transmission and a more localized Gaussian filter is preferred for channel estimation and sensing. Using both, such as in integrated sensing and communication (ISAC), is difficult because the effective delay--Doppler (DD) channel observed with one filter cannot be used directly with another: the pilots and data using different filters leak into each other within a single frame. To overcome this, we propose a minimum mean squared error (MMSE) filter that maps a noisy effective-channel observation under one pulse-shaping filter, information grid, and DD period to a denoised estimate of the effective channel under another set of configurations. Importantly, the MMSE mapping does not require individual parameters of each propagation path. We further propose a single-frame structure with Gaussian-shaped pilots and Sinc-shaped data symbols, with closed-form pilot-data cross-channels that account for leakage and allows it to be mitigated. Simulations show improved spectral efficiency through better pilot utilization at low-to-moderate signal-to-noise ratio, with performance that can approach that of perfect channel state information.",
+      "external_ids": [
+        "arxiv:2612.31346"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31318",
+      "arxiv_version": "v1",
+      "title": "Pairwise encounter rates between range-resident animals with interdependent movement",
+      "authors": [
+        "Zihao Liu",
+        "Rafael Menezes",
+        "Ricardo Martinez-Garcia"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31318",
+      "abstract": "Encounters between individuals drive a wide range of ecological processes, linking individual movement to population-level dynamics. Many animals are range resident and use a limited region of space during their daily activities. The Ornstein-Uhlenbeck (OU) process is a standard model for this behavior. OU-based encounter models assume that individuals move independently around a single center, which yields unimodal utilization distributions and a mean encounter rate that depends only on their stationary space use. However, animals often have multimodal utilization distributions and can approach or avoid one another, making their movements interdependent. Here, we extend the OU model to incorporate distance-dependent attractive and repulsive movement responses acting within a finite range. Combining analytical calculations with individual-based simulations, we investigate how these responses shape the stationary pairwise distance distribution and the resulting mean encounter rate. Our results show that movement responses can generate multimodal patterns of space use and introduce a dependence of the mean encounter rate on movement timescales, in addition to their spatial distributions.",
+      "external_ids": [
+        "arxiv:2612.31318"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31312",
+      "arxiv_version": "v1",
+      "title": "The three-body contact of the unitary Fermi gas",
+      "authors": [
+        "Carl Heintze",
+        "Maciej Gałka",
+        "Kazuki Oi",
+        "D. Blume",
+        "Pascal Naidon",
+        "Shimpei Endo",
+        "Selim Jochim",
+        "Félix Werner",
+        "Philipp Lunt"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31312",
+      "abstract": "The unitary Fermi gas is a paradigmatic strongly correlated quantum many-body system which exhibits universal phenomena that emerge across vastly different scales ranging from superconductors to neutron stars. Here, we determine the three-body contact density $\\mathcal{C}_3$ of the unitary Fermi gas, quantifying universal short-range three-body correlations. By measuring the lifetime of a three-particle quantum state we calibrate the non-universal inelastic scattering process, which enables us to extract $\\mathcal{C}_3$ from three-body recombination rates in the bulk atomic gas. In the low temperature limit, our data confirm the predicted scaling $\\mathcal{C}_3 = ξ_3 \\, n^{(2s+5)/3}$ as a function of atomic density $n$, with an anomalous exponent $s=1.77(7)$ in agreement with theory. The magnitude $ξ_3 =1.5(2)$ reveals an order-of-magnitude suppression compared to the non-degenerate regime, posing a theoretical puzzle.",
+      "external_ids": [
+        "arxiv:2612.31312"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31300",
+      "arxiv_version": "v1",
+      "title": "Equilibration of self-interacting neutrinos",
+      "authors": [
+        "Vincenzo Cirigliano",
+        "Duff Neill",
+        "Nikoli Ralph",
+        "Yukari Yamauchi"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31300",
+      "abstract": "We show that closed systems of $O(10)$ neutrinos self-interacting with the full low-energy Standard Model Hamiltonian exhibit approximate equilibration at the level of both momentum and flavor occupation numbers. Using plane waves in a box with periodic boundary conditions, we study both the approach to equilibrium and the nature of the equilibrium state. We investigate how the time-scale of equilibration and the size of fluctuations around equilibrium depend on different choices of initial states. We find that self-interacting neutrinos satisfy the non-Abelian eigenstate thermalization hypothesis and the equilibrium state is well-predicted by appropriate thermal ensembles. These results on the equilibrium state and the fluctuations may be extrapolated to larger systems and thus have the potential to bridge the gap between the microscopic quantum many-body approach for neutrinos and large-scale astrophysical simulations.",
+      "external_ids": [
+        "arxiv:2612.31300"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31292",
+      "arxiv_version": "v1",
+      "title": "A comprehensive benchmark for water with foundation machine learned interatomic potentials",
+      "authors": [
+        "Scott Kaiser",
+        "Yuxing Peng",
+        "Franco Pellegrini",
+        "Aidan Lindsay",
+        "Kuntal Ghosh",
+        "Christopher Knight",
+        "Emine Kucukbenli",
+        "Gregory A. Voth"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31292",
+      "abstract": "Foundation machine learned interatomic potentials (FMLIPs) may provide for transferable and accurate simulations of complex chemical systems where polarization, charge transfer, and bond rearrangements can be important. Their ability to faithfully reproduce the competing many-body interactions that govern liquid water is crucial for their application to condensed phase aqueous simulation, and a test of FMLIP capability in its own right. We benchmark here a number of frontier FMLIPs against experiment, established water potentials, and coupled-cluster energies, while examining thermodynamics, liquid structure, transport, and collective orientational correlations. Agreement with experiment varies substantially across observables: several models predict overly dense liquids with reduced tetrahedral order, and agreement in individual properties does not ensure an accurate overall description. Many-body decomposition of water cluster interaction energies reveals both inheritance of electronic structure reference biases and energy cancellation between body orders as contributions to condensed phase errors. Together, the results show that accurate total cluster energies or isolated bulk observables can conceal deficiencies in the underlying interactions and collective organization of liquid water. Assessing these quantities together provides a stringent test of whether apparently successful predictions reflect transferable molecular physics or compensating errors.",
+      "external_ids": [
+        "arxiv:2612.31292"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31283",
+      "arxiv_version": "v1",
+      "title": "Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds",
+      "authors": [
+        "Jahan Zeb Gul"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31283",
+      "abstract": "Discrete collision checks can miss contact during a soft robot's motion. We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and every segment of its predicted polygonal body. Coefficient differences bound shape derivatives; temporal control hulls and subdivision bound swept motion. The independently fitted map predicts 100 centerline nodes from three activations. A degree-11 temporal polynomial imposes zero endpoint velocity and acceleration, giving commands that join constant holds with C^2 continuity. On 20,000 held-out archive configurations, coordinate RMSE is 0.0112 mm. Across 96 generated evaluation scenes, refinement reduces median paired jerk by 49.66% relative to the same unrefined polynomial (95% bootstrap interval 47.70-51.76%) and removes 28 sampled collisions. A waypoint-preserving C^2 spline has no sampled collisions but misses the 0.5 mm clearance target in five scenes. The interval rule accepts all 96 refined candidates. Margin/depth tests distinguish candidate clearance from bound conservatism. A separate 96-query bank tests held-out endpoint connections. Median end-to-end sequential planning takes 2.00 s (p95 2.13 s), placing the method in the offline or quasi-static planning regime. The condition covers the learned static polygon. Physical safety requires additional bounds on geometry, radius and tracking error.",
+      "external_ids": [
+        "arxiv:2612.31283"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31253",
+      "arxiv_version": "v1",
+      "title": "Halo dynamics around umbilic filaments: dependence on filament size and formation time",
+      "authors": [
+        "Pablo López",
+        "Benjamin Hertzsch",
+        "Job Feldbrugge"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31253",
+      "abstract": "The angular momentum of dark matter haloes is closely linked to the large-scale structure in which they form, yet the role of filament properties is hard to isolate in standard simulations. We study how the kinematics, spin, shape and orientation of haloes depend on the size and collapse time of the surrounding filament. We embed a proto-umbilic filament of the caustic skeleton formalism, with prescribed size, collapse time and orientation, at the centre of Gaussian initial conditions by constraining the eigenvalues of the Hessian of the displacement potential, and evolve the resulting N-body simulations with the GADGET-4 code. We run 99 realisations per parameter combination, which yields a paired design that isolates the effect of each filament property. The filament scale is the main parameter controlling the response of the haloes: for the larger scale, the infall towards the filament is stronger and the imprint on halo properties is clearer and extends to larger distances. The infall perpendicular to the filament does not depend on halo mass, but the response of the internal properties does. For the larger scale, the spin parameter close to the filament increases more for lower-mass haloes, whose shapes do not change and which partially lose the memory of their initial spin direction, while the most massive haloes become more triaxial, are elongated along the filament, have their spin perpendicular to it and largely retain their initial spin direction. The collapse time has a weaker effect, mostly on orientation-related signals such as the spin-filament alignment.",
+      "external_ids": [
+        "arxiv:2612.31253"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31347",
+      "arxiv_version": "v1",
+      "title": "Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices",
+      "authors": [
+        "J. J. Lou",
+        "R. M. Oszwaldowski",
+        "A. R. Mills",
+        "E. Acuna",
+        "M. D. Reed",
+        "J. J. Lutz",
+        "S. Misra",
+        "W. Mengesha",
+        "P. A. Sharma",
+        "D. R. Luhman",
+        "R. M. Jock",
+        "S. G. Carter"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31347",
+      "abstract": "Background ionizing radiation is a concern for solid state quantum computing technology due to observations of errors correlated over many superconducting qubits fabricated on the same substrate. The effect of ionizing radiation has not been studied for spin qubits based on semiconductor quantum dots. We perform experiments that show a systematic shift of the loading voltages of a pair of Si/SiGe quantum dot charge sensors when exposed to a source of gamma radiation approximately 1000 times higher than background. The shift is interpreted as originating from the filling of traps near the sensors as bursts of carriers are generated by Compton scattering of gamma rays. Many discrete jumps occur during the shifts, and we find that these jumps are highly correlated between the two sensors, which are separated by 420 nm. After shifting saturates on a timescale of 10 hours, these jumps largely cease. We develop a numerical approach that combines Monte Carlo simulations for charge transport (Geant4/G4CMP) with an electrostatic model of the distribution of correlated jump amplitudes. Our results indicate that the traps inducing the jumps are likely several microns away from the sensors and that multiple traps are filled for each jump. This work lays the groundwork for future research aimed at understanding charge-induced radiation effects in spin qubits.",
+      "external_ids": [
+        "arxiv:2612.31347"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31326",
+      "arxiv_version": "v1",
+      "title": "Efficient and Accurate Galaxy Catalogs with Massless Aggregation Particles (MAPs)",
+      "authors": [
+        "Alexander C. Johnson",
+        "Daniel J. Eisenstein"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31326",
+      "abstract": "Modern state-of-the-art surveys will allow us to map the large-scale distribution of galaxies with high precision in vast volumes of the universe. However, analysis of the data from these missions will depend on cosmological simulations that are free of the trans-halo ($\\lesssim 2 \\;{h^{-1}\\mathrm{Mpc}}$) scale systematics of empirical models while remaining computationally tractable for simulation box sizes of order $\\mathord{\\sim} 1 \\;{h^{-1}\\mathrm{Gpc}}$. To address these needs, we introduce Massless Aggregation Particles (MAPs). MAPs are massless tracer particles that begin with exactly the same initial conditions as dark matter (DM) in an N-body simulation, but are then able to inelastically collide. We show that by constructing proper phase-space criteria for these collisions, the tracer particles are able to follow the dense cores of halos where galaxies form and closely follow the subsequent merging and other processes of structure formation. The resulting set of tracer particles provides a framework for efficiently generating mock galaxy catalogs that are accurate down to trans-halo scales, while also allowing a richer space of galaxy assignment models based on merger histories. We hope to ultimately use MAPs for analysis in surveys such as DESI.",
+      "external_ids": [
+        "arxiv:2612.31326"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31299",
+      "arxiv_version": "v1",
+      "title": "Sensitivity Analysis for Treatment Effect Varieties with Application to Difference-in-Differences",
+      "authors": [
+        "Philipp Bach",
+        "Victor Chernozhukov",
+        "Sven Klaassen",
+        "Jannis Kueck",
+        "Mara Mattes",
+        "Martin Spindler"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31299",
+      "abstract": "Unobserved confounding threatens the credibility of causal results from observational studies. Sensitivity analysis quantifies the possible bias under explicit restrictions on the strength of the confounding. In this paper, we address two challenges that existing approaches face in complex causal settings. First, the definition and interpretation of the sensitivity parameters depend on the causal model and on the target parameter, such as the average treatment effect (ATE), the ATE on the treated (ATT) or the ATE on the untreated (ATU). Sensitivity conclusions are therefore hard to compare across targets. Second, commonly targeted causal parameters are aggregates, that is, weighted averages of effects for subgroups or periods. For aggregates across cohorts and periods, a formal derivation of the omitted variable bias and inference for the resulting bounds are missing. As a leading example, we consider event-study estimands in staggered-adoption difference-in-differences (DiD) designs and provide sensitivity bounds for violations of the parallel-trends assumption. Building on \\citet{BiasBounds}, we introduce a quasi-Gaussian calibration that summarizes selection on unobservables by a single parameter with the same interpretation for what we call treatment effect varieties, such as the ATE, the ATT and the ATU. We propose a stacking construction that yields bias bounds and inference for weighted averages of the effects of single cohorts and periods. We derive Neyman-orthogonal scores for debiased machine learning, report simulation evidence and apply the method to the effect of hospitalizations on out-of-pocket medical spending.",
+      "external_ids": [
+        "arxiv:2612.31299"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31296",
+      "arxiv_version": "v1",
+      "title": "Zone-wise Free-Form Deformation and Orthogonal Autoencoders for Local Reduced-Order Modelling of Multi-Zone Parametrised Geometries: A Kernel Ridge Regression Comparison",
+      "authors": [
+        "Guglielmo Padula",
+        "Gianluigi Rozza"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31296",
+      "abstract": "Reduced order models (ROMs) for parametrised PDEs typically employ a single global map from a low-dimensional latent space to the high-fidelity solution. For systems with multiple well-separated geometric subdomains, a global basis may not capture zone-specific variability, which can force larger latent dimensions to represent weakly coupled regions. We propose a zone-decomposed generative reduction framework for meshes which are split into zones. Each zone is deformed independently using its own FFD map and an exact volume-preserving correction. We then compress the zone geometries using a dedicated symmetric orthogonal autoencoder (with a slightly modified Eckart-Young-Schmidt initialisation) to yield local, low-dimensional latent variables per zone. We run full-order simulations on sampled zone-wise geometries to obtain the quantities of interest (QoIs), then use Kernel Ridge Regression (KRR) to learn the map from the local coordinates to the QoI. Although the individual elements are largely established, the real innovation lies in how they're combined. Compared with a global baseline that uses a single regressor on concatenated zone coordinates, our local representation yields a KRR QoI surrogate with lower leave-one-out error. This demonstrates that zone-level deformation and reduction can indeed improve the non-intrusive ROMs for multi-component parametrised geometries.",
+      "external_ids": [
+        "arxiv:2612.31296"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.31281",
+      "arxiv_version": "v1",
+      "title": "Bifurcation & Stability of Wave Trains in Dispersion Generalized Ostrovsky Equations",
+      "authors": [
+        "John D. Carter",
+        "Mathew A. Johnson"
+      ],
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31281",
+      "abstract": "We consider the influence of fluid rotation on the existence and stability of periodic traveling surface water waves by examining, both analytically and numerically, periodic traveling-wave solutions in the dispersion-generalized Ostrovsky equation. The existence and stability of asymptotically small-amplitude periodic traveling-wave solutions has been studied previously by other authors. In this paper, we show show that these local solution branches can be continued globally, and we use a Fourier-Floquet-Hill method to numerically study the stability spectra of waves along the global bifurcation branches.",
+      "external_ids": [
+        "arxiv:2612.31281"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-21T14:50:08+08:00",
+      "last_seen_at": "2026-12-21T14:50:08+08:00"
+    },
     {
       "source": "arxiv",
       "arxiv_id": "2612.29436",
@@ -12133,7 +12562,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-20T13:56:27+08:00",
+    "at": "2026-12-21T14:50:08+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -12151,7 +12580,7 @@
     ],
     "fetched": 92,
     "merged": 21,
-    "new": 0
+    "new": 15
   },
   "topic": "game technology: physics simulation, real-time rendering, global illumination",
   "schema_version": 1
