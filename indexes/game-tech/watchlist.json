@@ -1,6 +1,287 @@
 {
-  "updated_at": "2026-12-22T15:20:22+08:00",
+  "updated_at": "2026-12-23T14:55:34+08:00",
   "candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.37746",
+      "arxiv_version": "v1",
+      "title": "Sample rates for covariance estimation on the sphere",
+      "authors": [
+        "Felipe Marceca",
+        "Jose Luis Romero",
+        "Michael Speckbacher"
+      ],
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37746",
+      "abstract": "We study the problem of estimating the covariance of a rotation-invariant Gaussian process on the sphere from a single observation taken on a restricted observation domain. Importantly, we consider domains with potentially intricate geometry, as needed in applications to geophysics. We find precise minimax rates for the estimation of spherical spectral coefficients depending on the spectral regularity (moderately colored spectra) and the geometry of the acquisition domain. Specifically, we identify different regimes depending on whether the domain contains pairs of points realizing all possible distances on the sphere. We also find that optimal minimax rates are achieved by appropriately calibrating the Simons--Dahlen--Wieczorek multi-taper estimator, which is the estimator preferred by practitioners. The number of estimation tapers in the resulting calibration rule lies below the so-called Shannon-number (supporting the practice of short multi-tapering). To prove the results, we develop precise non-asymptotic estimates for the eigenvalues of concentration operators, which quantify the extent to which functions with bounded spherical harmonic degree can be concentrated on a given spherical domain.",
+      "external_ids": [
+        "arxiv:2612.37746"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-23T14:55:34+08:00",
+      "last_seen_at": "2026-12-23T14:55:34+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.37718",
+      "arxiv_version": "v1",
+      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+      "authors": [
+        "Mehrdad Mohammadi",
+        "Douglas G. Simpson"
+      ],
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37718",
+      "abstract": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histories with age-indexed population templates through a weighted maximum mean discrepancy criterion between kernel mean embeddings, allowing timing information to arise from changes in the biomarker distribution rather than only from mean trajectories. We establish identification and consistency results, characterize the prediction information gap created by an unknown origin, and derive finite-history bounds showing how biomarker timing information, template accuracy, within-subject dependence, and optimization error affect origin recovery and prediction. DReg avoids specifying a parametric longitudinal biomarker model. In simulations, it outperforms mixed-model landmarking, joint-model and machine-learning competitors in most settings, and nearly always when the mixed and joint models use misspecified longitudinal working models. In the Multicenter AIDS Cohort Study, calibrated landmarking substantially improves discrimination relative to landmarking on the recorded clock. The approach is most useful when origin-time error affects prediction and the biomarker history contains information about biological progression.",
+      "external_ids": [
+        "arxiv:2612.37718"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-23T14:55:34+08:00",
+      "last_seen_at": "2026-12-23T14:55:34+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.37707",
+      "arxiv_version": "v1",
+      "title": "Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models",
+      "authors": [
+        "Yansong Zhu",
+        "Shaohao Rui",
+        "Xiaofeng Mao",
+        "Chaoyang Zhang",
+        "Weijie Ma"
+      ],
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37707",
+      "abstract": "Recent advances in video world models enable realistic and controllable simulation, yet long-horizon dynamic memory remains challenging when evolving entities leave the field of view and later return. Existing memory metrics can assign similar scores to distinct recovery failures. We introduce a phase-aware evaluation protocol that separately measures entity reappearance, identity consistency, and post-re-entry temporal stability. Using this protocol, we find that recovery failures persist even when the complete observation history remains accessible. Controlled experiments show that entity-region-weighted training strengthens identity recovery, while stochastic sampling correction improves temporal matching. Applying these interventions selectively requires entity localization during denoising, when intermediate predictions remain noisy latent representations. Obtaining regions through RGB-based segmentation would require intermediate decoding and additional segmentation calls. These findings motivate ReentryMem, a self-localized framework that identifies entity regions directly from noisy video latents through model-internal text cross-attention. The shared localization mechanism guides entity-weighted flow matching during training and localized overshooting with re-noising during inference, without additional memory modules or architectural modifications. Experiments on two video backbones demonstrate the effectiveness of this approach. On the main evaluation, ReentryMem improves subject consistency from 0.8204 to 0.8378 and temporal consistency match from 0.9154 to 0.9318 over the baseline. Under block-causal attention, temporal consistency match increases from 0.8506 to 0.9116. Qualitative results further illustrate applicability to multiple entities, scene interactions, and changing backgrounds.",
+      "external_ids": [
+        "arxiv:2612.37707"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-23T14:55:34+08:00",
+      "last_seen_at": "2026-12-23T14:55:34+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.37697",
+      "arxiv_version": "v1",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "authors": [
+        "Xingjian Tian",
+        "Zhehan Tan",
+        "Hongyi Chen",
+        "Guohuan Xie",
+        "Haoqin Zhang",
+        "Xinhao Huang"
+      ],
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37697",
+      "abstract": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by 76%-81%, retains 100% of live structural edits after extended excursions, and improves off-screen dynamic evolution IoU by 3.4x-4.4x, with component benchmarks confirming strong evolution stability, coherent 3D completion, and drift-free rendering. These results highlight explicit external 3D state paired with modular neural operators as an effective, promising design for persistent, self-evolving world models.",
+      "external_ids": [
+        "arxiv:2612.37697"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-23T14:55:34+08:00",
+      "last_seen_at": "2026-12-23T14:55:34+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.37736",
+      "arxiv_version": "v1",
+      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+      "authors": [
+        "Robin Courant",
+        "Vicky Kalogeiton",
+        "Iasonas Kokkinos"
+      ],
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37736",
+      "abstract": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface marker pairs. Collaboration emerges through online multi-agent reinforcement learning (MARL) of a single policy that serves both agents across all tasks. We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control. Both agents operate in this space, which is learned from single-human motion data. The same representation enables us to generate synthetic interaction demonstrations through centralized trajectory optimization in the joint latent action space of the two agents, and use these demonstrations to bootstrap online RL. Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.",
+      "external_ids": [
+        "arxiv:2612.37736"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-23T14:55:34+08:00",
+      "last_seen_at": "2026-12-23T14:55:34+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.37729",
+      "arxiv_version": "v1",
+      "title": "Programming Spatial Entanglement: A Compressed Distance for Fluctuation-Sensitive Discrimination",
+      "authors": [
+        "Michail Katidis",
+        "Santosh Kumar",
+        "Yuping Huang"
+      ],
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37729",
+      "abstract": "Spatial entanglement provides a valuable resource for accessing high dimensional quantum correlations, with potential applications in quantum information processing and computing. Here, we experimentally demonstrate a measurement scheme for estimating the distance between different patterns, using the spatial correlations of spontaneous parametric down-conversion (SPDC) biphotons. We define a heuristic distance between randomly rotated Hermite--Gaussian mode bases, which is calculated by experimentally measuring the coincidence to accidental ratio and is consistent with the theoretical distance calculation. The protocol is sensitive to small fluctuations of the projected modes, and compresses the measured information into a compact distance metric without any filtering or correction. We further show that the distortion of the compressed distance follows the Johnson--Lindenstrauss scaling and reaches the experimental noise floor at $K_{\\min} \\approx 20$ projections. The distance information can act as a building block of a kernel function with the projection matrix playing the role of the learned feature map, which opens a pathway to quantum enhanced machine learning algorithms.",
+      "external_ids": [
+        "arxiv:2612.37729"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-23T14:55:34+08:00",
+      "last_seen_at": "2026-12-23T14:55:34+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.37691",
+      "arxiv_version": "v1",
+      "title": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video",
+      "authors": [
+        "Hojune Kim",
+        "Vishal Subbiah",
+        "Kota Kondo",
+        "Evonne Johnson",
+        "Timothy Chen",
+        "Mac Schwager"
+      ],
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37691",
+      "abstract": "Recording human demonstrations for every new humanoid loco-manipulation task is costly. A video model can instead generate one from an image and an instruction. Errors in 3D reconstruction and retargeting can shift the hands away from the demonstrated contacts, leaving the policy to rediscover how to grasp each object. We present Keep-In-Touch (KIT), which represents when and where the body contacts objects and the floor in a generated demonstration. The same contacts guide 3D human reconstruction, retargeting to a humanoid with dexterous hands, and policy learning through a differentiable world model of the robot and multiple objects. We evaluate KIT on three multi-object tasks, each learned from one generated video. The humanoid loads a box onto a wheeled carrier and moves the carrier by its handle. The retargeted hands meet the reference proximity and penetration criteria in over 99% of evaluated hand-frames. Successful delivery alone can conceal substantial differences in grasp fidelity. On the suitcase task, policies trained on KIT and OmniRetarget references both deliver the load in 98.1% of trials, yet only 92.5% and 17.2%, respectively, also reproduce the demonstrated grasps. Across all three tasks, KIT achieves 83.8-92.5% success. Removing contact supervision during training lowers success on all three tasks. KIT averages 2.7 GPU hours per policy. With the same number of simulator steps, PPO completes no deliveries in testing. In extended runs with modified settings, PPO first delivers both objects in validation after 10-18 times as many steps. We demonstrate all three tasks on a real Unitree G1 humanoid. Project website: https://hojjunekim.github.io/kit",
+      "external_ids": [
+        "arxiv:2612.37691"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-23T14:55:34+08:00",
+      "last_seen_at": "2026-12-23T14:55:34+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.37754",
+      "arxiv_version": "v1",
+      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+      "authors": [
+        "Kyungwon Cho",
+        "Byungjun Kim",
+        "Shengze Wang",
+        "Taeksoo Kim",
+        "Hyunsoo Cha",
+        "Alex Trevithick",
+        "Shalini De Mello",
+        "Hanbyul Joo"
+      ],
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37754",
+      "abstract": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned full-body motion. A single model handles three tasks: it generates all three signals from only a first frame and a text prompt, recovers camera and body motion from a video alone, and synthesizes video that follows a given camera and body motion. Our key idea is to represent camera and body pose as video-like 2D maps. We introduce a canonical body map that stores the full body, including the parts outside the view, and process the maps with an embodied tower coupled to a pretrained video transformer to leverage its strong priors. We further apply flow matching on the manifold of camera and body poses, tightly coupling the three signals through these maps. On NymeriaPlus and Ego-Exo4D, EgoUniVerse outperforms specialized estimators and video generators in reconstruction and simulation and generates consistent video, camera, and body motion.",
+      "external_ids": [
+        "arxiv:2612.37754"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-23T14:55:34+08:00",
+      "last_seen_at": "2026-12-23T14:55:34+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.37701",
+      "arxiv_version": "v1",
+      "title": "Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space",
+      "authors": [
+        "Mikhail M. Ivanov",
+        "Oliver H. E. Philcox"
+      ],
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37701",
+      "abstract": "We present a joint computation of the two-loop power spectrum, one-loop bispectrum and one-loop trispectrum of galaxies in redshift space, within effective field theory. We pay particular attention to the consistent treatment of the dark matter sector and the breaking of degeneracies present in lower-order calculations. We derive all deterministic counterterms and stochastic contributions required by renormalization and power counting. We show that all spatially non-local ultraviolet (UV) divergences are renormalized automatically by the dark matter stress-tensor counterterms, and do not introduce any new renormalization conditions for galaxies. The remaining UV divergences of the galaxy statistics are renormalized by local operators only. We also renormalize the same statistics of dark matter, including their stochastic sectors. We show that the mixed stochastic-deterministic bias operators arise from the response of the noise correlators to long-wavelength deterministic fields, which admits its own bias expansion. This reproduces all lower-order perturbative results and generalizes them to higher orders. Unlike the mixed bias operators, the stochastic stress of dark matter produces non-trivial mixed loop corrections to the two-loop galaxy power spectrum. Finally, we present fit-ready models for the two-loop power spectrum alone, with the bispectrum, and with the trispectrum. For a fixed time dependence of the dark matter stress tensor, they have the minimal numbers of free parameters consistent with physical constraints: 51, 66 and 148. Our two-loop power spectrum model accurately describes the galaxy power spectrum of the PT Challenge simulation at $z=0.61$ up to $k_{\\rm max}=0.39$ $h{\\rm Mpc}^{-1}$, although this does not significantly improve the constraint on $σ_8$. Our models can be readily applied to data from galaxy redshift surveys.",
+      "external_ids": [
+        "arxiv:2612.37701"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-23T14:55:34+08:00",
+      "last_seen_at": "2026-12-23T14:55:34+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.37658",
+      "arxiv_version": "v1",
+      "title": "How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations",
+      "authors": [
+        "Francesca Scarcella",
+        "Bradley J. Kavanagh"
+      ],
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37658",
+      "abstract": "Dark matter (DM) around black holes can imprint promising environmental signatures in gravitational-wave (GW) signals. However, orbiting compact objects inject energy into this DM `spike' and deplete it substantially. In this work, we use Newtonian $N$-body simulations to measure the characteristic timescale for this depletion, for mass ratios $q = m_2/m_1 = 10^{-3} - 0.7$. In units of the orbital period, we find that the depletion timescale is independent of the local density and of the total mass, and it scales as $q^{-2}$ for small $q$. We derive a simple analytical model with no fitted parameters, relating this timescale to the phase-space distribution of dark matter particles, which matches the measurements at the $\\sim 10 \\%$ level. We also find that, at fixed orbital radius, dynamical friction decays first exponentially and then as a power law, following a single curve across all $q$, for which we give scalable expressions. These results apply to a wide range of open problems, such as the long-term survival of DM spikes, their imprint on GW signals, and the anomalous period decay in low-mass X-ray binaries. Finally, we show that, as depletion progresses, the friction no longer tracks the local density, highlighting the need for a full phase-space treatment of the friction and of the spike response.",
+      "external_ids": [
+        "arxiv:2612.37658"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-23T14:55:34+08:00",
+      "last_seen_at": "2026-12-23T14:55:34+08:00"
+    },
     {
       "source": "arxiv",
       "arxiv_id": "2612.34802",
@@ -12898,7 +13179,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-22T15:20:22+08:00",
+    "at": "2026-12-23T14:55:34+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -12915,8 +13196,8 @@
       "projective dynamics cloth"
     ],
     "fetched": 102,
-    "merged": 25,
-    "new": 12
+    "merged": 26,
+    "new": 10
   },
   "topic": "game technology: physics simulation, real-time rendering, global illumination",
   "schema_version": 1
