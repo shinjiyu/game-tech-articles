@@ -1,6 +1,554 @@
 {
-  "updated_at": "2026-12-23T14:55:34+08:00",
+  "updated_at": "2026-12-24T15:03:01+08:00",
   "candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39768",
+      "arxiv_version": "v1",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "authors": [
+        "Yen-Jen Wang",
+        "Shuying Deng",
+        "Haozhe Jiang",
+        "S. Shankar Sastry",
+        "Haozhi Qi",
+        "Pieter Abbeel"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39768",
+      "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
+      "external_ids": [
+        "arxiv:2612.39768"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39742",
+      "arxiv_version": "v1",
+      "title": "A smooth counterexample to the Hamiltonian Seifert conjecture in dimension four",
+      "authors": [
+        "Ángel González-Prieto",
+        "Eva Miranda",
+        "Daniel Peralta-Salas",
+        "Isaac Ramos"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39742",
+      "abstract": "We disprove the smooth Hamiltonian Seifert conjecture in dimension four. The proof rests on the construction and symplectic realization of a smooth volume-preserving aperiodic plug over a punctured torus. A single insertion of this plug into an irrational ellipsoid in standard $\\mathbb R^4$ eliminates both of its closed characteristics without creating new ones. The resulting three-sphere is a regular energy level of a proper $C^\\infty$ Hamiltonian that can be chosen arbitrarily $C^0$-close to the defining quadratic form. As a consequence, we also disprove the smooth volume-preserving Seifert conjecture on $\\mathbb S^3$ for any prescribed volume form. The key dynamical ingredient is a smooth area-preserving diffeomorphism of the cylinder which moves every point vertically upwards near both ends, yet admits a bounded orbit and has no periodic points. Finally, the trap underlying our plug provides a negative answer to a question of Colin and Honda. For every compact connected oriented surface $S$ of positive genus with nonempty boundary, we construct an adapted contact form on the product sutured manifold $S\\times[0,1]$ whose Reeb flow has trapped orbits but no periodic orbits.",
+      "external_ids": [
+        "arxiv:2612.39742"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39745",
+      "arxiv_version": "v1",
+      "title": "Gravitational Collapse at the Boundary",
+      "authors": [
+        "David Mateos",
+        "Alexandre Serantes",
+        "Pau Solé-Vilaró"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39745",
+      "abstract": "Holography has provided valuable insights into the time evolution of strongly coupled gauge theories in fixed spacetimes. Here we extend this framework to dynamical spacetimes and use it to study gravitational collapse. To make the problem tractable, we approximate the boundary stress tensor by that of an ideal fluid, thereby decoupling the four- and five-dimensional gravitational problems. This allows us to solve for the boundary dynamics independently of the bulk and follow the formation of a boundary black hole through gravitational collapse. We then reconstruct the dual bulk geometry using the fluid/gravity correspondence and show that the collapse is holographically encoded in the dynamical formation of a black funnel. Consequently, the area density of the bulk event horizon develops a divergence at the boundary horizon, even when the gradient expansion is parametrically controlled. We compare this divergence with that of entanglement entropy. In contrast, the area density of the bulk apparent horizon correctly reproduces the thermodynamic entropy density of the boundary fluid outside the black hole. Finally, we provide a geometrical explanation for why the formation of black droplets cannot be captured within the regime of validity of our fluid/gravity construction.",
+      "external_ids": [
+        "arxiv:2612.39745"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39709",
+      "arxiv_version": "v1",
+      "title": "Classical Simulation of Quantum Annealing via Coherent Cores",
+      "authors": [
+        "Federico Tomás B. Pérez",
+        "Pablo Bermejo",
+        "M. Cerezo"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39709",
+      "abstract": "We employ coherent-core simulation (CCS) to study the dynamics of disordered quantum Ising magnets realized on D-Wave's Advantage2 processor. The idea behind CCS is that predicting a physical quantity may only require retaining a subset of the quantum correlations generated during the evolution. Here, we investigate to what extent spin correlations can be recovered from the quantum dynamics of smaller regions of the lattice. At short annealing times, we reconstruct the correlators from independent simulations of overlapping regions by exploiting representations in which the correlations exhibit a more local structure. For a 64-spin lattice at annealing times of 2 and 7ns, we obtain mean relative errors below $0.43\\%$ with respect to high-bond-dimension matrix product state reference calculations performed on supercomputers. At longer annealing times, we find it beneficial to couple the regions through compressed quantum baths, obtaining mean relative errors between $1.05\\%$ and $1.67\\%$ across three lattices. Remarkably, all our simulations are performed on a laptop, with representative calculations taking less than 16 seconds at short annealing times and less than 36 minutes at longer times, recorded peak host memory usage below 500MiB, and estimated speedups of up to 184-fold over previously reported tensor-network techniques. Across all five benchmarks and every disorder realization, our predictions are closer to the reference calculations than the measurements obtained with Advantage2. Our results establish CCS as a promising framework for simulating quantum annealing and highlight the importance of quantity-specific simulation techniques when assessing claims of quantum advantage.",
+      "external_ids": [
+        "arxiv:2612.39709"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39767",
+      "arxiv_version": "v1",
+      "title": "The non-Abelian D-brane effective action from the Drinfeld associator",
+      "authors": [
+        "Vishnu Jejjala"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39767",
+      "abstract": "We construct a non-Abelian extension of the Dirac--Born--Infeld effective action for the massless bosonic fields on coincident D-branes in flat space. The commutator of two covariant derivatives relates the ordering of field strengths to derivative corrections. We determine both by matching spacetime tree amplitudes to the parity-even, single trace sector of the open superstring disk at arbitrary multiplicity and to all orders in $α'$. At each multiplicity, we subtract the complete tree amplitude of the lower interactions and express the remaining local contact in field strengths and covariant derivatives. A single Drinfeld associator generates both the disk integrals and the products of lower interactions in this subtraction. For a fixed number of field strengths and a suitable ordering of the derivatives, finite matrices sum the momentum expansion near the origin. With the Abelian disk normalization, the action reduces to a sum of Born--Infeld determinants on covariantly constant Cartan backgrounds. Dimensional reduction gives the flat space Myers determinant and its first correction from the four- and five-gluon amplitudes. We give the interactions through fifth order in the inverse string tension, including the terms with six and seven field strengths. At this order, we verify that fluctuations about constant Cartan magnetic fields in common planes receive no mass shift.",
+      "external_ids": [
+        "arxiv:2612.39767"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39744",
+      "arxiv_version": "v1",
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "authors": [
+        "Lennart Röstel",
+        "Johannes Pitz",
+        "Leon Sievers",
+        "Berthold Bäuml"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39744",
+      "abstract": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation. Training is made efficient by a scalable off-policy actor-critic variant that exploits privileged information without imitation, and by a flow-matching particle filter trained from single-step objectives. Information-seeking behaviour emerges from the task reward alone, where the policy seeks disambiguating contacts while the belief is uncertain. The agent reaches a success rate of 92% in simulation and transfers zero-shot to a torque-controlled humanoid hand, reorienting challenging objects with success rates of 76% to 95%.",
+      "external_ids": [
+        "arxiv:2612.39744"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39707",
+      "arxiv_version": "v1",
+      "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+      "authors": [
+        "Muhammad Fazlur Rahman",
+        "Kemas Zakaria",
+        "Joost Ellerbroek",
+        "Jacco Hoekstra"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39707",
+      "abstract": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying combinations of performance that allow a given CDR system to meet a safety target. This paper formulates the requirement as the set of CNS configurations for which the loss-of-separation (LoS) probability does not exceed $10^{-3}$ across a specified encounter domain. Its boundary is estimated using level-set estimation with a mixed-variable Gaussian process. Analytical benchmarks demonstrate the benefit of correlating discrete categories and support the selection of dimension-wise hypersphere correlations. A campaign of 500 simulated configurations over six variables then evaluates a CDR system using Modified Voltage Potential resolution and probabilistic recovery. Velocity accuracy is the principal constraint, while shallow encounters constrain reception probability and fast head-on encounters constrain surveillance range. A practical specification is selected with a reception probability of at least 0.8, a surveillance range of at least 1.25 km, and position and velocity accuracy bounds of 30 m and 3 m/s or better. Independent simulations support this specification at the tested configurations, although uncertainty remains elsewhere in the estimated set. The framework provides a system-design tool for deriving joint CNS requirements conditional on the CDR system, uncertainty models, and encounter domain.",
+      "external_ids": [
+        "arxiv:2612.39707"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39700",
+      "arxiv_version": "v1",
+      "title": "Polydispersity sets the yield threshold as activity carries it from glass to jamming",
+      "authors": [
+        "Amir Shee",
+        "Haicen Yue"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39700",
+      "abstract": "Dense active materials, from cell tissues to self-propelled colloids, switch between solid and fluid states, and their constituents are rarely equal in size. How the size distribution and activity together set the rheology of such a material has remained unclear. Using three-dimensional simulations of sheared active Brownian mixtures across the full plane of composition and size ratio and a wide range of self-propulsion strength, we show that the size distribution enters predominantly through the athermal jamming density, which is set by a single variable combining width and skewness. Measured from this density, the yield stresses and onsets of all mixtures nearly collapse at each activity. Activity carries the yield threshold from the thermal glass transition to beyond athermal jamming, crossing it at a Péclet number $\\mathrm{Pe}_c \\approx 4$. We explain the universal yield stresses and onsets, as well as the crossover $\\mathrm{Pe}_c$, with a microscopic cage-energy theory balancing free-volume caging and compressed-contact elasticity against thermal and active fluctuations.",
+      "external_ids": [
+        "arxiv:2612.39700"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39695",
+      "arxiv_version": "v1",
+      "title": "Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning",
+      "authors": [
+        "Ziyao Su",
+        "Johnny Eschbach",
+        "Enam A. Chowdhury"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39695",
+      "abstract": "Compression gratings are a critical bottleneck in high-power ultrafast laser systems, as their diffraction efficiency (DE), spectral bandwidth, and laser-induced damage threshold (LIDT) directly limit the achievable peak power. Hybrid compression gratings offer the potential to combine the broad spectral bandwidth of metallic gratings with the high damage resistance of multilayer dielectric gratings. We apply a novel optimization framework for grating geometry that directly considers both DE and laser damage resistance. By combining rigorous coupled-wave analysis (RCWA), finite-difference time-domain (FDTD) simulations incorporating electron dynamics, and Bayesian optimization, we investigate two hybrid grating architectures at 800 nm. The optimization reveals a Pareto trade-off between DE and laser damage resistance. For the Xu architecture, the optimized design achieves a 38% improvement in LIDT, whereas for the Guan architecture, the high-efficiency bandwidth is increased by 27% without sacrificing LIDT. These findings reveal material-dependent optimization pathways and provide physics-informed design guidelines for developing broadband, damage-resistant compression gratings for next-generation high-power ultrafast laser systems.",
+      "external_ids": [
+        "arxiv:2612.39695"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39685",
+      "arxiv_version": "v1",
+      "title": "Contact structures that force entropy",
+      "authors": [
+        "Hansjörg Geiges",
+        "Jakob Hedicke",
+        "Murat Sağlam"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39685",
+      "abstract": "A recent result of Cristofaro-Gardiner and Edtmair on the existence of Birkhoff sections for Reeb flows in dimension three implies that contact structures on non-graph manifolds force positive topological entropy. We relate their result to our previous work on Bott-integrable contact structures and extend it to graph manifolds, subject to a homological condition on the contact structure. We also establish this dichotomy: An overtwisted contact structure on a closed $3$-manifold is either Bott integrable or it forces topological entropy.",
+      "external_ids": [
+        "arxiv:2612.39685"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39758",
+      "arxiv_version": "v1",
+      "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference",
+      "authors": [
+        "Jiawei Shan",
+        "Chi-Shian Dai",
+        "Jiwei Zhao"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39758",
+      "abstract": "Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation involves processing unstructured data such as images or texts. How to make the best use of a limited query budget, namely which units to query and how to use the resulting synthetic labels, remains largely unexplored. In this paper, we propose a principled framework that answers both questions. For any prespecified query strategy, we first derive the optimal way to augment the gold-standard labels with the queried synthetic ones, and show that it achieves the semiparametric efficiency bound. We then derive the optimal query strategy, which takes the form of a water-filling rule that prioritizes units whose synthetic labels are most informative. We construct the resulting estimator and show that it indeed attains the optimal semiparametric efficiency bound. We also characterize the tradeoff between efficiency gain and the budget. Interestingly, our analyses show that, querying only a small fraction of the unlabeled data usually can recover most of the efficiency gain from querying all of them, so exhaustive querying is largely unnecessary. Finally, we conduct simulation studies and an application to remote sensing data to demonstrate the advantages of the proposed framework.",
+      "external_ids": [
+        "arxiv:2612.39758"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39735",
+      "arxiv_version": "v1",
+      "title": "Hadronic cosmic-ray interactions in molecular clouds: gamma-ray, neutrino, and secondary particle fluxes from a full six-species nuclear composition",
+      "authors": [
+        "Luiz A. Stuani Pereira",
+        "Luan Torres"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39735",
+      "abstract": "We present a Geant4 Monte Carlo simulation of cosmic-ray (CR) hadronic interactions in a spherical molecular cloud (${\\sim}5400\\,M_\\odot$, 13 concentric shells, $r^{-1.2}$ density profile) using six primary species (p, He, C, O, Si, Fe) drawn from GalProp-HelMod local interstellar spectra from 1 GeV/nuc to 1 PeV/nuc, where pion production and nuclear spallation dominate the secondary output. We compute, for the first time within this framework, radial energy deposition profiles, per-layer secondary production rates, and differential fluxes of all emerging stable secondaries for the full nuclear CR composition. Energy deposition scales as $Z^2$, with the secondary cascade supplying ${\\geq}92$% of the deposited energy in the dense core for all species. Alpha particles produce the highest integrated gamma-ray flux (0.125 cm$^{-2}$ s$^{-1}$ sr$^{-1}$ above 100 MeV), followed by protons ($6.71\\times10^{-2}$ cm$^{-2}$ s$^{-1}$ sr$^{-1}$); together they account for ${\\approx}96$% of the total emerging gamma-ray and neutrino fluxes. A robust composition diagnostic emerges in the neutrino sector: the $ν_e/\\barν_e$ ratio above 100 MeV decreases from ${\\approx}6.4$ for protons, driven by the $π^+/π^-\\approx 8$-$11$ charge asymmetry, to ${\\approx}2.8$ for $N{=}Z$ nuclei (C, O, Si), directly encoding the isospin content of the primary CR beam. Secondary nuclear clusters ($d$, $t$, $^3$He, $α$, and heavier ions up to $Z=26$) emerge only for primaries heavier than protons; light clusters reach ${\\approx}32$% of the secondary proton flux for alpha primaries, while heavy-ion fragments remain one to two orders of magnitude below the secondary proton channel.",
+      "external_ids": [
+        "arxiv:2612.39735"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39732",
+      "arxiv_version": "v1",
+      "title": "Neural Vecchia Processes",
+      "authors": [
+        "Fabio Sigrist"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39732",
+      "abstract": "Learning non-Gaussian and nonstationary stochastic processes from a single realization is challenging because the dependence structure and distributional shapes must be estimated from the same dependent observations. We introduce neural Vecchia processes (NVPs), a class of scalable models that represent joint densities as products of local univariate conditional densities parameterized by a neural network. For data-efficient learning, we develop residual NVP models that use a Gaussian process as an inductive bias. We derive a decomposition of the expected log score and asymptotic bounds that identify where predictive information is lost through local conditioning, restrictions of the conditional distribution family, and estimation. In addition, we show that maximum likelihood estimation from a single realization is consistent under infill asymptotics for a class of NVP models, and we establish a finite-sample bound on its error. In experiments with simulated and real-world data, NVPs improve on existing baselines in most settings. Residual NVP models require substantially less data than kernel-free NVP models, which catch up as the number of observations grows.",
+      "external_ids": [
+        "arxiv:2612.39732"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39731",
+      "arxiv_version": "v1",
+      "title": "Physics-based Simulation and Patient-specific Modeling for Assessment of Candidacy and Device Selection in Transcatheter Closure of Sinus Venosus Defects",
+      "authors": [
+        "Ashley Koluda",
+        "Allison L. Tsao",
+        "Danish Vaiyani",
+        "Seda Aslan",
+        "Jalaj Maheshwari",
+        "Julia Iacovella",
+        "Matthew Daemer",
+        "Kyle Sunderland",
+        "Andras Lasso",
+        "Mary Teresczuk",
+        "Kevin K. Whitehead",
+        "Steve A. Maas",
+        "Jeffrey A. Weiss",
+        "Matthew J. Gillespie",
+        "Matthew A. Jolley"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39731",
+      "abstract": "Background: Sinus venosus atrial septal defects (SVASD) with partial anomalous pulmonary venous return (PAPVR) present complex anatomy that challenges repair strategy planning. A workflow introducing physics-informed modeling to medical image segmentation and device placement may enhance procedural evaluation. Methods: We developed a multimodality workflow using cardiac magnetic resonance (CMR) or computed tomography (CT) for patient-specific 3D model segmentation, and virtual placement of deformable and image-derived devices within custom modules in SlicerHeart. Four SVASD/PAPVR patients underwent modeling, with two receiving transcatheter repair. A preliminary finite element (FE) simulation of the Harmony TPV22 frame was performed for three patients. Results: Patient-specific models successfully delineated anomalous pulmonary vein (PV) pathways with CMR providing more reliability than CT. Virtual device placement and FE simulation identified feasibility for transcatheter repair. Post-procedural imaging in two cases showed agreement with pre-procedural modeling. Conclusions: The presented integrated modeling approach supports transcatheter repair decision making. As imaging and computational tools advance, this strategy may improve planning and broaden applicability of transcatheter repair for SVASD/PAPVR.",
+      "external_ids": [
+        "arxiv:2612.39731"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39717",
+      "arxiv_version": "v1",
+      "title": "Differentiable evolution of agile agents",
+      "authors": [
+        "Yuchen Cao",
+        "Sam Kriegman"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39717",
+      "abstract": "It is usually much easier to compute meaningful policy gradients than meaningful design gradients, especially in jointed rigid bodies that move quickly and gracefully on land. Whereas soft bodies without bones and joints naturally lend themselves to continuous modeling, they are generally slower, weaker, and less interesting in terrestrial environments. Here we demonstrate end-to-end differentiable evolution of articulated agents capable of agile legged locomotion. Starting from a primordial capsule, jointed links emerge and grow and move along the body as others shrink and disappear, across evolutionary time, depending on derivatives of fitness with respect to design variables. These variables were sampled from a distribution to produce a population of designs, which were controlled by a shared universal policy. Gradients were averaged across individuals in the population and across truncated learning windows inside each forward simulation to update the design distribution and universal controller concurrently. This enables the sample-efficient discovery and gradient-based optimization of novel robots with exciting athletic behaviors.",
+      "external_ids": [
+        "arxiv:2612.39717"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39674",
+      "arxiv_version": "v1",
+      "title": "Complexity of Real-Time Quantum Impurity Dynamics",
+      "authors": [
+        "Aaron Trowbridge"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39674",
+      "abstract": "Static properties of quantum impurity models are classically polynomial-time, whereas general real-time evolution is BQP-complete. We locate the boundary for real-time correlators in the correlated thermal state. For O(1) orbitals and piecewise-analytic fermionic baths, we give a $2^{O(\\log^2((t+β)/δ))}$-time algorithm at all temperatures (including driven models) and an $Ω(\\log^2)$ gapless $T=0$ mode lower bound. Contractive Bethe-lattice DMFT runs unconditionally--without smooth iterates, which fail at $U=0$--in time $((1+Λ_{\\mathrm{imp}}+t_*)L_{\\mathcal{C}}/δ)^{O(\\log(1/δ)/\\log\\log(1/δ))}$. The cost is polynomial for gapped $T=0$ baths, Gaussian baths at any fixed $β\\ge 0$, and short-time discrete baths, and quasipolynomial for gapped discrete ground states. For bounded impurities in smooth bosonic baths, we give a $2^{O(\\log^3 X)}$ algorithm for quenches, statics ($r>0$), and correlated dynamics ($r\\ge 1$). Conversely, for time-independent $L$-level Hamiltonians at $β=\\mathrm{poly}(L)$, equilibrium Green's functions are BQP-complete already for the single-orbital Anderson model ($N_{\\mathrm{orb}}=1$, $U n_\\uparrow n_\\downarrow$, even with $E/Δ=\\mathrm{poly}(L)$ and $1/\\mathrm{poly}(L)$-wide Lorentzians) and a $\\le 4$-wave $12$-mode bosonic impurity; at $β=0$ they are DQC1-complete with $O(\\log L)$ orbitals. Smooth baths are NP-/QMA-hard in $N_{\\mathrm{orb}}$ at low $T$ and BQP-complete for many-fold OTOCs or aperiodic drives. All theorems, algorithms, runtimes, and hardness proofs are verified in Lean 4.",
+      "external_ids": [
+        "arxiv:2612.39674"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39648",
+      "arxiv_version": "v1",
+      "title": "Local sheaf spectral analysis of protein-ligand binding energies",
+      "authors": [
+        "Jian Liu",
+        "Xiugui Liu",
+        "Hongsong Feng"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39648",
+      "abstract": "Protein--ligand binding affinity depends on the spatial arrangement of atoms at the binding interface. At a fixed distance threshold, distinct arrangements can yield the same contact graph. We develop the persistent local sheaf Laplacian (PLSL) to capture the geometry and topology of atom-centered neighborhoods across scales. At each simplex, the local sheaf Laplacian is unitarily equivalent, up to a degree shift, to the Laplacian of the induced sheaf on its augmented link. Inverse-distance weights in the restriction maps allow the positive spectrum to distinguish geometrically distinct neighborhoods with identical contacts. For two thresholds, the PLSL kernel is naturally isomorphic to the space of local sheaf cohomology classes at the smaller threshold that extend to the larger one. We also construct local harmonic sheaves that recover global sheaf cohomology when local cohomology is concentrated in a single degree. To predict protein--ligand binding affinity, we pool local spectral statistics across atoms at each threshold, separately for the complex and the isolated ligand. A gradient-boosted tree regressor using these local sheaf spectral (LSS) descriptors achieves Pearson correlations of 0.820, 0.800, and 0.843 on PDBbind-v2007, v2013, and v2016, respectively. On ATOM3D, the correlations are 0.626 on LBA30 and 0.796 on LBA60. Averaging LSS predictions with those of a sequence-based model improves correlation and reduces root-mean-square error on all three PDBbind benchmarks and LBA60 but worsens both metrics on LBA30.",
+      "external_ids": [
+        "arxiv:2612.39648"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39639",
+      "arxiv_version": "v1",
+      "title": "TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation",
+      "authors": [
+        "Xingting Li",
+        "Yifan Han",
+        "Yue Yuan",
+        "Wei Hou",
+        "Han Liu",
+        "Congsheng Xu",
+        "Chuqiao Lyu",
+        "Shoujie Li",
+        "Wenbo Ding"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39639",
+      "abstract": "Contact-rich dexterous manipulation requires accurate geometric alignment and fine-grained multi-finger force regulation, yet single-view 3D policies suffer from hand self-occlusion and lack direct contact feedback. Existing visual-tactile methods often omit full 3D hand morphology or pool visual and tactile features globally, failing to link fingertip forces with local object geometry. We present TacSpace, a language-conditioned, hand-anchored 3D visual-tactile policy framework. Using forward kinematics, TacSpace samples the articulated hand surface into both the RGB-D scene cloud and three-axis fingertip tactile cloud in a shared robot-base frame, completing occluded hand geometry while establishing shared 3D anchors for spatially aligned scene and tactile encoding. It then fuses language, robot state, and global observations into a base condition to query local visual-tactile features at these anchors, and injects the retrieved features via a gated residual into flow-matching action generation, coupling finger-level contact feedback with nearby object surfaces. Across six real-world contact-rich tasks, a single multi-task TacSpace policy achieves a 77.8% mean success rate, outperforming the strongest baseline by 13.4 percentage points and generalizing across zero-shot and few-shot out-of-distribution variations. Ablations and counterfactual analyses confirm higher 3D hand-target accuracy and stable contact-phase predictions under occlusion. Project page and videos are available at https://tacspace2026.github.io.",
+      "external_ids": [
+        "arxiv:2612.39639"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.39665",
+      "arxiv_version": "v1",
+      "title": "Bayesian phase-coherent timing of the Be/X-ray pulsar 2S 1553-542: a 16-yr orbital ephemeris and a spin-up rate scaling as $L^{1.3}$",
+      "authors": [
+        "Subhadeep Dutta",
+        "Sabyasachi Pal"
+      ],
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39665",
+      "abstract": "Be/X-ray binary pulsars are natural laboratories for measuring parameters related to binary orbits and accretion torques, but within one outburst the orbital Doppler shifts and the intrinsic spin-up are hard to separate. For 2S 1553-542, previous orbital solutions rely on single outbursts and diverge when extrapolated across epochs. In this paper, we have studied its timing across four Type~II outbursts spanning 16 yr (2008, 2015, 2021 and 2024 outbursts) using RXTE, Fermi/GBM, NICER, Swift and NuSTAR data. We present the first phase-coherent timing solution of the 2008 RXTE observations: 285 pulse arrival times are fitted with a Keplerian orbit, a cubic spin-frequency polynomial (quartic in phase) and Gaussian-process timing noise in a Bayesian framework. These data alone determine all five orbital elements: $P_{\\rm orb}=31.373\\pm0.011$ d, $T_{π/2}={\\rm MJD}\\,54485.508\\pm0.009$, $a_{\\rm x}\\sin i=203.1\\pm0.2$ lt-s, $e=0.0353\\pm0.0004$ and $ω=164.0^\\circ\\pm0.7^\\circ$. This solution is confirmed by an independent pint fit (agreeing within $0.15σ$), as well as by period-domain fits, synthetic-data simulations and a Swift/XRT pulse period measurement. Combining the orbital epochs of all four outbursts, we obtain a 16-yr ephemeris with $P_{\\rm orb}=31.36636\\pm0.00011$ d, about 100 times more precise than earlier estimates, and predict the periastron passages of 2027-2030 within 0.07 d. With the Swift/BAT flux as a common luminosity proxy, the spin-up rate follows $\\dotν\\propto L_{\\rm X}^α$ with $α=1.30\\pm0.07$, steeper than the slow-rotator value of $6/7$, and NICER timing confirms the predicted change in spin-up within the 2021 outburst. These results provide a reliable orbit for planning observations and for future pulse-phase-resolved studies.",
+      "external_ids": [
+        "arxiv:2612.39665"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
+    {
+      "source": "semanticscholar",
+      "arxiv_id": "",
+      "doi": "10.21203/rs.3.rs-6780215/v1",
+      "title": "Real-time deformable droplet rendering for particle-based fluid simulation",
+      "authors": [
+        "Un-Hong Wong",
+        "Yu-Jie He",
+        "H. Wong",
+        "S. Kim"
+      ],
+      "published": "2025",
+      "url": "https://www.semanticscholar.org/paper/dee326a851ca21b5b65029aafbb06f2343bf52a5",
+      "abstract": "Particle-based systems have become a cornerstone in scientiﬁc visualization and computer graphics, enabling the realistic simulation of dynamic phenomena such as ﬂuid ﬂow and gas behavior. Traditional rendering techniques for particle systems often involve simplistic representations, such as spherical particles or static points, which fail to convey their interconnectedness and movement. To address these limitations, this paper presents a novel approach using deformed droplet sprites for real-time rendering, enhancing visual ﬁdelity while maintaining computational eﬃciency. The proposed method dynamically shapes particles based on velocity and forces acting on them, enabling clearer visualization of ﬂuid motion and trajectories. Experimental results demonstrate that this approach not only improves the aesthetic quality of ﬂuid simulations but also supports real-time rendering capabilities, making it suitable for various applications including animation and interactive scientiﬁc visualization. This work emphasizes the need for advancements in rendering techniques within particle systems to bridge the visual gap between discrete particles and cohesive ﬂuid dynamics, thereby fostering more compelling and informative representations of simulated environments.",
+      "external_ids": [
+        "s2:dee326a851ca21b5b65029aafbb06f2343bf52a5",
+        "doi:10.21203/rs.3.rs-6780215/v1"
+      ],
+      "sources": [
+        "semanticscholar"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-24T15:03:01+08:00",
+      "last_seen_at": "2026-12-24T15:03:01+08:00"
+    },
     {
       "source": "arxiv",
       "arxiv_id": "2612.37746",
@@ -13179,7 +13727,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-23T14:55:34+08:00",
+    "at": "2026-12-24T15:03:01+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -13195,9 +13743,9 @@
       "MLS-MPM",
       "projective dynamics cloth"
     ],
-    "fetched": 102,
-    "merged": 26,
-    "new": 10
+    "fetched": 122,
+    "merged": 45,
+    "new": 20
   },
   "topic": "game technology: physics simulation, real-time rendering, global illumination",
   "schema_version": 1
