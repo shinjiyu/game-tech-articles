@@ -1,6 +1,280 @@
 {
-  "updated_at": "2026-12-24T15:03:01+08:00",
+  "updated_at": "2026-12-25T15:23:21+08:00",
   "candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.41449",
+      "arxiv_version": "v1",
+      "title": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
+      "authors": [
+        "George Z. Wei",
+        "Michael Fischer",
+        "Krishna Kumar Singh",
+        "Jae Shin Yoon"
+      ],
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41449",
+      "abstract": "Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks, yet existing prediction models often produce low-resolution outputs. We address the problem of upsampling and restoring low-resolution intrinsic maps using high-resolution RGB images as guidance. A key challenge is that boundaries in RGB images do not necessarily correspond to those in intrinsic maps, as different intrinsic properties exhibit distinct geometric, material, and illumination discontinuities. This makes it difficult to selectively transfer high-frequency details from RGB images. To address this challenge, we propose RGBX-SR, a unified intrinsic super-resolution framework trained across multiple modalities to leverage shared scene information while accounting for their distinct relationships with RGB guidance. We further introduce multi-task boundary supervision to distinguish intrinsic-specific discontinuities and support structural reconstruction. Building on a pretrained flow-based image prior, we adopt two-stage training to first adapt the model to intrinsic reconstruction through conditional flow matching, then specialize it for deterministic, single-step refinement from low-resolution predictions, eliminating iterative sampling at inference. Experiments on high-resolution benchmarks demonstrate the effectiveness of our approach in recovering fine structures and refining intrinsic predictions. The project page is available at https://gzhihongwei.github.io/rgbx-sr/.",
+      "external_ids": [
+        "arxiv:2612.41449"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "ray tracing global illumination",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-25T15:23:21+08:00",
+      "last_seen_at": "2026-12-25T15:23:21+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.41437",
+      "arxiv_version": "v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "authors": [
+        "Zhexuan Xu",
+        "Yuchen Yan",
+        "Zuojun Li",
+        "Ke Cheng",
+        "Changwei Peng",
+        "Hao Lin",
+        "Chunyang Zhu",
+        "Zhen Guo",
+        "Zhanpeng Huang",
+        "Ranwen Jia",
+        "Caizimu Shen",
+        "Jialin Zhang",
+        "Xu Fu",
+        "Lei Ke",
+        "Zhijun Chen",
+        "Yanghao Li",
+        "Wenhao Tang",
+        "Wenbo Li",
+        "Yinuo Chen",
+        "Qi Yao",
+        "Ke Yang",
+        "Weiyang Wang",
+        "Shengbang Liu",
+        "Yufan Chen",
+        "Haoyang Yu",
+        "Tianlin Li",
+        "Quanlu Zhang",
+        "Boxun Li",
+        "Feng Gao",
+        "Chao Yu",
+        "Yu Wang"
+      ],
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41437",
+      "abstract": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+      "external_ids": [
+        "arxiv:2612.41437"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-25T15:23:21+08:00",
+      "last_seen_at": "2026-12-25T15:23:21+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.41444",
+      "arxiv_version": "v1",
+      "title": "Nonlinearity-induced active cooling",
+      "authors": [
+        "Ruicheng Bao",
+        "Yijia Cheng",
+        "Jing-Bo Zeng",
+        "Mengkai Feng",
+        "Zhonghuai Hou"
+      ],
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41444",
+      "abstract": "Self-propelled particles stir their surroundings, so one expects a probe in an active bath of such particles to heat up. We prove that this intuition holds for linear dynamics but that nonlinear forces can overturn it. When a fixed structure breaks translation symmetry, the probe's fluctuations shift the bath between configurations that push it differently, and activity makes the resulting drag outweigh the random kicks that balance it in equilibrium. The result is autonomous active cooling: without feedback, the bath holds the probe below the solvent temperature by steadily pumping heat out through the same contact that ordinarily heats it. The mechanism is general, working with attractive or purely repulsive contacts, single or interacting swimmers with overdamped or inertial dynamics, and potentials or curvature as the fixed structure.",
+      "external_ids": [
+        "arxiv:2612.41444"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-25T15:23:21+08:00",
+      "last_seen_at": "2026-12-25T15:23:21+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.41422",
+      "arxiv_version": "v1",
+      "title": "Degree fluctuations in the dense regime of dynamic scale-free percolation",
+      "authors": [
+        "Rajat Subhra Hazra",
+        "Nikolai Kriukov",
+        "Michel Mandjes",
+        "Moritz Otto"
+      ],
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41422",
+      "abstract": "We study two stationary dynamic versions of a long-range inhomogeneous random graph on $\\mathbb Z^d$. The two models have the same distribution at each fixed time but differ fundamentally in their temporal dynamics. In the first model, the vertex labels and all edges are refreshed simultaneously at the epochs of a Poisson process. In the second model, the vertex labels remain fixed. Conditional on these labels, the edges evolve independently as stationary two-state Markov chains. We study the degree process of the origin restricted to a growing ball. In the dense regime, where the degree diverges, we establish laws of large numbers and functional central limit theorems under explicit assumptions on the connection probabilities. The limiting processes reveal a qualitative difference between the two renewal mechanisms. Under joint graph renewal, the fluctuation limit is a piecewise constant process with a fresh mark at each Poisson renewal epoch. Given the label of the origin at its epoch, each mark is centered Gaussian. Under independent edge renewal, the limit is the sum of a time-independent Gaussian component and a stationary Ornstein--Uhlenbeck component, with coefficients depending on the label of the origin. Conditional on this label the limit is Gaussian, whereas its unconditional law can be a Gaussian mixture. For scale-free percolation with Pareto-distributed vertex labels, we identify a phase transition at the finite-mean threshold. Below this threshold, the frozen vertex labels contribute a positive fraction of the limiting conditional variance, determined solely by the tail exponent. At and above the threshold, only the dynamic edge component survives on the central-limit scale.",
+      "external_ids": [
+        "arxiv:2612.41422"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-25T15:23:21+08:00",
+      "last_seen_at": "2026-12-25T15:23:21+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.41379",
+      "arxiv_version": "v1",
+      "title": "Collective Dynamics and Transitions of Market States in Eigen-Entropy Space",
+      "authors": [
+        "Abbinav Sankar Kailasam",
+        "Priyanshu Raj",
+        "Khushboo Srivastava",
+        "Hirdesh K. Pharasi",
+        "Anirban Chakraborti"
+      ],
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41379",
+      "abstract": "A rising stock index can mask changes in how closely individual stocks move together. We study how this synchronisation evolves before, during and after market declines in a fixed panel of 347 S&P 500 stocks from 2001 to November 2026. For monthly and quarterly windows we fit a three-state Gaussian mixture to the principal components of twelve features of returns and their correlations. The states occupy overlapping regions of the eigen-entropy phase space ordered mainly by mean correlation. Most transitions connect neighbouring states. In an exploratory comparison, a mixture fitted to mean correlation alone reproduces the rarity of direct moves between the extremes and gives similar monthly persistence. The most synchronised state is uncommon during pre-crisis run-ups. All eight retrospectively identified crises reach this state at the monthly scale, yet it accounts for only 102 of 285 crisis windows. Under the twelve-feature classification, each recovery ends in the least synchronised state at the monthly scale. A basket of equities related to artificial intelligence also shows strong synchronisation at times when the wider market is less synchronised. These configurations provide a coarse-grained description of how collective behaviour evolves across market conditions.",
+      "external_ids": [
+        "arxiv:2612.41379"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-25T15:23:21+08:00",
+      "last_seen_at": "2026-12-25T15:23:21+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.41369",
+      "arxiv_version": "v1",
+      "title": "Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures",
+      "authors": [
+        "Umair Ahmed",
+        "Robert Stewart Cant"
+      ],
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41369",
+      "abstract": "The flame-wall interaction (FWI) of thermodiffusively unstable lean hydrogen-air flames in laminar boundary layers is investigated using pointwise adaptive mesh refinement (AMR) based direct numerical simulations at an equivalence ratio of 0.4, pressures of 1--40 bar and reactant temperatures of 300--700 K. To establish the dependence of quenching characteristics on pressure and reactant temperature in the absence of intrinsic flame instabilities and boundary-layer flow, corresponding one-dimensional head-on quenching (HOQ) simulations are also performed. These simulations reveal that the minimum quenching Péclet number increases with pressure despite a marginal reduction in the peak normalised wall heat flux. This behaviour reflects increased flame susceptibility to wall heat losses as $\\mathrm{HO_2}$ formation becomes increasingly competitive with chain branching at elevated pressures. In the 2D simulations, however, the local enhancement of flame reactivity associated with preferential diffusion counteracts this chemical weakening. Consequently, the enhancement of wall heat flux relative to 1D HOQ increases with pressure and decreases with reactant temperature. The interaction between thermodiffusively unstable flame structures and the boundary-layer flow gives rise to asymmetric cellular structures, local flow reversal and flashback. Substantial modifications of the momentum boundary layer precede appreciable wall heating. At 40 bar and 700 K, local wall heat fluxes exceed five times the corresponding 1D HOQ maximum, while wall shear stress magnitudes approach 20 times the non-reacting reference value.",
+      "external_ids": [
+        "arxiv:2612.41369"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-25T15:23:21+08:00",
+      "last_seen_at": "2026-12-25T15:23:21+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.41346",
+      "arxiv_version": "v1",
+      "title": "Right-handedness on strictly convex energy levels and a conjecture of Ghys",
+      "authors": [
+        "Umberto L. Hryniewicz",
+        "Pedro Salomão"
+      ],
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41346",
+      "abstract": "We prove that the Reeb flow on a smooth compact and strictly convex energy level in $\\mathbb{R}^4$ is right-handed. Combining our angular criterion with estimates from~\\cite{LS} (see also~\\cite{LSeq,LSsmall}), we answer a conjecture of Étienne Ghys concerning the planar circular restricted three-body problem. For every positive mass ratio and every energy below the first Lagrange value, the regularized flow over each bounded component of the Hill region lifts to a right-handed flow on the three-sphere. Using~\\cite{LSHill} we obtain the same conclusion for the bounded component in Hill's lunar problem at every subcritical energy. In this problem we also obtain a positive lower bound on the transverse angular speed in a suitable frame, uniform in the energy after rescaling. We also prove right-handedness for the lift to the three-sphere of the geodesic flow of a Riemannian two-sphere whose curvature is pinched by more than $1/4$. For an arbitrary dynamically convex contact form on the three-sphere we prove that two distinct periodic orbits link positively and that every nonempty finite collection of periodic orbits binds an open book whose pages are $\\partial$-strong positive global surfaces of section. The argument for periodic orbits uses sutured embedded contact homology and pseudoholomorphic curves of possibly positive genus.",
+      "external_ids": [
+        "arxiv:2612.41346"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-25T15:23:21+08:00",
+      "last_seen_at": "2026-12-25T15:23:21+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.41419",
+      "arxiv_version": "v1",
+      "title": "Classical Obfuscation of Quantum Channels",
+      "authors": [
+        "Atul Mantri"
+      ],
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41419",
+      "abstract": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions queried in superposition. Evaluation applies the circuit's channel with exponentially small error, even on entangled inputs, and needs no quantum memory between uses. Prior obfuscators for general quantum circuits output a quantum state holding authenticated magic states. Our evaluator instead prepares a circuit-independent state by querying the classical functions and teleports every gate, including non-Clifford gates, through Bell pairs, with the measurements performed by further queries. We prove simulation-based security relative to an ideal functionality that answers forward, inverse, and complex-conjugate queries to a random Stinespring dilation of the channel. This implies indistinguishability obfuscation (iO) for circuits with negligibly close channels. Such queries are inherent to classical programs, whose evaluation can be repeated, inverted, and complex-conjugated. Indeed, we prove unconditionally that the programs of any correct classical obfuscator, with or without classical oracles, can be used to implement this functionality efficiently. Under our assumption, our obfuscator thus satisfies an oracle-model analogue of best-possible obfuscation among classical programs. In the classical oracle model, a reusable quantum state of superlogarithmic size is necessary and sufficient to achieve security without conjugate queries, assuming post-quantum one-way functions. In the plain model, even with conjugate queries, no correct classical obfuscator achieves simulation-based security for an explicit family of one-qubit phase gates. For this family, correct plain-model iO implies post-quantum one-way functions.",
+      "external_ids": [
+        "arxiv:2612.41419"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-25T15:23:21+08:00",
+      "last_seen_at": "2026-12-25T15:23:21+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.41377",
+      "arxiv_version": "v1",
+      "title": "GUINEA-PIG X: GPU-Accelerated Beam-Beam Simulation for Future Colliders",
+      "authors": [
+        "Dimitrios Ntounis",
+        "Caterina Vernieri",
+        "Daniel Schulte"
+      ],
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41377",
+      "abstract": "Accurate beam-beam simulations are essential for predicting the luminosity and beam-induced backgrounds of future lepton colliders, yet they are often accompanied by long runtimes, which limit the ability to obtain high-statistics simulations. In this work, we present GUINEA-PIG X (GPX), a GPU implementation of the GUINEA-PIG Particle-In-Cell (PIC) program. GPX maintains the same physics model as GUINEA-PIG, while porting most simulation processes to the GPU. We validate GPX against GUINEA-PIG for a variety of collider scenarios and find that it reproduces the physics results of GUINEA-PIG with the same accuracy, while reducing simulation time by two orders of magnitude.",
+      "external_ids": [
+        "arxiv:2612.41377"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-25T15:23:21+08:00",
+      "last_seen_at": "2026-12-25T15:23:21+08:00"
+    },
     {
       "source": "arxiv",
       "arxiv_id": "2612.39768",
@@ -13727,7 +14001,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-24T15:03:01+08:00",
+    "at": "2026-12-25T15:23:21+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -13743,9 +14017,9 @@
       "MLS-MPM",
       "projective dynamics cloth"
     ],
-    "fetched": 122,
-    "merged": 45,
-    "new": 20
+    "fetched": 102,
+    "merged": 20,
+    "new": 9
   },
   "topic": "game technology: physics simulation, real-time rendering, global illumination",
   "schema_version": 1
