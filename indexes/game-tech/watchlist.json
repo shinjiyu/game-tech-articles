@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-25T15:23:21+08:00",
+  "updated_at": "2026-12-26T15:01:09+08:00",
   "candidates": [
+    {
+      "source": "semanticscholar",
+      "arxiv_id": "2611.39802",
+      "doi": "",
+      "title": "Sharing Structure, Not Decisions: Batched Incremental Potential Contact for Robot Rollouts",
+      "authors": [
+        "Zhao-Feng Luo",
+        "Xin-Yu Lu",
+        "Lalit Jayanti",
+        "Alexis Duburcq",
+        "T. Wang",
+        "Yi-Ling Qiao",
+        "Min-Chen Li"
+      ],
+      "published": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39802",
+      "abstract": "Evaluating, training, and optimizing robot policies for deformable manipulation consumes enormous numbers of independent, contact-rich trajectories. Incremental potential contact (IPC) makes these trajectories robust, but every step nests Newton iterations, Krylov solves, and continuous collision detection, and this work differs from trajectory to trajectory. We present B-IPC, a GPU system that advances thousands of IPC simulations together under one principle: share structure, not decisions. Environments with repeated topology share one read-only template of connectivity, sparsity patterns, collision hierarchies, and preconditioner maps, and store their private values side by side in memory; each environment owns its Newton iterations, line search, Krylov recurrences, collision bounds, and physical clock, and a finished environment rejoins the batch at the next Newton round. Under a strict convergence and intersection-free contract, B-IPC sustains up to 36,000 environment steps per second on one H100 GPU, 4.9-10.0x the throughput of the best multi-process configuration of a CUDA-graph implementation of libuipc and 7.3-8.2x that of libuipc itself. The speedup combines fewer Newton iterations, because no environment waits for another's convergence test, with cheaper iterations, because all environments form one wide batch over a shared template; giving a conventional tiled solver per-environment convergence decisions alone closes only a small fraction of the gap. In our tests, batching perturbs trajectories and task outcomes no more than rerunning an environment alone does. The gains are largest for small deformable environments that progress at different rates, vanish when one environment fills the GPU, and carry over to policy evaluation, trajectory optimization, and reinforcement learning, which run under each task's iteration budgets instead of the strict contract.",
+      "external_ids": [
+        "s2:aa2a67900af3f2bd7be0f3bc907fdc2e96f1dea6",
+        "arxiv:2611.39802"
+      ],
+      "sources": [
+        "semanticscholar"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-26T15:01:09+08:00",
+      "last_seen_at": "2026-12-26T15:01:09+08:00"
+    },
     {
       "source": "arxiv",
       "arxiv_id": "2612.41449",
@@ -30,7 +61,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-25T15:23:21+08:00"
+      "last_seen_at": "2026-12-26T15:01:09+08:00"
     },
     {
       "source": "arxiv",
@@ -87,7 +118,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-25T15:23:21+08:00"
+      "last_seen_at": "2026-12-26T15:01:09+08:00"
     },
     {
       "source": "arxiv",
@@ -117,7 +148,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-25T15:23:21+08:00"
+      "last_seen_at": "2026-12-26T15:01:09+08:00"
     },
     {
       "source": "arxiv",
@@ -145,7 +176,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-25T15:23:21+08:00"
+      "last_seen_at": "2026-12-26T15:01:09+08:00"
     },
     {
       "source": "arxiv",
@@ -173,7 +204,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-25T15:23:21+08:00"
+      "last_seen_at": "2026-12-26T15:01:09+08:00"
     },
     {
       "source": "arxiv",
@@ -198,7 +229,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-25T15:23:21+08:00"
+      "last_seen_at": "2026-12-26T15:01:09+08:00"
     },
     {
       "source": "arxiv",
@@ -223,7 +254,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-25T15:23:21+08:00"
+      "last_seen_at": "2026-12-26T15:01:09+08:00"
     },
     {
       "source": "arxiv",
@@ -247,7 +278,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-25T15:23:21+08:00"
+      "last_seen_at": "2026-12-26T15:01:09+08:00"
     },
     {
       "source": "arxiv",
@@ -273,7 +304,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-25T15:23:21+08:00"
+      "last_seen_at": "2026-12-26T15:01:09+08:00"
     },
     {
       "source": "arxiv",
@@ -14001,7 +14032,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-25T15:23:21+08:00",
+    "at": "2026-12-26T15:01:09+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -14018,8 +14049,8 @@
       "projective dynamics cloth"
     ],
     "fetched": 102,
-    "merged": 20,
-    "new": 9
+    "merged": 22,
+    "new": 1
   },
   "topic": "game technology: physics simulation, real-time rendering, global illumination",
   "schema_version": 1
