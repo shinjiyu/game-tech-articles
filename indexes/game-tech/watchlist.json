@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:53:02+08:00",
+  "updated_at": "2026-12-28T15:45:01+08:00",
   "candidates": [
     {
       "source": "semanticscholar",
@@ -61,7 +61,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-27T14:53:02+08:00"
+      "last_seen_at": "2026-12-28T15:45:01+08:00"
     },
     {
       "source": "arxiv",
@@ -118,7 +118,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-27T14:53:02+08:00"
+      "last_seen_at": "2026-12-28T15:45:01+08:00"
     },
     {
       "source": "arxiv",
@@ -148,7 +148,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-27T14:53:02+08:00"
+      "last_seen_at": "2026-12-28T15:45:01+08:00"
     },
     {
       "source": "arxiv",
@@ -176,7 +176,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-27T14:53:02+08:00"
+      "last_seen_at": "2026-12-28T15:45:01+08:00"
     },
     {
       "source": "arxiv",
@@ -204,7 +204,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-27T14:53:02+08:00"
+      "last_seen_at": "2026-12-28T15:45:01+08:00"
     },
     {
       "source": "arxiv",
@@ -229,7 +229,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-27T14:53:02+08:00"
+      "last_seen_at": "2026-12-28T15:45:01+08:00"
     },
     {
       "source": "arxiv",
@@ -254,7 +254,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-27T14:53:02+08:00"
+      "last_seen_at": "2026-12-28T15:45:01+08:00"
     },
     {
       "source": "arxiv",
@@ -278,7 +278,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-27T14:53:02+08:00"
+      "last_seen_at": "2026-12-28T15:45:01+08:00"
     },
     {
       "source": "arxiv",
@@ -304,7 +304,7 @@
       ],
       "status": "new",
       "first_seen_at": "2026-12-25T15:23:21+08:00",
-      "last_seen_at": "2026-12-27T14:53:02+08:00"
+      "last_seen_at": "2026-12-28T15:45:01+08:00"
     },
     {
       "source": "arxiv",
@@ -14032,7 +14032,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-27T14:53:02+08:00",
+    "at": "2026-12-28T15:45:01+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -14049,7 +14049,7 @@
       "projective dynamics cloth"
     ],
     "fetched": 102,
-    "merged": 18,
+    "merged": 22,
     "new": 0
   },
   "topic": "game technology: physics simulation, real-time rendering, global illumination",
