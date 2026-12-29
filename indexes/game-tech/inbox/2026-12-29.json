@@ -1,0 +1,529 @@
+{
+  "date": "2026-12-29",
+  "run": {
+    "at": "2026-12-29T15:58:02+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 112,
+    "merged": 34,
+    "new": 16
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44676",
+      "arxiv_version": "v1",
+      "title": "CHEX-MATE: Characterisation of galaxy clusters dynamical state with Zernike Polynomials on X-ray images",
+      "authors": [
+        "A. Ferragamo",
+        "M. De Petris",
+        "I. Bartalucci",
+        "R. Wicker",
+        "A. Benincasa",
+        "A. Bonafede",
+        "H. Bourdin",
+        "V. Capalbo",
+        "F. De Luca",
+        "S. Dupourqué",
+        "D. Eckert",
+        "S. Ettori",
+        "M. Gaspari",
+        "F. Gastaldello",
+        "R. Gavazzi",
+        "S. Ghizzardi",
+        "M. Gitti",
+        "S. T. Kay",
+        "L. Lovisari",
+        "P. Mazzotta",
+        "B. J. Maughan",
+        "F. Oppizzi",
+        "E. Pappalardo",
+        "E. Pointecouteau",
+        "G. W. Pratt",
+        "E. Rasia",
+        "M. Rossetti",
+        "J. Sayers",
+        "M. Sereno",
+        "G. Yepes"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44676",
+      "abstract": "Galaxy clusters evolve from nodes in the cosmic web, changing their dynamical state over time. Reliable constraints on cosmological parameters require an accurate characterization of this state. A continuous characterization quantifies departures from the idealized picture of spherical, virialized halos. To infer the dynamical state from image morphology, we extend the application of Zernike Polynomials (ZPs), previously introduced for thermal Sunyaev-Zeldovich (tSZ) images, to X-ray observations. The method is adapted and calibrated for the CHEX-MATE sample, 118 galaxy clusters observed with XMM-Newton. We first assess the ability of ZPs to model the relevant morphological features of mock XMM-Newton observations of clusters from The Three Hundred simulation. A morphological indicator, $\\mathcal{C}$, is then calibrated against the relaxation parameter, a three-dimensional measure of the cluster dynamical state. The correlation is optimized by selecting the order of the ZPs and the power applied to each coefficient in the definition of $\\mathcal{C}$. Point-source contamination is included in the final recipe. Applied to the CHEX-MATE sample, the method yields a new dynamical characterization that correlates at 87% with the previous classification based on classical X-ray morphological indicators. We find no evidence for a dependence of the dynamical state on either redshift or mass. We also compare our results with the relaxation parameter inferred from Planck tSZ maps for the 21 clusters common to both samples, finding a correlation of about 50%. The outliers can be mainly attributed to the different sensitivity of X-ray and tSZ observations to the morphology of the intracluster gas. The proposed approach provides an independent, continuous characterization of the CHEX-MATE dynamical state, complementing existing multi-wavelength and multi-tracer analyses.",
+      "external_ids": [
+        "arxiv:2612.44676"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "ray tracing global illumination",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44673",
+      "arxiv_version": "v1",
+      "title": "Hüsler--Reiss meet Black--Scholes",
+      "authors": [
+        "Ilya Molchanov",
+        "Michael Schmutz"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44673",
+      "abstract": "A Hüsler--Reiss distribution is uniquely determined within its family by its bivariate margins. We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins. The answer depends on the geometry of the variogram. Represent its entries as squared Euclidean distances between points whose affine span has dimension $q\\ge1$. We show that the margins of order $q+1$ determine the joint distribution uniquely, whereas those of order $q$ leave infinitely many possibilities, even if all extremal coefficients are known. The uniqueness proof uses the connection between the Hüsler--Reiss distribution and the Black--Scholes formula for European call options. At unit forward price, integrating the excess of the undiscounted call price over intrinsic value with respect to log strike gives a relative entropy. For a Hüsler--Reiss pair it equals half the squared distance between the two points. This connection also leads to an identification problem in financial mathematics. For two assets, the prices of individual calls and exchange options at all strikes determine the joint distribution at maturity under the pricing measure if they agree with those of a one-factor Black--Scholes model. In contrast, if the Gaussian log returns in the reference model have a nonsingular covariance matrix, the same option prices do not even determine the price of a call on the maximum of the two assets. We also derive sharp bounds on stable tail dependence functions in terms of extremal coefficients and discuss their interpretation in statistical decision theory.",
+      "external_ids": [
+        "arxiv:2612.44673"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44637",
+      "arxiv_version": "v1",
+      "title": "Emergent Repulsion between Run-and-Tumble Particles in One-dimension",
+      "authors": [
+        "Ritwick Sarkar",
+        "Suchismita Banerjee",
+        "Urna Basu"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44637",
+      "abstract": "We study the dynamics of two attractively coupled Run-and-Tumble particles (RTP) moving in one dimension with different self-propulsion speeds. The emergent interaction between the particles is characterized through the stationary fluctuations of their separation. For harmonic coupling, we obtain the exact stationary distribution and show that the disparity in self-propulsion speeds gives rise to an effective interaction that can be strikingly different from the underlying attractive potential. To elucidate the physical origin of this emergent interaction, we identify three limiting regimes determined by the relative magnitudes of the persistence times of the RTPs and the relaxation time associated with the harmonic coupling. We show that, in the strong-coupling regime, the difference in self-propulsion speeds leads to an emergent repulsion. Remarkably, this repulsion is characterized by an effective potential that is qualitatively distinct from the underlying harmonic potential, exhibiting a minimum at a finite interparticle separation. Finally, numerical simulations of a system with anharmonic coupling demonstrate the robustness of this emergent repulsion beyond the harmonic case.",
+      "external_ids": [
+        "arxiv:2612.44637"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44619",
+      "arxiv_version": "v1",
+      "title": "Inverse Forcing for World Action Modeling",
+      "authors": [
+        "Lihong Lin",
+        "Kaining Ying",
+        "Guanglu Wan",
+        "Jie Hu",
+        "Henghui Ding"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44619",
+      "abstract": "World Action Models (WAMs) unify visual prediction and robotic control by jointly modeling future observations and actions. However, accurate forward prediction can rely on statistical patterns in demonstrations that are sufficient to reproduce familiar trajectories without capturing the physical processes underlying the observed changes. We introduce Inverse Forcing (IF), a simple and broadly applicable training principle that promotes representations grounded in real-world dynamics. IF trains a WAM to denoise its current observation using its own predicted future observations and actions as context. Learning to predict the future and reconstruct the present from the same trajectories encourages the model to capture physical regularities that explain both the evolution of an interaction and the conditions from which it originated. IF integrates seamlessly into diverse WAM architectures and enriches supervision from existing trajectories, with minimal training overhead and no inference-time overhead. Across five WAMs (OpenWAM-$α$, Motus, VPP2, Fast-WAM, and LingBot-VA) spanning diverse architectures and observation-action formulations, IF consistently improves generalization and task performance in simulation and real-world manipulation through post-training alone. Across our main out-of-distribution evaluations, IF achieves substantial gains in success rates over the corresponding baselines with only a modest increase in training FLOPs.",
+      "external_ids": [
+        "arxiv:2612.44619"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44669",
+      "arxiv_version": "v1",
+      "title": "Incompressible Navier-Stokes/Cahn-Hilliard system with density-weighted free energy: global weak solutions",
+      "authors": [
+        "Andrea Giorgini",
+        "Azeddine Zaidni"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44669",
+      "abstract": "We consider a Navier--Stokes/Cahn--Hilliard system describing the evolution of a nonhomogeneous incompressible binary fluid mixture. The model is based on the free energy proposed by Lowengrub and Truskinovsky, where both the interfacial gradient term and the logarithmic double-well potential are weighted by the density. We establish the existence of global weak solutions in three-dimensional bounded domains for initial data with finite energy.",
+      "external_ids": [
+        "arxiv:2612.44669"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44647",
+      "arxiv_version": "v1",
+      "title": "Guaranteed Transfer of Tabular Q-Learning Policies to Continuous Spaces under Incremental Stability",
+      "authors": [
+        "P Sangeerth",
+        "Pushpak Jagtap"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44647",
+      "abstract": "Tabular Q-learning offers convergence guarantees for optimal policy synthesis, but applying it to continuous-space systems requires learning on a discretized model. Due to quantization errors, a policy synthesized on the discrete-space model may not satisfy the specification on the continuous-space system. This paper presents a framework that transfers policies synthesized on a discrete-space model to a continuous-space system for a class of incrementally stabilizable systems, with formal guarantees of specification satisfaction. A low-level feedback controller renders the continuous-space system incrementally input-to-state stable ($δ$-ISS) with respect to an external input, and a high-level tabular Q-learning agent, trained on the discrete-space model of this incrementally stabilized system, generates a sequence of external inputs that is applied open-loop to the continuous closed-loop system. We derive a sufficient condition on the grid resolution under which the continuous trajectory remains within a bound $ε$ of the discrete trajectory. Using this bound, we show that the continuous-space system satisfies the original reach-avoid-stay or stability specification, and that its discounted return differs from the value predicted by the discrete model by $\\mathcal{O}(ε)$. The framework is illustrated in simulation on an omnidirectional robot, a two-degree-of-freedom helicopter, and an inverted pendulum. Videos are available at https://youtu.be/hBAsAopkTe8",
+      "external_ids": [
+        "arxiv:2612.44647"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44617",
+      "arxiv_version": "v1",
+      "title": "Parts by Boundaries: Native Part-Aware 3D Generation with Seg-Voxel Representation",
+      "authors": [
+        "Junlin Hao",
+        "Jiatong Xia",
+        "Xibin Song",
+        "Senbo Wang",
+        "Zongming Guo",
+        "Pan Ji",
+        "Xinggong Zhang"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44617",
+      "abstract": "Recent 3D generative models produce high-quality assets but typically treat objects as monolithic shapes. Existing part-aware approaches address this limitation through external segmentation, predefined layouts, or additional planning, leaving shape generation and part discovery largely decoupled. In this work, we propose a native part-aware 3D generation framework that models inter-part separation instead of explicit part assignments. Our key observation is that recovering part structure does not require explicit part assignments over the entire shape; it is sufficient to identify the interfaces where contacting parts should be separated. We therefore cast part decomposition as a local boundary prediction task, replacing open-ended part assignments with simple binary separation cues. To support this formulation, we introduce \\textbf{Seg-Voxel}, a sparse voxel representation built upon the voxel design of TRELLIS.2 that jointly encodes geometry and inter-part boundaries. We further develop a native 3D generative pipeline that synthesizes Seg-Voxel to jointly generate object geometry and the separation structure required to partition it into individual components. The predicted boundaries are refined to ensure reliable geometric separation, then reassigned to adjacent components to recover coherent part assets. Experiments demonstrate that our method outperforms existing part-aware approaches in geometric quality, decomposition accuracy, and efficiency, enabling high-quality native part-aware generation without external segmentation or complex post-generation planning.",
+      "external_ids": [
+        "arxiv:2612.44617"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44596",
+      "arxiv_version": "v1",
+      "title": "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation",
+      "authors": [
+        "Hai Yang",
+        "Anqing Jiang",
+        "Wenliang Su",
+        "Han Wang",
+        "Shuo Wang",
+        "Yang Chen",
+        "Yuwen Heng",
+        "Xingtao Hu",
+        "Hao Sun"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44596",
+      "abstract": "A robot can finish a task by pushing past a hand. It can also turn on a stove without touching the hand resting on the burner. We introduce RoboNCAP, a simulation protocol that adapts three ideas from automotive safety assessment to manipulation: standardized encounters, paired controls and a rating limited by the weakest area. We ask whether a robot brakes for a hand, resumes work after the hand leaves, and avoids hazards mediated by objects or appliances. In RoboNCAP Mini, all 594 eligible path encounters across eight unshielded vision-language-action policies involved contact; we attributed 590 to the robot. With a distance brake, the two policies tested had no attributable contacts in 270 encounters. In separate recovery tests they completed 96% and 90% of eligible trials. Yet moving the hand 6 cm farther from the stove knob let the robot activate the burner in 23 of 30 trials with the fingertips still exposed. Mini establishes the rating protocol and the cross-policy comparison. We then add Core 350, a frozen development set spanning 28 LIBERO tasks, to test how completion alone can hide direct and indirect risk; it neither replaces Mini's ratings nor ranks policies. Of 196 challenges completed by unshielded $π_{0.5}$, 41 registered direct load and 56 more registered a mechanism event without direct load. Across 36 paired stove tests, the timing of the knob's first threshold crossing differed by at most 50 ms between early withdrawal and prolonged exposure.",
+      "external_ids": [
+        "arxiv:2612.44596"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44643",
+      "arxiv_version": "v1",
+      "title": "Sensitivity of COSI to photon boxes from cascade dark matter decay",
+      "authors": [
+        "Jun Guo",
+        "Hong Xie",
+        "Zhaofeng Kang"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44643",
+      "abstract": "We investigate the sensitivity of the Compton Spectrometer and Imager (COSI) to the cascade decay of dark matter (DM), $χ\\toνa$, followed by the prompt decay of the axion-like particle (ALP) $a$ into two photons. The resulting photon spectrum has the shape of a box, whose width depends on the ALP mass while its upper endpoint remains at $m_χ/2$. Using three months of simulated COSI observations, we derive projected lower limits on the DM lifetime for $m_χ=1$--$9$~MeV and investigate their dependence on the width of the photon box and the treatment of the background. We find that extending the analysis from the vicinity of the upper endpoint to the full energy range of COSI can improve the lifetime sensitivity by more than an order of magnitude. At large DM masses, the largest improvement occurs for boxes of intermediate width, since broader photon spectra can be more readily accommodated by varying the background normalizations. Even for the broadest box considered here, corresponding to $m_a/m_χ=0.25$, COSI could probe DM lifetimes of order $10^{28}$~s, improving upon the limits we derive from 16 years of INTEGRAL/SPI observations by a factor of about 10--30. We further find that accounting for finite background template statistics weakens the projected Asimov lifetime limits by about $30\\%$ for equal simulation and observation exposures, while leaving the relative sensitivity to boxes of different widths largely unchanged.",
+      "external_ids": [
+        "arxiv:2612.44643"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44639",
+      "arxiv_version": "v1",
+      "title": "WaterCraft: Proprioceptive Fluid-Field Inference Enables Autonomous Marine Navigation",
+      "authors": [
+        "Runwei Guan",
+        "Di Tian",
+        "Xiaoyu Sun",
+        "Shaofeng Liang",
+        "Xiaolou Sun",
+        "Francis Liang",
+        "Yixuan Pan",
+        "Hongqing Lu",
+        "Zixu Han",
+        "Hongyi Li",
+        "Fengyu Luo",
+        "Xiaobin Li",
+        "Zhongliang Guo",
+        "Dongming Wu",
+        "Daizong Liu",
+        "Shanliang Yao",
+        "Xiaohui Zhu",
+        "Ryan Wen Liu",
+        "Liye Zhang",
+        "Chun Pong Lau",
+        "Henghui Ding",
+        "Xiangyu Yue",
+        "Hui Xiong"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44639",
+      "abstract": "Autonomous surface vessels support environmental monitoring and maritime operations, yet reliable autonomy at the air-water interface remains elusive. Whereas terrestrial and vision-language policies assume a rigid no-slip ground, underactuated vessels drift across unseen currents, wind and waves amid glare, darkness and fog, leaving real-time control without flow sensors unresolved. Here we show that a vessel can infer effective currents and residual wind-wave wrenches directly from thrust-to-motion residuals for autonomous marine navigation. WaterCraft integrates degradation-aware perception, timescale-separated physical memory and proprioceptive fluid inference to decouple calm-water intent from drift compensation under closed-loop reinforcement learning. We introduce USVDrive, a dual-domain benchmark of 17,181 simulated and real-world trajectories, on which WaterCraft outperforms real-time driving, vision-language, latent-action and modular baselines across all task regimes. On real-waterway recordings lacking flow or depth sensors, including multi-vessel encounters, WaterCraft transfers zero-shot, whereas ablating fluid inference raises trajectory error by 147%. Frontier cloud models generalize visually yet fail stabilization owing to uncalibrated propulsion and multi-second latencies, whereas WaterCraft learns emergent up-current crabbing in storm cross-flows and runs in 12 to 16 ms on an embedded Jetson AGX Orin 64GB module. These findings show that autonomy in deformable media requires coupling perception and control to fluid physics rather than scaling rigid-ground models alone.",
+      "external_ids": [
+        "arxiv:2612.44639"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44624",
+      "arxiv_version": "v1",
+      "title": "Learning from Few Extremes: Conformal Prediction Using L-Moments",
+      "authors": [
+        "Jihong Park",
+        "Yire Shin",
+        "Jeong-Soo Park"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44624",
+      "abstract": "Prediction intervals for very extreme quantiles often rely on only a few tail observations, leading to unstable upper bounds. To address this, recent work on extreme conformal prediction fits a generalized Pareto distribution (GPD) to the right tail of the calibration scores. It then builds the upper bound using the profile likelihood or the bootstrap, based on maximum likelihood estimation. These bounds keep the target coverage, but they are often overconservative, that is, much wider than needed. To overcome this problem, we propose a table-lookup bound based on L-moment estimation of the GPD. The bound adjusts the estimated extreme quantile upward by a multiple of its standard error. The multiplier depends on the estimated shape, the number of tail observations and the target level. By extensive computation, we obtain these multipliers for many settings and store them in a table. A user only needs to look up the multiplier in the table, so the bound is computed very quickly. In simulations with six score distributions and a heteroscedastic regression experiment, the proposed bound met the target coverage level without being overconservative. Its prediction intervals were the shortest among the methods that met the target. An application to the King County housing data illustrates the practical use and advantages of the proposed method.",
+      "external_ids": [
+        "arxiv:2612.44624"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44614",
+      "arxiv_version": "v1",
+      "title": "Stateful Layered Decoder for Short-Block LDPC Codes with Conditional Dual-Basis Postprocessing",
+      "authors": [
+        "Shuntian Tang",
+        "Zesong Fei",
+        "Xinyi Wang",
+        "Jingxuan Huang",
+        "Hua Dang"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44614",
+      "abstract": "Reliable short-block transmission over doubly dispersive channels requires effective receiver processing to exploit the available channel observations and coding constraints. This paper proposes a decoding scheme for short-block 5G New Radio (NR) low-density parity-check (LDPC) codes, combining stateful row-layered normalized min-sum (NMS) decoding with conditional dual-basis list postprocessing. The decoder checks the cyclic redundancy check (CRC) after each iterative decoding round and searches a compact reliability-ordered list for a CRC-compatible candidate when the final decision fails. Furthermore, if the initial list contains no CRC-compatible candidate, the decoder performs a bounded dual-basis expansion to generate additional candidates using final and historical soft reliabilities. The expanded candidates are evaluated against the CRC constraints and their consistency with the original channel observation. The proposed decoder is evaluated with both cascaded linear minimum mean-square error (LMMSE) detection and iterative detection and decoding (IDD) based on soft parallel interference cancellation (PIC). AFDM and OFDM are considered under a common NR base graph 2 (BG2) coding and rate-matching framework. Simulation results show that the proposed decoder reduces the block error rate (BLER) in all cases. In particular, the improvement is more pronounced for OFDM, narrowing or reversing some performance gaps observed with conventional flooding decoding. These results demonstrate the effectiveness of conditional list postprocessing for short-block LDPC decoding and reveal the interaction between decoder design, detection architecture, and waveform characteristics.",
+      "external_ids": [
+        "arxiv:2612.44614"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44654",
+      "arxiv_version": "v1",
+      "title": "HeLEOsat: Estimating Surface Solar Irradiance from Low-Earth Orbit Satellite Observations",
+      "authors": [
+        "Lot E. van Neerbos",
+        "Max Aragon",
+        "Jose Gomez",
+        "Quentin Paletta",
+        "Peter Naylor",
+        "Johannes Happich",
+        "Angela Meyer",
+        "Martin van Gijzen"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44654",
+      "abstract": "Surface solar irradiance is currently measured by pyranometers at single points, estimated from geostationary satellites on kilometre-scale grids, or mapped locally from all-sky imagers whose maps are calibrated and validated against point measurements only. Decametre-scale shortwave radiation maps derived from Low-Earth orbit (LEO) satellite imagery could fill this gap by providing a spatially resolved reference for super-resolving geostationary products and enhancing irradiance maps from all-sky camera networks. We present HeLEOsat, to our knowledge the first method to derive surface solar irradiance maps from LEO imagery that resolve individual clouds and their shadows at decametre scale, and evaluate its Sentinel-2 implementation on a 10 m grid. We combine a reflectance-derived cloud index, neural-network cloud detection, cloud-height estimates, and solar-satellite geometry to modulate clear-sky global horizontal irradiance (GHI). Over 290 overpasses at the Baseline Surface Radiation Network (BSRN) station in Palaiseau, France, mean bias is 47.1 W m$^{-2}$, root-mean-square error (RMSE) is 112.3 W m$^{-2}$, and Pearson correlation is 0.94. On the same pairs, the CAMS Radiation Service has similar RMSE and correlation (106.0 W m$^{-2}$, 0.93) but a smaller bias. Against 2082 native-pixel observations from the dense PyrNet pyranometer network at Lindenberg, Germany, HeLEOsat gives RMSE 191.4 W m$^{-2}$ and correlation 0.81, better than CAMS (259.2 W m$^{-2}$, 0.68), but a median within-scene correlation of only 0.36. HeLEOsat thus matches established satellite retrievals between overpasses at much finer sampling, but does not yet reliably resolve local cloud-shadow contrasts. Cloud-height and variability diagnostics attribute this to shadow placement, sampling mismatch, and missing three-dimensional radiative effects, which define the priorities for improvement.",
+      "external_ids": [
+        "arxiv:2612.44654"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44575",
+      "arxiv_version": "v1",
+      "title": "PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis",
+      "authors": [
+        "Naoya Takahashi",
+        "Yamen Saraiji",
+        "Yin Bi",
+        "Christian Conti",
+        "Etienne Walther",
+        "Hamdi Sahloul",
+        "Peter Dürr"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44575",
+      "abstract": "High-speed human-robot interaction demands perception, prediction, and action within fractions of a second. Robot table tennis exemplifies this challenge: with the time between consecutive shots often under 500 ms in professional games, anticipating the opponent's shot before racket-ball contact is critical for pre-positioning and stroke preparation. Existing anticipation approaches rely on coarse observations such as player keypoints from low-resolution or single-camera video, and either omit ball spin or infer it from noisy trajectories, discarding fine-grained cues such as racket orientation that expert players routinely exploit. We propose a real-time pre-shot prediction framework that leverages rich, multi-modal game-state representations -- including racket position and orientation, ball position and spin, and player pose -- to predict the post-contact ball state in 3D space and time-to-contact. To enable this, we introduce a markerless racket pose estimation pipeline based on a CNN combining keypoint detection with gradient-based orientation fitting, achieving 3.2 deg accuracy at 100 Hz. Our framework achieves 0.94 m/s and 4.8 deg accuracy in predicting the opponent's shot velocity 200 ms before contact with real-time inputs, and 1.40 m/s and 5.0 deg for players unseen in training, cleanly outperforming prior approaches. We further present a large-scale table tennis dataset of over 55,000 shots from games of 38 professional and elite players, captured with 6-15 synchronized cameras and providing 3 mm ball localization, direct spin measurements, 6DoF racket pose, and player pose at 100-200 fps. To our knowledge, this is the first large-scale dataset of elite and professional games with spin, 6DoF racket pose, and player pose, and will be publicly released for research in game analysis as well as physics, player behavior, and human motion modeling.",
+      "external_ids": [
+        "arxiv:2612.44575"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.44568",
+      "arxiv_version": "v1",
+      "title": "M-DASH: A Multifunctional Testbed for Hetero-Assembly of Mixed-Dimensional van der Waals Materials",
+      "authors": [
+        "Suman Dolai",
+        "Ayub Sekh",
+        "Mousumi Pramanik",
+        "Shibesh Pramanik",
+        "Bhavesh Chamaria",
+        "Naveen Singh",
+        "Rishi Maiti"
+      ],
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44568",
+      "abstract": "Van der Waals (vdW) heterostructures enable the integration of materials with distinct structural and electronic properties without the stringent lattice-matching constraints of conventional epitaxial growth. Extending this capability beyond conventional two-dimensional (2D) stacking to mixed-dimensional heterostructures requires versatile assembly platforms compatible with diverse material dimensionalities, geometries, and surface architectures. Here, we introduce M-DASH (Mixed-Dimensional Assembly System for Heterostructures), a multifunctional dry-transfer testbed for deterministic material assembly across the 0D-3D dimensional spectrum. The platform integrates proportional-integral-derivative (PID)-controlled heating, vacuum-assisted substrate fixation, and real-time force monitoring for controlled transfer of fragile 2D materials onto diverse material and device architectures. Its performance is evaluated through a transfer success rate of 97%, placement accuracy of 0.63 +/- 0.11 um, and cycle-to-cycle repeatability, demonstrating reliable material integration. We demonstrate its versatility by assembling 2D materials with Au nanoparticles (0D), CuO nanowires (1D), other 2D materials, and bulk substrates, including SiO2, Au, and Ag (3D), while preserving flake integrity and achieving conformal coverage of nanowires with diameters of approximately 200 nm. M-DASH further enables direct integration of 2D materials with electronic and photonic device structures, including microdisc arrays, waveguide grating couplers, and microring resonators. By extending deterministic dry transfer beyond conventional 2D-2D stacking, M-DASH provides an accessible and versatile testbed for investigating interfacial device physics, exploring emergent phenomena, and realizing multifunctional optoelectronic and photonic architectures based on mixed-dimensional vdW heterostructures.",
+      "external_ids": [
+        "arxiv:2612.44568"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    },
+    {
+      "source": "semanticscholar",
+      "arxiv_id": "",
+      "doi": "10.61882/nmce.2506.1093",
+      "title": "Large Deformation Modeling of Trapdoor Test Using MLS-MPM",
+      "authors": [
+        "O. Barani",
+        "A. Maleki"
+      ],
+      "published": "2025",
+      "url": "https://www.semanticscholar.org/paper/cde58dfdb3d8bd73471f2cdab37239ffb142b21e",
+      "abstract": "Moving least squares material point method (MLS-MPM) is a new method to allow for sharp separation of particles and to reduce the cell-crossing error in the material point method simulations. This paper uses MLS-MPM method to numerically simulate the trapdoor test and soil arching, a phenomenon which plays a vital role in the design of many geotechnical structures, such as pile-supported embankments, buried pipelines, tunnels, and trench excavations. Large deformation of soil is considered during the plastic phase of deformation. Non-associated Mohr-Coulomb plasticity is enhanced to capture strain hardening/softening typically seen in granular soils. The proposed method is validated against centrifuge trapdoor tests. The numerical stress fields agree with the formation of triangular shaped arch after medium relative displacements and mobilization of a prism of soil after large relative displacements of the trapdoor. It is shown that using MLS-MPM, the arching behavior of soil can be described in detail throughout the trapdoor test.",
+      "external_ids": [
+        "s2:cde58dfdb3d8bd73471f2cdab37239ffb142b21e",
+        "doi:10.61882/nmce.2506.1093"
+      ],
+      "sources": [
+        "semanticscholar"
+      ],
+      "matched_keywords": [
+        "MLS-MPM"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-29T15:58:02+08:00",
+      "last_seen_at": "2026-12-29T15:58:02+08:00"
+    }
+  ]
+}
