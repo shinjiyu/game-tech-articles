@@ -1,0 +1,451 @@
+{
+  "date": "2026-12-30",
+  "run": {
+    "at": "2026-12-30T15:43:04+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 66,
+    "merged": 26,
+    "new": 15
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47142",
+      "arxiv_version": "v1",
+      "title": "Uniform functional inequalities, Wasserstein and entropic contraction for Langevin diffusion without global dissipativity",
+      "authors": [
+        "Yulong Lu"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47142",
+      "abstract": "We study the overdamped Langevin diffusion on $\\mathbb{R}^d$ whose potential is uniformly semiconvex and whose drift need not be globally dissipative but is dissipative for sufficiently separated pairs of points. At every fixed positive temperature, we prove that its transition laws satisfy dimension-free Poincaré and log-Sobolev inequalities with constants uniform in time and starting point. A key ingredient of our proof is a coupling of the target Langevin diffusion with a reference Langevin diffusion driven by a strongly convex potential, under which the distance between the two processes remains uniformly bounded. Combining this coupling with quantitative comparisons of the target transition laws from different starting points, we transfer the uniform Poincaré and log-Sobolev inequalities from the reference diffusion to the target diffusion. Using a hypercontractivity estimate implied by the uniform log-Sobolev inequality, we establish exponentially decaying reverse transport inequalities for relative entropy and Rényi entropy of every order $α>1$ between transition laws, with quadratic dependence on the distance between initial points. We also show that the transition laws satisfy a uniform Gaussian-type isoperimetric inequality. Combining this inequality with the Rényi entropy estimates, we obtain an exponentially decaying $L^1$ gradient estimate for the Langevin semigroup. By Kuwada's duality, this yields exponential contraction in $W_p$ for every $1\\leq p\\leq\\infty$, with a common prefactor and rate independent of both $p$ and the dimension $d$.",
+      "external_ids": [
+        "arxiv:2612.47142"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47129",
+      "arxiv_version": "v1",
+      "title": "Landau singularities of celestial amplitudes",
+      "authors": [
+        "Yang Li"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47129",
+      "abstract": "We study the Landau singularities of massless celestial amplitudes at non-coincident points. For $n\\ge 5$ at tree level in a local theory, every generic real singular hypersurface requires a network of touching circles on the celestial sphere. Each circle carries four marked points, including the contacts. At a regular pinch the network describes classical scattering in three-dimensional de Sitter space. We compute the leading term at isolated regular pinches with a well-defined scaling limit and relate the cut at a regular tangency to lower-point amplitudes when the cut product exists. The full singular expansions at tangencies and on both collinear branches, for all channels and weights, determine the rational tree-level amplitudes of Yang-Mills theory and Einstein gravity with $n\\ge 6$ provided a common Mellin prescription respects weight shifts and simultaneous pole cancellations. At any coupling, momentum conservation forces non-trivial celestial amplitudes with $n\\ge 4$ in a fixed channel to develop singularities at non-coincident points, suggesting that such non-analyticity is intrinsic to the corresponding celestial CFT correlators.",
+      "external_ids": [
+        "arxiv:2612.47129"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47127",
+      "arxiv_version": "v1",
+      "title": "Tracing Quiescent Galaxy Stellar Halo Assembly in Field and Cluster Environments Through Extended Rest-frame Color Profiles",
+      "authors": [
+        "Devin J. Williams",
+        "Ivana Damjanov",
+        "Marcin Sawicki",
+        "Harrison Souchereau",
+        "Lingjian Chen",
+        "Guillaume Desprez",
+        "Angelo George",
+        "Stephen Gwyn",
+        "Stéphane Arnouts",
+        "Marianna Annunziatella",
+        "Danilo Marchesini",
+        "Anna Sajina"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47127",
+      "abstract": "Galaxy stellar haloes preserve signatures of the external processes driving galaxy stellar mass growth and morphological evolution. Radial rest-frame color measurements trace variations in stellar population properties that arise from different merger histories and environmental processes. We investigate extended $(U-g)_{rest}$ color profile evolution over 0.1$\\leq$z$\\leq$1 using a mass-complete CLAUDS+HSC-SSP sample of 90572 quiescent galaxies (QGs) with logM*$\\geq$9.66. We measure integrated colors and radial gradients within inner galaxy (R<2Re) and stellar halo (2-10Re) regions. We isolate environmental effects by comparing cluster QGs with M*+z-matched field samples. Cluster QGs are redder than field QGs at all radii, and cluster-field color offsets increase over time, particularly at lower M* Unlike inner region gradients, stellar halo color gradients exhibit strong stellar mass, redshift, and environmental dependencies. High-mass QGs (logM*$\\geq$10.5) show reduced reddening (i.e., increases in $(U-g)_{rest}$ over time) toward larger radii and increasingly negative stellar halo color gradients with time, consistent with minor-merger-driven assembly through accretion of younger and/or lower-metallicity stars and potentially merger-induced star formation. Conversely, low-mass cluster QGs redden more in their outskirts than in their inner regions and develop more positive stellar halo color gradients over time, consistent with environmentally driven outside-in stellar stripping and/or star formation suppression. These interpretations agree with simulation predictions for different merger histories and stellar age and metallicity gradient constraints from simple stellar population modeling. Using an unprecedentedly large sample of QGs with extended stellar halo color measurements, we demonstrate that environmental influences on stellar halo assembly depend strongly on host galaxy M*.",
+      "external_ids": [
+        "arxiv:2612.47127"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47119",
+      "arxiv_version": "v1",
+      "title": "Neural networks in contact geometry",
+      "authors": [
+        "Mark Lowell",
+        "Kevin Sackel",
+        "Michael G. Sullivan"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47119",
+      "abstract": "This article introduces contact neural nets (ContNN) and proves they satisfy the universal approximation theorem in the space of (co-orientation preserving) contactomorphisms of $\\R^{2n+1}.$ It suffices to use two types of contact layers, each with a single hidden neuron (a fixed nonaffine single-variable function between two trainable affine maps). A forthcoming version of this article includes some applications. The article contains both a conventional proof and a Lean proof.",
+      "external_ids": [
+        "arxiv:2612.47119"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47102",
+      "arxiv_version": "v1",
+      "title": "Contact foliations without compact leaves",
+      "authors": [
+        "Douglas Finamore"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47102",
+      "abstract": "We construct an explicit family of parabolic $2$-contact structures on the $4$-torus whose contact foliations have no compact leaf, thus providing a counterexample to the strong generalised Weinstein conjecture in the class of $q$-contact structures. We also give counterexamples in every dimension $2n+q$ with $n \\geq 1$ and $q \\geq 2$, which can be taken to be simply connected when $n \\geq 4$.",
+      "external_ids": [
+        "arxiv:2612.47102"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47093",
+      "arxiv_version": "v1",
+      "title": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
+      "authors": [
+        "Lei Huang",
+        "Abhay Deshpande",
+        "Samuel M. Batema",
+        "Edison Zhu",
+        "Muhammad Zubair Irshad",
+        "Sergey Zakharov",
+        "Zhengbo Zou",
+        "Dhruv Shah"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47093",
+      "abstract": "Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging. Physics simulators offer a scalable alternative that can generate off-nominal interactions, such as retries and inter-object contacts, across diverse camera viewpoints. In this paper, we investigate whether large-scale simulation data can complement limited real-world data for training robotic world models. We present MixWorld, a family of world models jointly trained on real-world and simulated robot trajectories, where real-world data ground predictions in the deployment domain while simulation data expand coverage of off-nominal interactions and camera viewpoints. Across three real-world datasets, MixWorld improves video prediction quality, achieves higher overall WorldArena scores, and receives higher human preference scores than Ctrl-World. The most pronounced gains in human preference occur on the evaluation set featuring missed grasps, inter-object contacts, and randomized camera viewpoints. Compared with the base world model, MixWorld increases Spearman correlation in policy evaluation from 0.196 to 0.475 and increases average success rates under Best-of-N test-time search by 16.7 percentage points across four tasks.",
+      "external_ids": [
+        "arxiv:2612.47093"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47051",
+      "arxiv_version": "v1",
+      "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+      "authors": [
+        "Longyan Wu",
+        "Jieji Ren",
+        "Jun Jiang",
+        "Chenghang Jiang",
+        "Xinyu Yang",
+        "Junxi Zhou",
+        "Ziye Wang",
+        "Bangjun Wang",
+        "Ran Huang",
+        "Ningbin Zhang",
+        "Zhenjie Yang",
+        "Hongyang Li",
+        "Guoying Gu"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47051",
+      "abstract": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning. Inspired by the joint synergies and soft-tissue compliance of the human hand, we develop SoftSkill. A soft hand adaptively accommodates diverse geometries and contact conditions, enabling primitive-based multifinger control. A policy learned from demonstrations guides task execution, while stage-specific reinforcement learning refines critical contact motions. Primitive-based control required 72% fewer grasping demonstrations than joint-by-joint control. Following online adaptation, SoftSkill achieved 100% grasping success in the original environment (30/30) and six new environments (180/180), remaining robust to physical perturbations. Beyond grasping, SoftSkill reliably completed bookmark-aware page turning (30/30) and safely handled dynamic interactions with water during ingredient rinsing. Project resources are available at https://opendrivelab.com/SoftSkill.",
+      "external_ids": [
+        "arxiv:2612.47051"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47032",
+      "arxiv_version": "v1",
+      "title": "Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles",
+      "authors": [
+        "Trishit Mondal",
+        "Ameya D. Jagtap"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47032",
+      "abstract": "Legged robots that share space with people must cross difficult terrain, keep clear of moving objects and, in some tasks, carry an object along as they walk. Here we show that a single learned planner can serve two such skills on a quadruped: navigating obstacle courses and dribbling a soccer ball through them. The planner is a transformer that reads a short memory of onboard observations (terrain, surrounding moving objects, and the robot's own state) and outputs a timed path that specifies where to go and how fast. For navigation, a follower policy executes the path by acting in the latent space of a motion variational autoencoder trained on a gait library, which keeps every movement natural. For dribbling, a separate policy moves the ball along the path. Moving objects are perceived without object classes, through learned segmentation of moving points, Kalman tracking and a map of safe walking velocities. The planner is trained by imitating a privileged planner and then refined with reinforcement learning, and every deployed component uses onboard inputs. In simulation, the controller crosses various obstacle courses, including static barriers, moving walls, rolling balls, and pedestrians (in the form of moving cylinders), and delivers soccer balls along them. Most failures occur in contact with a moving obstacle, identifying the anticipation of moving obstacles as the main open challenge.",
+      "external_ids": [
+        "arxiv:2612.47032"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47013",
+      "arxiv_version": "v1",
+      "title": "Time derivative estimates for degenerate and singular parabolic equations",
+      "authors": [
+        "Hongsoo Kim",
+        "Seunghyun Kim"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47013",
+      "abstract": "We establish interior $L^\\infty$ estimates for the time derivatives of viscosity solutions to the fully nonlinear parabolic equation \\[ u_t=|Du|^γF(D^2u),\\qquad γ>-1, \\] and of weak solutions to the parabolic $p$-Laplace equation \\[ u_t=\\operatorname{div}(|Du|^{p-2}Du),\\qquad 1<p<\\infty. \\] Here $F$ is uniformly elliptic with $F(0)=0$, and no convexity or concavity assumption on $F$ is required. Our approach relies on a direct analysis of time increments in both the nondivergence and divergence settings. For the fully nonlinear equation, we compare time increments directly in the viscosity sense, without using smooth approximations. A quadratic term in the matrix inequality arising from the doubling of variables controls the error due to the different gradients at the two contact points. In the singular case, we locate a region where the equation is uniformly parabolic and combine a Hölder estimate for time increments with a radial barrier argument. For the parabolic $p$-Laplace equation, we exploit the divergence structure to control time increments through energy estimates. As a consequence, for the fully nonlinear equation, we obtain gradient Hölder estimates with exponents determined by $γ$ and the regularity of solutions to the homogeneous elliptic equation. In particular, we establish spatial $C^{1,α}$ estimates for every $α<α_F$ satisfying $α\\leq1/(1+γ)$, where $α_F$ denotes the optimal gradient Hölder exponent for solutions of $F(D^2u)=0$. For equations with bounded continuous right-hand sides, we obtain the corresponding gradient Hölder estimates with the endpoint $α=1/(1+γ)$ excluded. We construct examples showing that Lipschitz continuity in time may fail for every $γ>-1$ and that endpoint gradient estimates may fail for $γ>0$.",
+      "external_ids": [
+        "arxiv:2612.47013"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47145",
+      "arxiv_version": "v1",
+      "title": "High-Performance 3D Monte Carlo Reaction-Diffusion Simulation of Oligomeric Radicals in Multi-Layer Concentric Polymer Latex Particles",
+      "authors": [
+        "Jia Lin Hau"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47145",
+      "abstract": "In multi-stage seeded emulsion polymerization, the morphology of composite polymer latex particles--from core-shell structures to occluded domains--is often governed by reaction-diffusion kinetics rather than equilibrium thermodynamics. Predicting how deeply newly entered oligomeric radicals penetrate across heterogeneous rubbery and glassy shells requires resolving sharp multi-order-of-magnitude diffusivity cliffs without discrete random-walk tunneling across thin barriers. We present the mathematical formulation, numerical algorithms, and software architecture of ParticleSimEngine (v2), a 3D Monte Carlo reaction-diffusion simulator for arbitrary $L$-layer concentric latex particles. The model couples a four-regime free-volume monomer diffusivity correlation, chain-length-dependent oligomer scaling ($D_{\\mathrm{rad}} = D_{\\mathrm{mon}}\\,z^{-(0.5+1.75 w_p)}$), Arrhenius propagation with per-layer local hazard integration or global schedules, and optional Fox-equation monomer plasticization ($T_{g,\\mathrm{mon}} = -106.0\\,^\\circ\\mathrm{C}$). Each Brownian step is decomposed via exact analytical ray-sphere intersections across all shell boundaries with mid-step velocity rescaling ($\\mathbf{v}' = \\sqrt{D_{\\mathrm{new}}/D_{\\mathrm{old}}}\\,\\mathbf{v}$) and exact chord-to-origin distance minimization. Implemented as an allocation-free, multi-threaded Julia kernel with a zero-dependency web UI and browser JavaScript fallback, the solver achieves a 21--22x speedup on 16 threads over V8 JavaScript (43.1 ms for $10^6$ radical-steps). We verify Einstein-Smoluchowski RMS speeds ($<0.6\\%$ error across an 870x barrier), Julia-JS statistical equivalence ($D_{\\mathrm{KS}} = 0.0088 < 0.0192$), a $Δw_p \\approx 0.06$ Fox plasticization shift in barrier trapping, and a discrete-chord bias in minimum penetration depth ($r_{\\min}$) versus rapid convergence of final radii and dwell times.",
+      "external_ids": [
+        "arxiv:2612.47145"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47144",
+      "arxiv_version": "v1",
+      "title": "Query-Optimal Simulation of Non-Unitary Dynamics with Noncommuting Transport and Dissipation via Passive Quantum Feedback",
+      "authors": [
+        "Xiantao Li"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47144",
+      "abstract": "Real-time evolution $e^{-iHT}$ and imaginary-time evolution $e^{-KT}$ each admit efficient quantum algorithms. Can a single circuit simulate $e^{-(iH+K)T}$ while retaining their individual query complexities when $H$ and $K$ do not commute? Low and Somma [arXiv:2508.19238] posed whether a linear combination of Hamiltonian simulations can achieve a square-root dependence on the dissipation scale given square-root access to $K$. Using passive quantum feedback, we attain their proposed query bound and sharpen its precision dependence, even for time-dependent generators. For Hermitian $H(t)$ with $\\|H(t)\\|\\leα$ and $0\\preceq K(t)\\preceqβI$, we block encode the propagator of $-iH(t)-K(t)$ with unit normalization and error $\\varepsilon$. At fixed accuracy, our circuit uses $O(1+αT)$ queries to $H/α$ and $O(1+\\sqrt{βT})$ queries to $I-K/β$ or $C/\\sqrtβ$ with $K=C^\\dagger C$. Both bounds are individually optimal for scales of at least one. For standard advection-diffusion discretizations, both costs grow at most linearly with the inverse mesh spacing. We also prove the bounded polynomial approximation degree $Θ(βT\\log(1/\\varepsilon))$ predicted by Low and Somma, establishing the optimal total query complexity $Θ(αT+βT\\log(1/\\varepsilon))$ for ordinary $K/β$ access at normalization two when $βT\\ge1$. Finally, for coupling to a sector with prescribed decay $Γ=γI$, we characterize the crossover between coherent and dissipative query costs.",
+      "external_ids": [
+        "arxiv:2612.47144"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47187",
+      "arxiv_version": "v1",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "authors": [
+        "Yuxuan Wu",
+        "Gus Xia"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47187",
+      "abstract": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics from data and specify the analytic dynamics through explicit rules. We propose bidirectional function alignment, coupling the two predictors through independently trained adapters. Each adapter allows one predictor to use the other's history to correct errors it would otherwise make in isolation. Given an initial sequence of paired observations and states, the two predictors generate their respective trajectories without further observations. Each prediction then becomes part of the history on which both predictors rely. We analyze when a shared feature space constrains joint prediction and how errors propagate through this feedback loop. Across four settings ranging from controlled simulations to real-world storm nowcasting, the aligned predictors achieve lower mean and final-step errors in both domains than two unified baselines. By disabling each direction in turn, we show that a predictor can benefit from the corrections it supplies. We call for a broader view of multimodal alignment that encompasses both the representations of a process and the functions that predict its evolution.",
+      "external_ids": [
+        "arxiv:2612.47187"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47167",
+      "arxiv_version": "v1",
+      "title": "Poisson Limits of Bernoulli Bandits",
+      "authors": [
+        "Wenjia Ba",
+        "Lin Fan",
+        "Peter W. Glynn",
+        "J. Michael Harrison"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47167",
+      "abstract": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized policies in a discrete-time Bernoulli bandit can be approximated by those of corresponding policies in a continuous-time Poisson bandit. In the limiting model, cumulative reward is driven by Poisson processes associated with possible action and context pairs, each with an unknown success rate per unit of sampling effort. The approximation captures the essential dynamics---in the limit of small success probabilities, randomness from action selection and exogenous contexts averages out, leaving only randomness from success arrivals. Between success arrivals, the dynamics evolve predictably according to an ordinary differential equation, conditional on the sampling allocations and observed successes so far. The Poisson bandit thus provides a simpler description of the dynamics in the hard luck regime. This simpler description also supports efficient simulation-based offline tuning of parameterized policies via policy gradient optimization. Continuous-time policy gradient estimators for the Poisson bandit approximation can have two to three orders of magnitude lower variance and also require less computation time compared to their discrete-time counterparts for the Bernoulli bandit. Consequently, performing policy gradient-based parameter tuning using the corresponding Poisson bandit can be computationally much cheaper and yield improved policies with lower regret when applied to the original Bernoulli bandit.",
+      "external_ids": [
+        "arxiv:2612.47167"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47152",
+      "arxiv_version": "v1",
+      "title": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
+      "authors": [
+        "Niloofar Mohamadi",
+        "Reshma Prasad",
+        "Alessandro Vacca",
+        "Stefano Maxenti",
+        "Salvatore D'Oro",
+        "Leonardo Bonati",
+        "Antonio Capone",
+        "Michele Polese",
+        "Tommaso Melodia"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47152",
+      "abstract": "The AI-RAN paradigm envisions shared \\gpu infrastructure concurrently serving \\gls{ran} and \\gls{ai} workloads, unlocking new revenue streams and improving resource utilization. However, unregulated \\gpu sharing can compromise \\gls{ran} reliability, while strict partitioning wastes resources. To address this challenge, we present \\name, a full-stack resource management framework for AI-RAN that jointly addresses flexible workload placement and \\gpu resource allocation across heterogeneous edge clusters. \\name spans all three layers of the resource management stack: (i)~\\textit{orchestration}: a modular architecture supporting the end-to-end lifecycle of \\gls{ran} and \\gls{ai} workloads; (ii) ~\\textit{infrastructure sharing}: dynamic, fine-grained, isolation-aware workload multiplexing with a novel sharing mechanism for AI-RAN; and (iii)~\\textit{resource allocation}: a fast, near-optimal algorithm for energy-efficient placement. We validate \\name (i) experimentally, via a prototype on a multi-node \\gpu cluster integrated with a private 5G testbed with commercial \\glspl{ru} and smartphones; and (ii) at scale, through simulations. Experiments show that \\name's infrastructure sharing gives a co-located \\gls{llm} a $6.3\\times$ larger KV cache and sustains 64 concurrent inference users where baseline \\gls{mig} sharing saturates beyond 16, with a $4\\times$ larger context window, without degrading \\gls{ran} performance, while cutting power consumption by $28$--$44\\%$ relative to the \\texttt{MostAllocated} Kubernetes scheduler. At scale, \\name satisfies workload prioritization and isolation requirements by construction and reduces the number of active servers by $13$--$76\\%$ relative to an always-on deployment, depending on the load.",
+      "external_ids": [
+        "arxiv:2612.47152"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.47147",
+      "arxiv_version": "v1",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "authors": [
+        "Siyuan Ma",
+        "Ruotian Peng",
+        "Yuntian Wang",
+        "YuAn Wang",
+        "Yu Qi",
+        "Wenqian Zhang",
+        "Feiyang Liu",
+        "Cheng Ye",
+        "Yixuan Ye",
+        "Yatian Pang",
+        "Siyuan Wang",
+        "Zhen Liu",
+        "Yandong Wen",
+        "Weiyang Liu"
+      ],
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47147",
+      "abstract": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics. Evaluating 14 LLMs on the physical video tasks further shows that multiple LLM backbones broadly surpass existing video generators, while PixelWorld consistently outperforms both Blender and Blender-guided diffusion in controlled comparisons with GPT-6.2-Sol. Notably, PixelWorld can achieve lower generation costs than commercial video APIs, and with GPT-6.3-Astra still outperforms video diffusion baselines even without visual tokens. Our work establishes pixel programming as a simple, general paradigm for physical world modeling with LLMs directly in pixel space.",
+      "external_ids": [
+        "arxiv:2612.47147"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-30T15:43:04+08:00",
+      "last_seen_at": "2026-12-30T15:43:04+08:00"
+    }
+  ]
+}
