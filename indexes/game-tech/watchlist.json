@@ -1,6 +1,441 @@
 {
-  "updated_at": "2026-12-30T15:43:04+08:00",
+  "updated_at": "2026-12-31T15:43:31+08:00",
   "candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49137",
+      "arxiv_version": "v1",
+      "title": "Against PVM-fundamentalism: On the philosophy of generalized measurements",
+      "authors": [
+        "Matthew B. Weiss",
+        "Gino Elia",
+        "Jacques Pienaar"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49137",
+      "abstract": "This article examines the claim that POVMs are reducible to projective measurements (PVMs). The classic textbook presentation of quantum mechanics poses two forms of state update: continuous unitary evolution and discontinuous projection conditional on a measurement outcome. The tension between these two famously generates the measurement problem. More modern texts, however, emphasize the role of generalized quantum measurements (POVMs) and quantum instruments, which provide a more flexible state update rule. Two disparate philosophical pictures emerge: whereas PVMs encourage the imagery of wave collapse, POVMs encourage a more information-theoretic point of view. Nevertheless, the Naimark dilation theorem establishes that any POVM can be implemented by a PVM on an extended Hilbert space. For this reason, it is often claimed that POVMs can be reduced to PVMs, which are thought to be more fundamental. Drawing on a wide literature, we deconstruct the folklore surrounding POVMs, e.g., debunking the misconceptions that POVMs require an ancilla for implementation and that they are merely ``blurry'' PVMs. We highlight recent work showing that multiple POVMs cannot be jointly dilated in such a way that preserves their relations of joint measurability. We challenge the claim that PVMs hew closer to classical intuitions about what a measurement should be. If we understand classicality in terms of a phase-space representation, then POVMs are a much more natural choice than PVMs. In total, we invite physicists to examine their assumptions about the nature of quantum measurements, and philosophers of physics to confront POVMs as a legitimate site of conceptual exploration, as they provide a way of bypassing the tension of the measurement problem altogether, suggesting the mysteries of quantum theory are best appreciated elsewhere.",
+      "external_ids": [
+        "arxiv:2612.49137"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49119",
+      "arxiv_version": "v1",
+      "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+      "authors": [
+        "Zongyao Yi",
+        "Joachim Hertzberg",
+        "Martin Atzmueller"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49119",
+      "abstract": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph building methods and decoding specifications. The models can therefore be directly compared and serve as baselines for new methods. Furthermore, the pipeline is designed for batched simulation in practical robotics use cases, such as sampling-based MPC and filtering. GraphSim currently supports two types of scenarios: colliding rigid objects under gravity and robotic contact-rich manipulation. For the rigid-fall scenario, we adapt the Kubric MOVi dataset generator for training and develop a physical plausibility probe suite for evaluation, extending the evaluation metrics beyond trajectory-level accuracy. To demonstrate its application on robotic manipulation, GraphSim integrates the simulation pipeline with an MPC agent and a particle filter for control and state estimation in a peg insertion task. Code and datasets are publicly available as open source.",
+      "external_ids": [
+        "arxiv:2612.49119"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49141",
+      "arxiv_version": "v1",
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "authors": [
+        "Jhojan Asdrubal Orozco Mompotes",
+        "Andres Felipe Muñoz Prado",
+        "Daniela Andrea Diaz Medina",
+        "Carlos Hernan Tobar Arteaga"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49141",
+      "abstract": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and stringent delivery requirements.In this context, compression is essential not only to reduce storage and transmission overhead, but also to enable scalable immersive content delivery under bandwidth and concurrency constraints. This paper presents an end-to-end evaluation of compression-aware delivery strategies for Gaussian-based immersive scene streaming over a free5GC-based 5G/B5G user-plane platform. The evaluation considers application-layer HTTP delivery through the Data Network--UPF--gNB/RAN--UE path and compares compact model-level delivery with expanded sequence delivery, where dynamic scenes are reconstructed as multiple PLY files before transmission.This setup makes it possible to analyze how compression level, delivery format, user-plane forwarding, GTP tunneling, bandwidth availability, and concurrent access affect streaming performance.The results show that delivery format is a dominant factor in end-to-end behavior:compact model-level representations and compressed scene formats reduce transmission overhead, download time, and playback interruptions, whereas expanded reconstructed sequences remain less scalable even under high-bandwidth conditions.These findings demonstrate that efficient immersive scene streaming over 5G/B5G networks requires compression-aware delivery mechanisms that jointly account for representation size, content organization, and user-plane transmission behavior.",
+      "external_ids": [
+        "arxiv:2612.49141"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "global illumination real-time",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49078",
+      "arxiv_version": "v1",
+      "title": "Optimal quantum dissipative linear ordinary differential equation solver",
+      "authors": [
+        "Yohji Chin",
+        "Guo Naixu",
+        "Shiro Tamiya",
+        "Kaoru Mizuta"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49078",
+      "abstract": "Simulating dissipative linear ordinary differential equations is an important application of quantum computing across classical and quantum dynamical systems. Given block-encodings of a Hamiltonian and a factor of a positive-semidefinite dissipation operator, Hamiltonian evolution alone requires queries linear in time, while dissipation alone admits square-root-time fast-forwarding. A central question is whether a quantum algorithm can achieve both scalings together without assuming the Hamiltonian and the dissipation operator commute. We resolve this problem by constructing a transducer-based quantum algorithm that independently controls queries to the two block-encodings. Our algorithm uses a number of queries to each block-encoding that is optimal in evolution time and target precision, while completely decoupling the query count for each block-encoding. Furthermore, by combining our transducer-based algorithm with iterative amplitude amplification, we also achieve optimal query complexities for preparing the time-evolved state. These results accelerate quantum simulations of dissipative dynamics and offer a strategy for optimizing quantum algorithms across noncommuting inputs with distinct structures.",
+      "external_ids": [
+        "arxiv:2612.49078"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49064",
+      "arxiv_version": "v1",
+      "title": "Gravitational waves from phase transitions: what can simulations teach us?",
+      "authors": [
+        "Juan P. Garcés",
+        "Maya Hager",
+        "David J. Weir"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49064",
+      "abstract": "These lecture notes are based on a four-day lecture series (originally titled \"Primordial sources of gravitational waves: what can simulations teach us?\") given by David J. Weir at the 56th Heidelberg Physics Graduate Days and written by Juan P. Garcés and Maya Hager. We first discuss how to determine the dynamics of phase transitions using Monte Carlo simulations, and then how to describe the evolution of bubble walls and the associated gravitational wave production via \"real-time\" simulations. In addition, recent results on the production of gravitational waves sourced by first-order phase transitions are discussed, as well as specifics of the upcoming LISA experiment and the corresponding prospects for gravitational wave detection. Finally, hands-on worksheets are provided in which simulations are carried out for representative toy models.",
+      "external_ids": [
+        "arxiv:2612.49064"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49033",
+      "arxiv_version": "v1",
+      "title": "Classical field dynamics of polariton condensation: the role of dissipation",
+      "authors": [
+        "D. A. Saltykova",
+        "A. Kudlis",
+        "A. V. Yulin",
+        "I. A. Shelykh"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49033",
+      "abstract": "Exciton-polariton condensates combine coherent collective dynamics with continuous particle exchange and dissipation. Understanding their behaviour requires distinguishing the effects of coherent driving, reservoir-mediated feeding, and energy and spin relaxation. In this review, we discuss classical-field descriptions of these processes, starting from coupled exciton and photon fields and their reduction to effective lower-polariton Gross-Pitaevskii equations. We first consider resonantly driven polariton fluids. The external optical field fixes the phase of the directly driven mode, and interactions give rise to optical bistability, polarisation switching and a modified excitation spectrum. We then turn to non-resonant condensation, in which incoherent reservoirs supply particles to the condensate and influence its stability and collective excitations. Particular attention is given to the conditions under which reservoir dynamics can be eliminated and to the emergence of diffusive phase modes. Finally, we examine number-conserving energy relaxation, its influence on collective excitations and spatial mode selection, and its extension to spinor condensates. The resulting description distinguishes the physical origins and dynamical consequences of particle loss, energy redistribution and polarisation relaxation.",
+      "external_ids": [
+        "arxiv:2612.49033"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49029",
+      "arxiv_version": "v1",
+      "title": "When error detection beats error mitigation in Hamiltonian simulation",
+      "authors": [
+        "Yichen Xie",
+        "Songqinghao Yang"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49029",
+      "abstract": "Simulating quantum dynamics on near-term and early fault-tolerant processors requires suppressing gate noise without the heavy qubit cost of full error correction. Two common approaches are quantum error detection (QED), which adds check gates and discards faulty runs, and probabilistic error cancellation (PEC), which removes noise on average at an exponential sampling cost. Yet benchmarks usually compare them by shot variance or logical fidelity, leaving unclear which method actually uses fewer physical gates to reach a target accuracy. Counting total physical CNOTs needed to reach a root-mean-square error of 0.01 across seven Trotterized spin and fermion models, we show that lower variance often fails to save gates. Even though compiled gate counts accurately predict where Iceberg-code QED beats unencoded PEC in variance, errors that slip past the checks leave a systematic bias that already exceeds 0.01 at over half of those crossovers. Combining QED with a targeted PEC inverse that cancels only undetected faults suppresses this bias without paying to cancel errors that checks already discard. An exact finite-sample analysis of the resulting ratio estimator shows that this hybrid cuts four-spin CNOT costs against exact evolution by 2.9x to 3.8x when encoding adds few gates (XXZ and fermion ring), but loses to unencoded methods when local fields inflate the circuit (transverse-field Ising). On noisy hardware, stopping failed runs early recovers most of the CNOT efficiency lost to 1% mid-circuit readout errors, whereas generic qubit routing on sparse chips introduces undetected faults inside check circuits. Finally, by tracking only the four stabilizer syndrome outcomes in time linear in the gate count, we select the check schedule and guarantee more than twofold CNOT savings over termwise-compiled, gatewise PEC on four-spin XXZ beforehand, without simulating the quantum state.",
+      "external_ids": [
+        "arxiv:2612.49029"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49157",
+      "arxiv_version": "v1",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "authors": [
+        "Xuchuan Chen",
+        "Zekun Qi",
+        "Yintianrun Zhang",
+        "Ruixi Yu",
+        "Dairu Liu",
+        "Luyang Niu",
+        "Yuxuan Wan",
+        "Weiheng Liu",
+        "Zekai Li",
+        "Chenghuai Lin",
+        "Yingsheng Zhang",
+        "Zhuo Cao",
+        "He Wang",
+        "Li Yi"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49157",
+      "abstract": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.",
+      "external_ids": [
+        "arxiv:2612.49157"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49136",
+      "arxiv_version": "v1",
+      "title": "Twin Stars at 1.4 $M_\\odot$ from Medium-Dependent Diquark Pairing",
+      "authors": [
+        "Dhrubajyoti Rakshit",
+        "David Blaschke"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49136",
+      "abstract": "The equation of state of dense matter remains a major uncertainty for the structure of neutron stars. We investigate the impact of a baryon chemical potential-dependent color-superconducting pairing gap on hybrid-star properties. Quark matter is described within the Alford--Braby--Paris--Reddy (ABPR) framework, while the hadronic phase is modeled using a nuclear meta-model supplemented by a universal symmetry-energy contribution, and the two phases are joined by a Maxwell construction. The gap consists of three regimes joined by two smooth switch functions. It mimics the medium dependence of diquark pairing and agrees remarkably well with a fit of the effective gap of a non-local chiral quark model with a Gaussian form factor. The gap modifies the stiffness of quark matter and the location of the transition, strongly affecting the mass--radius relation. For a suitable parameter set, the energy-density discontinuity at the transition slightly exceeds the Seidov threshold, so that a disconnected stable hybrid branch appears. The resulting sequence supports twin stars around $1.4\\,M_\\odot$, reaches masses above $2\\,M_\\odot$, and enters the $1σ$ region of PSR J0740+6620. A parameter-space study shows that these features occur only in a narrow region. These results highlight the role of medium-dependent pairing in hybrid stars.",
+      "external_ids": [
+        "arxiv:2612.49136"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49122",
+      "arxiv_version": "v1",
+      "title": "Accelerating Neural Quantum States learning with Hamiltonian geometry",
+      "authors": [
+        "M. Drissi",
+        "J. Rozalén Sarmiento",
+        "A. Rios"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49122",
+      "abstract": "Neural Quantum States have achieved state-of-the-art accuracy in solving quantum many-body problems. To accelerate calculations, optimization algorithms are undergoing renewed scrutiny. In this work, we design a novel geometry capturing the global shape of the energy landscape to guide the optimization process. We demonstrate the versatility of the resulting Decisional Gradient Descent on discrete spin lattices and continuous nuclear systems, finding more robust and faster convergence than Stochastic Reconfiguration, with up to an order of magnitude fewer iterations for atomic nuclei. This demonstrates its potential to accelerate Neural Quantum States in realistic physics applications.",
+      "external_ids": [
+        "arxiv:2612.49122"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49067",
+      "arxiv_version": "v1",
+      "title": "An explicit Lie 2-groupoid integrating $\\mathbb{S}(\\mathfrak{so}(4)^*)$ and Almeida-Molino lifts",
+      "authors": [
+        "Camilo Angulo"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49067",
+      "abstract": "The 5-sphere $S^5$ is a Poisson submanifold of $\\mathfrak{so}(4)^*$ whose cotangent algebroid admits no integrating symplectic groupoid. We use the reduced holonomy groupoid of the foliation by Reeb orbits on the contact groupoid integrating the first jet algebroid of $S^5$ to construct a Lie 2-groupoid integrating its cotangent algebroid. We point out the relation with Almeida-Molino lifts.",
+      "external_ids": [
+        "arxiv:2612.49067"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49128",
+      "arxiv_version": "v1",
+      "title": "How much of the ultrahigh-energy cosmic-ray flux can come from nearby active galaxies?",
+      "authors": [
+        "Iulia Moroz",
+        "Oleg Kalashev"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49128",
+      "abstract": "We constrain the fraction of ultrahigh-energy cosmic rays that each of six active galaxies within 10 megaparsecs (Mpc) could contribute to the 2635 events recorded by the Pierre Auger Observatory at energies of 32 exaelectronvolts (EeV) and above. We use a graph neural network to compare the measured energies and arrival directions with simulations in which one galaxy contributes events and the rest come from an isotropic background with the fitted Auger spectrum. For Centaurus A the one-sided $2σ$ lower bound exceeds 1% of the sample in every model tested, after accounting for all six candidates. The upper bound, taken as the median over five realisations of the turbulent field, is about 8% or 12%, depending on the Galactic magnetic field model. For galaxy 4945 in the New General Catalogue (NGC 4945) and for Circinus, the corresponding median upper bounds are about 7-9%. They are about 2-3% for NGC 5194 and 1-2% for NGC 4258. For Messier 81 we obtain no upper bound. Centaurus A gives the strongest departure from isotropy, reaching $3σ$ with the fitted spectrum and about $2.5$-$2.7σ$ when the measured energies are randomly paired with isotropic directions drawn according to the Auger exposure. Magnetic deflections allow a single source to produce all three responses in the Centaurus region, so the three bounds describe alternative explanations of the same excess.",
+      "external_ids": [
+        "arxiv:2612.49128"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49120",
+      "arxiv_version": "v1",
+      "title": "Dispatch Early, Keep Reviewing: Persistent False Alarms in Drone Search and Rescue",
+      "authors": [
+        "Nicholas Cheng"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49120",
+      "abstract": "A search drone that mistakes a warm treetop for a person may repeat the mistake every time it looks. A rule that sends a ground team after a set number of detections therefore lets weak evidence settle two questions at once: whether the team may leave, and whether a human still checks the image. We separate them. In public thermal flights over 14 forest sites, 10 of 154 false-alarm objects produced 55 of the 88 repeat detections, so a count can rank candidates but cannot confirm one. A short argument shows why: if a share $w$ of false alarms is as persistent as a person, no number of looks can raise the odds of a person by more than $1/w$, here about 14, and one human review carries almost as much. We carry these rates into paired search simulations with assumed person-detection rates, false-alarm densities and reviewer errors. Leaving early helps mainly by reaching people whom the reviewer wrongly rejects. Dropping the review costs between nothing and 16 minutes at the measured recurrence rates. Across 600 simulated conditions, a policy that dispatches early, keeps reviewing and redirects teams reaches the person in 59% of searches, against 48% when teams wait for every verdict. It also wastes nearly four times the team effort when nobody is missing. When false alarms fill the teams' time, waiting is as fast, provided that reviews are short and an independent second reviewer checks rejections.",
+      "external_ids": [
+        "arxiv:2612.49120"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49115",
+      "arxiv_version": "v1",
+      "title": "Precision cosmological inference with the one-loop galaxy bispectrum in redshift space",
+      "authors": [
+        "Guido D'Amico",
+        "Matthew Lewandowski",
+        "Zhiyu Lu",
+        "Pierre Zhang"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49115",
+      "abstract": "We present the implementation and validation of the one-loop redshift-space galaxy bispectrum in PyBird. The model includes nonlinear galaxy bias, counterterms, stochastic contributions, and IR resummation, together with observational effects such as Alcock-Paczynski distortions, survey window convolution, and triangle binning. Output bispectra are available in several angular bases, including Legendre multipoles, spherical harmonics and tripolar spherical harmonics. Dedicated algorithms tailored to Stage-IV accuracy are developed to ensure computational efficiency throughout the pipeline. On 805 triangles and four Legendre multipoles (the monopole and three quadrupoles), one evaluation takes $\\sim 0.05\\,(0.03)$ seconds on one CPU (GPU), accelerated via JAX. With fast built-in surrogates, analytic marginalisation over linear parameters, and vectorised gradient-based sampling, a typical Stage-IV cosmological inference with hundreds of nuisance parameters across multiple redshift bins completes end-to-end in about 1.5 hours on a modern laptop. The pipeline is validated on the PT challenge simulations of volume $V=566\\, h^{-3}\\,{\\rm Gpc}^3$ at redshift $z=0.61$, on which $Ω_m$, $h$, and $σ_8$ are recovered within $\\lesssim 1.5σ$ up to $k_{\\rm max}=0.20\\, h\\,{\\rm Mpc}^{-1}$. On Stage-IV mocks, including the bispectrum improves the determination of these $Λ$CDM parameters by respectively $\\sim 1.7, 1.1$, and $1.5$ over the power spectrum alone. When combined with cosmic microwave background data from Planck and forthcoming Simons Observatory, the addition of the bispectrum is forecast to improve the sensitivity to the neutrino mass and the dark-energy equation-of-state parameters $(w_0, w_a)$ by $\\sim 1.3$ and $2.2$, respectively. Now publicly available and interfaced with modern inference frameworks, the bispectrum in PyBird is ready-to-fly with Stage-IV galaxy surveys.",
+      "external_ids": [
+        "arxiv:2612.49115"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49118",
+      "arxiv_version": "v1",
+      "title": "Asymptotic Equivalence of Resolvent Statistics with Data-Dependent Probes",
+      "authors": [
+        "Ethan Young",
+        "Guido Montúfar",
+        "Rishi Sonthalia"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49118",
+      "abstract": "We establish a conditional equivalence theorem for two random matrix ensembles with general distributions. The result covers normalized weighted traces and bilinear forms of Gram resolvents for fixed-width column blocks. It also allows dependence across column blocks and replaces each block together with its contributions to the directions under study. We give two applications. First, we analyze the geometry of nonlinear transforms of a common Haar frame. Applying distinct odd Hermite polynomials of degree at least three entrywise yields asymptotically free Gram matrices, and the principal angles between the resulting column spaces have the same limiting distribution as those between independent uniform subspaces. We then study ridge regression on a polynomial approximation to the features of a two-layer network after one gradient step. When the operator norms of the hidden-unit factors are bounded in probability, generalized cross-validation on a mean-corrected Gaussian surrogate consistently estimates the conditional test error of the polynomial model at any fixed positive ridge penalty.",
+      "external_ids": [
+        "arxiv:2612.49118"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.49089",
+      "arxiv_version": "v1",
+      "title": "The GRAMS Project: A Next-Generation Mission for Gamma-Ray and Antimatter Studies",
+      "authors": [
+        "Svanik Tandon",
+        "for the GRAMS Collaboration"
+      ],
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49089",
+      "abstract": "GRAMS (Gamma-Ray and AntiMatter Survey) is a NASA-supported mission designed to carry out both MeV gamma-ray observations and searches for indirect signatures of dark matter. Making use of cost-effective, scalable LArTPC (Liquid Argon Time Projection Chamber) technology, GRAMS can provide unprecedented sensitivity to gamma rays in the under-explored \"MeV gap,\" a crucial window for studying highly energetic, multi-messenger phenomena, including supernova remnants, neutron star mergers, gamma-ray bursts, and active galactic nuclei. The GRAMS LArTPC functions as both a Compton telescope and a 3D particle tracking detector, providing fine spatial and energy resolution. GRAMS has been funded by NASA for a prototype balloon flight (pGRAMS), slated to launch from Tucson, Arizona in 2027. In this contribution, we provide an overview of the GRAMS detection technique and mission progress, and present simulation-based sensitivity estimates to MeV gamma rays for a pGRAMS-scale detector on an ultra-long-duration balloon flight.",
+      "external_ids": [
+        "arxiv:2612.49089"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2026-12-31T15:43:31+08:00",
+      "last_seen_at": "2026-12-31T15:43:31+08:00"
+    },
     {
       "source": "arxiv",
       "arxiv_id": "2612.47142",
@@ -14259,461 +14694,10 @@
       "status": "new",
       "first_seen_at": "2026-11-11T15:33:59+08:00",
       "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14472",
-      "arxiv_version": "v1",
-      "title": "r-Process Abundance Variations in Globular Clusters as Fossils of Turbulent Mixing",
-      "authors": [
-        "Lailani Kenoly",
-        "Isabelle Connor",
-        "Melinda Soares-Furtado",
-        "Evan N. Kirby",
-        "Nia Imara",
-        "Enrico Ramirez-Ruiz"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14472",
-      "abstract": "Several metal-poor Galactic globular clusters exhibit substantial star-to-star $r$-process abundance variations at nearly fixed [Fe/H], with the ensemble suggesting smaller variations toward increasing metallicity. We investigate whether this chemical structure can be inherited from incomplete mixing in the galactic environments in which the clusters formed. Using parsec-scale simulations of rare-element transport in a supernova-driven turbulent disk, we follow the redistribution of $r$-process ejecta and characterize the abundance structure of gas selected to trace star-forming environments. Rare enrichment events generate strong [Eu/Fe] inhomogeneities that persist across a range of physical scales. As chemical evolution proceeds, the available abundance variance decreases, while spatial averaging over larger regions reduces the differences between their characteristic abundances. The simulations provide substantial pre-collapse $r$-process variance at low [Fe/H] and show the same broad decline toward higher metallicity suggested by the globular-cluster measurements. Our results support an interpretation in which at least some of the observed $r$-process variations are inherited from pre-existing chemical structure in the natal environment, allowing globular clusters to preserve a fossil record of the mixing history between rare enrichment and star formation.",
-      "external_ids": [
-        "arxiv:2611.14472"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "real-time fluid simulation graphics",
-        "ray tracing global illumination"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14457",
-      "arxiv_version": "v1",
-      "title": "Measuring Kaplan--Meier Overestimation Under Competing Risks: Event Ordering, Quantification, and Exact Inference",
-      "authors": [
-        "Ferran Espuny-Pujol"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14457",
-      "abstract": "Competing risks arise when individuals may experience multiple mutually exclusive event types. Competing events are frequently treated as censoring and analysed using Kaplan--Meier (KM) methods, which overestimate real-world event risks. While the existence of KM overestimation is well known, its determinants, magnitude, and inferential properties remain poorly characterised. We develop a nonparametric framework that treats competing risks overestimation as a statistical quantity in its own right. We show that competing event frequency alone is insufficient to characterise KM overestimation and develop an event ordering theory describing how temporal event allocation influences overestimation. Based on these results, we derive a closed-form Total Overestimation Diagnostic (TOD) that quantifies total KM overestimation directly from routine survival analysis output. We establish exact error equivalence results for both cause-specific and total overestimation. In particular, Product Limit Error Equivalence shows that inference for TOD reduces exactly to ordinary overall survival estimation. Simulation experiments validate the theoretical results and show that independent censoring primarily affects precision rather than overestimation magnitude. Across six benchmark competing risks datasets, cause-specific overestimation is characterised by both total overestimation and temporal event allocation. These results provide a practical framework for assessing competing risks relevance and determining when cumulative incidence methods should be preferred to naïve KM risks. The proposed framework transforms competing risks overestimation from a qualitative warning into a measurable quantity that can be routinely quantified, interpreted, and incorporated into reporting practice.",
-      "external_ids": [
-        "arxiv:2611.14457"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "real-time fluid simulation graphics"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14456",
-      "arxiv_version": "v1",
-      "title": "Connecting field-level and n-point function measurements of galaxy bias",
-      "authors": [
-        "Hsiang-Ming Huang",
-        "Henrique Rubira",
-        "Fabian Schmidt"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14456",
-      "abstract": "Precise measurements of galaxy bias parameters are essential for extracting cosmological information from galaxy surveys. Field-level analyses infer bias coefficients at a finite cutoff $Λ$, typically related to the lattice resolution, while $n$-point function analyses typically adopt renormalization conditions defined in the low-$k$ limit. In this work, we use the renormalization group (RG) to relate field-level measurements at different cutoffs and connect them to $n$-point function measurements. We generate mock galaxy fields with a Lagrangian perturbation theory forward model and a galaxy bias expansion, and then measure the bias parameters across a range of cutoffs. We show that the RG predictions describe the measured running and, in the limit $Λ\\to 0$, agree with the (tree-level) $n$-point function measurements of first-order $b_δ$ and second-order $b_{δ^2}, b_{{G}_2}$. We also measure the running on halo catalogs based on full $N$-body simulations and show that the RG prediction describes the measurements well within the predicted systematic errors. Our results establish the RG flow as a natural formulation for relating galaxy bias measurements at different cutoffs and connecting the schemes used in field-level and $n$-point function analyses.",
-      "external_ids": [
-        "arxiv:2611.14456"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "real-time fluid simulation graphics"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14437",
-      "arxiv_version": "v1",
-      "title": "Dwarf galaxy simulations with stellar-core mass- and metallicity-dependent core-collapse supernova explosion energies",
-      "authors": [
-        "Natalia Lahén",
-        "Kiril Maltsev",
-        "Thorsten Naab",
-        "Hans-Thomas Janka"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14437",
-      "abstract": "Core-collapse supernovae (CCSNe) are a critical source of thermal and kinetic energy and chemically enriched material in galaxies. Leveraging recent advances in CCSN modelling, we implement a novel core-mass- and metallicity-dependent prescription for stellar explodability and CCSN explosion energies, $E_\\mathrm{expl}$, in the SPHGal galaxy evolution code. It accounts for black hole (BH) formation via SN failures and via partial fallback of ejecta mass, and adopts an explosion-progenitor connection calibrated to three-dimensional CCSN simulations, such that $E_\\mathrm{expl}$ varies between $<0.1$-$2\\, \\mathrm{B}$. We ran simulations of isolated low-metallicity galaxies with variations in the input stellar feedback models. With the new explodability prescription nearly three times more BHs form compared to the canonical CCSN-model, but the reduced number of successful CCSNe has minimal impact on galactic star formation owing to the low fraction of failed CCSNe. While BH formation contributes to removal of matter from the galactic baryon cycle, the latter remains driven by galactic outflows, and most compact remnant mass is stored in white dwarves. The most significant change is instead brought about by the new average-$E_\\mathrm{expl}$ that amounts to $\\sim33$\\% of the $1\\,\\mathrm{B}=10^{51}\\, \\mathrm{erg}$ traditionally assumed in sub-resolution CCSN-models. This reduction results in increased and less bursty star formation, reduced outflows and mass-loading factors, increased star cluster formation efficiency, and enhanced chemical enrichment and metal-recycling in star-forming regions. These results stand in contrast with outflow-launching and baryon cycle modelling in lower-resolution galaxy simulations in which canonical (i.e., $1\\, \\mathrm{B}$) CCSN feedback is typically assumed to produce galaxy models that match observed scaling relations.",
-      "external_ids": [
-        "arxiv:2611.14437"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "real-time fluid simulation graphics"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14428",
-      "arxiv_version": "v1",
-      "title": "Convergence and global optimality of Wasserstein--Fisher--Rao descent for Gaussian mixtures",
-      "authors": [
-        "Xingzhou Wang",
-        "Ziyang Jiang",
-        "Zheng Li",
-        "Mingyan Liu",
-        "Yiling Wang",
-        "Jingze Yang"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14428",
-      "abstract": "We study explicit Wasserstein--Fisher--Rao descent for fitting Gaussian location mixtures by nonparametric maximum likelihood. The full sequence converges weakly and has finite length in the bounded-Lipschitz metric throughout the original step-size range. These conclusions hold for any fixed data set in any dimension and any initial probability measure. By an earlier conditional optimality theorem, the limit maximizes the likelihood under full-support initialization. Fix any particle step size in $(0,1]$. Initialize the particles by resampling the observations. For an open set of triples of points in the plane, the probability of convergence to a strictly suboptimal fixed point tends to one exponentially as the particle count grows. Without reweighting, a centered Gaussian initialization can give a strictly suboptimal limit. Every finite iterate has a smooth, strictly positive density. The limit assigns positive mass to a nonglobal local maximum of the associated Gaussian sum. We also give the exact pure-transport limit for a one-dimensional initialization with full support and an atom. An exact finite-dimensional representation preserves the truncated likelihood moments and the retained region's contribution to the current dissipation. This lets us transfer an analytic gradient inequality to the measure trajectory.",
-      "external_ids": [
-        "arxiv:2611.14428"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "global illumination real-time"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12885",
-      "arxiv_version": "v1",
-      "title": "World In-Context Learning for Agentic Robot Manipulation",
-      "authors": [
-        "Heng Fang",
-        "Zehui Guo",
-        "Yuehan Zhang",
-        "Mingyang Du",
-        "Dingkang Liang",
-        "Xiang Bai"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12885",
-      "abstract": "Trained action policies write manipulation skill into network weights, tying what is learned to the distribution it is learned from. In-context learning (ICL) avoids this coupling but has not matched trained policies, because a demonstration recorded in another scene carries no feedback from the world the robot currently faces. We observe that what an agent learns in context is semantic, recording task steps and object roles rather than visual appearance, so experience gathered in one world transfers to another. Based on this insight, we propose World In-Context Learning (WICL), a paradigm in which a frozen model starts from a demonstration, rehearses the task in a world such as a simulator, and writes the feedback into its context rather than its weights. We build RoboScript, a modular infrastructure that implements WICL for agentic manipulation. From a single demonstration, RoboScript learns each task through rehearsal in simulation, freezes the learned knowledge as a Task Memory, and deploys the frozen memory on new scenes with data isolation that ensures every deployment input is available on a real robot. On all 50 tasks of RoboTwin 2.0, RoboScript reaches 83.4% mean success across clean and randomized settings with one demonstration per task and no gradient updates, exceeding the strongest trained action policy by over 20 points. The method generalizes across visual distributions, improves through reflection, scales with the foundation model, and transfers to a physical dual-arm robot through cross-embodiment memory adaptation. With a world in the loop, a robot can learn a manipulation task in its context as well as it learns one in its weights. All code is available at https://github.com/ArcheOne-AI/RoboScript",
-      "external_ids": [
-        "arxiv:2611.12885"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "material point method cloth",
-        "real-time fluid simulation graphics"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:02:33+08:00",
-      "last_seen_at": "2026-11-10T16:02:33+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12880",
-      "arxiv_version": "v1",
-      "title": "Kolmogorov-Chapman Maps: Trajectory-Free Learning for Simulating Molecular Dynamics",
-      "authors": [
-        "Majdi Hassan",
-        "Marta Skreta",
-        "Dominique Beaini",
-        "Kirill Neklyudov"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12880",
-      "abstract": "Stochastic differential equations (SDEs) describe stochastic processes across a wide range of scientific domains, including physics, biology, and finance. Although individual numerical integration steps are inexpensive, observing meaningful events or transitions can require millions of sequential steps, resulting in substantial wall-clock simulation time and poor hardware utilization. Deep learning offers an alternative by amortizing many integration steps into a single neural network forward pass, potentially enabling much faster simulation. However, existing supervised approaches typically require long simulated trajectory data, which restricts their applicability. In this work, we introduce Kolmogorov-Chapman Maps (KC-Maps), a method for learning the transition kernel of an SDE that relies only on the trajectory-free marginal samples together with the known drift and diffusion coefficients. Given an initial time and state of a process, KC-Maps models its distribution integrated to any given time, corresponding to the weak solution of the SDE. To recover the correct dynamics, KC-Maps satisfies two key properties: (i) it satisfies the boundary conditions, which we incorporate directly into the neural network architecture, and (ii) it respects the Kolmogorov--Chapman equation, which provides an efficient training objective. We empirically demonstrate that KC-Maps learns to integrate the dynamics of peptide molecular systems and outperforms classical molecular dynamics in terms of GPU-hours.",
-      "external_ids": [
-        "arxiv:2611.12880"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "material point method cloth",
-        "\"position based\" dynamics cloth",
-        "incremental potential contact",
-        "real-time fluid simulation graphics",
-        "projective dynamics cloth"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:02:33+08:00",
-      "last_seen_at": "2026-11-10T16:02:33+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12876",
-      "arxiv_version": "v1",
-      "title": "The simulability frontiers of photonic quantum computing",
-      "authors": [
-        "Jean Senellart",
-        "Benjamin Stott",
-        "Stephen Wein",
-        "Esperanza Cuenca Gomez",
-        "Pascale Senellart",
-        "Shane Mansfield",
-        "Pierre-Emmanuel Emeriau"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12876",
-      "abstract": "Estimates of when photonic devices outgrow classical simulation are hard to compare: even for single-photon boson sampling, quoted thresholds range from 50 to 98 photons, as they rest on different tasks and assumptions. We propose as a common unit the time a classical computer needs to draw one sample from the device's exact output distribution, up to floating-point rounding. Only exactness applies equally to every kind of light, since the cost of approximate sampling depends on the accuracy required. The simulability frontier is the device size at which our fastest exact sampler produces one sample per second on a fixed machine; this device size increases with better hardware and algorithms. As the time per sample grows exponentially with the number of detected photons, doubling the machine speed moves the frontier by about one photon, whereas a better algorithm changes the growth rate. We measure the frontier with photonic-engines, an open-source GPU library of exact samplers for single photons, entangled photons from quantum emitters, vacuum-single-photon superpositions and squeezed light. Each sampler is validated against a simulator sharing no code with it. On one NVIDIA H100 GPU, with Haar-random interferometers, twice as many modes as photonic inputs and photon-number-resolving detectors, the frontier lies at 38.3 single photons and at 31.0 entangled photons from one emitter. For squeezed light, a timing model fitted to measurements places it at 41.5 squeezed photonic inputs of mean photon number 0.5. For our samplers, coherence alone makes simulation harder: sources that emit a photon with probability one half reach 64.2 when vacuum and photon are mixed incoherently, as for lossy single photons, but only 50.0 when they are in coherent superposition. Feed-forward from mid-circuit measurement of up to three modes lowers the single-photon frontier only from 38.3 to 38.1.",
-      "external_ids": [
-        "arxiv:2611.12876"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "material point method cloth",
-        "real-time fluid simulation graphics"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:02:33+08:00",
-      "last_seen_at": "2026-11-10T16:02:33+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12857",
-      "arxiv_version": "v1",
-      "title": "Mapping of Spacetimes with Neural Networks",
-      "authors": [
-        "Estuti Shukla",
-        "David Radice",
-        "Rossella Gamba",
-        "Sebastiano Bernuzzi"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12857",
-      "abstract": "Gauge freedom in numerical relativity complicates the interpretation of simulation coordinates and the comparison of different descriptions of the same spacetime. We present a data-driven neural network method for learning coordinate maps from numerical metric data to a prescribed target gauge. The network is trained by matching the transformed source metric to the target metric, without assuming a functional form for the coordinate transformation. We first validate the method on analytical Schwarzschild and Kerr geometries, recovering known transformations up to the isometries of the target spacetime. We then apply it to numerical black hole evolutions in moving-puncture coordinates. For a non-spinning black hole, the learned map relates the time-dependent numerical metric to a stationary Schwarzschild metric in ingoing Eddington-Finkelstein coordinates. For a spinning puncture, the method provides an approximate identification with a Kerr background despite departures from Kerr in the numerical spacetime. We use this identification to construct curvature perturbations and evolve them with the Teukolsky equation, obtaining waveforms that closely match those extracted from the full nonlinear simulation. These results demonstrate that learned coordinate maps can relate numerical spacetimes to analytical backgrounds, with potential applications to cross-code validation and black hole perturbation theory.",
-      "external_ids": [
-        "arxiv:2611.12857"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "material point method cloth",
-        "incremental potential contact",
-        "real-time fluid simulation graphics"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:02:33+08:00",
-      "last_seen_at": "2026-11-10T16:02:33+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12862",
-      "arxiv_version": "v1",
-      "title": "Quantitative global regularity for Navier--Stokes equations with odd viscosity on the cubic three-torus",
-      "authors": [
-        "Jinzheng Li",
-        "Yuqi Li",
-        "Hao-Yu Sun"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12862",
-      "abstract": "We study the three-dimensional incompressible Navier--Stokes equation on the cubic torus with a constant odd-viscosity operator given by the vertical derivative of the curl. Arbitrary real, mean-zero, divergence-free initial data and an independent steady force, both in the second-order Sobolev space, admit a unique global strong solution when the magnitude of one fixed odd-viscosity coefficient is at least a norm-uniform sufficient threshold. In the unforced case the solution is smooth at positive times. The qualitative argument adapts the resonant-averaging framework for rapidly rotating fluids to the different odd-viscous dispersion. Weighted lattice counts and signed corrected-energy estimates yield a sufficient bound for the odd-to-ordinary viscosity ratio that is polynomial in the normalized initial-data radius at each fixed normalized force radius, together with a separate bound in a specified force-dominated regime. No optimality is claimed for the polynomial exponents or prefactors; determining the sharp viscosity threshold for the original equation remains open. Direct kinetic and weighted enstrophy barriers also give regularity for every coefficient on explicit bounded data and force regions, including the closed unforced ball of homogeneous second-order Fourier Sobolev radius ninety-seven fortieths times the viscosity and seven closed forced rectangles. We specify how finite certificates enter the analytic argument and distinguish minimization of a sufficient formula from sharpness for the original equation. All three main theorems are formally verified in Lean 4 with Mathlib.",
-      "external_ids": [
-        "arxiv:2611.12862"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"position based\" dynamics cloth",
-        "real-time fluid simulation graphics",
-        "global illumination real-time",
-        "ray tracing global illumination",
-        "projective dynamics cloth"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:02:33+08:00",
-      "last_seen_at": "2026-11-10T16:02:33+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12851",
-      "arxiv_version": "v1",
-      "title": "Distributed Global Pose Synchronization for Heterogeneous Multiple Rigid Body Systems on SE(3)",
-      "authors": [
-        "Fengyu Lin",
-        "Miaomiao Wang",
-        "Housheng Su",
-        "Zhigang Zeng",
-        "Abdelhamid Tayebi"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12851",
-      "abstract": "This paper addresses the problem of global pose synchronization for heterogeneous multiple rigid-body systems evolving on the matrix Lie group $\\SE(3)$. We first construct a new potential function on $\\SE(3) \\times \\mathbb{R}$ with a generalized non-diagonal weighting matrix, together with a set of switching variables governed by continuous-discrete hybrid dynamics. Based on this new potential function and these switching variables, we propose a distributed hybrid feedback control scheme that uses relative pose on $\\SE(3)$ and group velocity measurements, endowed with global asymptotic stability guarantees. We then further propose a distributed velocity-free hybrid feedback control scheme that uses relative and absolute pose measurements, without requiring group velocity measurements, while preserving global asymptotic stability. Numerical simulations are presented to demonstrate the performance of the proposed distributed hybrid control schemes.",
-      "external_ids": [
-        "arxiv:2611.12851"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"position based\" dynamics cloth",
-        "incremental potential contact",
-        "real-time fluid simulation graphics",
-        "global illumination real-time",
-        "ray tracing global illumination",
-        "projective dynamics cloth"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:02:33+08:00",
-      "last_seen_at": "2026-11-10T16:02:33+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12840",
-      "arxiv_version": "v1",
-      "title": "High Pressure Material Phase Identification with Gaussian Kernel Neural Networks",
-      "authors": [
-        "Cameron Ryan",
-        "Yasantha Pasindu Hetti Kankanamalage",
-        "Shuai Zhang"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12840",
-      "abstract": "Phase identification is a computational task involving the classification of material structure using the positions of atoms. Using data from Molecular Dynamics (MD) simulations, our task is to identify the material phase of a set of atoms, based on how the simulations predict their positioning relative to each other. By leveraging existing research on mechanistic neural network theory, particularly Neural Tangent Kernels (NTK), we develop a new and efficient method for classifying simulated material samples. Our method involves defining a set of \"atom detectors\" that are given positions around the origin in cartesian coordinates. The sum of Gaussians centered at each atom is calculated at each atom detector, and is used as the input to a neural network. We present theoretical and experimental evidence to show that this method is highly effective and efficient at the task. Our method obtains better or similar accuracy scores to commonly used methods while having a major computational speedup.",
-      "external_ids": [
-        "arxiv:2611.12840"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"position based\" dynamics cloth",
-        "real-time fluid simulation graphics",
-        "projective dynamics cloth"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:02:33+08:00",
-      "last_seen_at": "2026-11-10T16:02:33+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12831",
-      "arxiv_version": "v1",
-      "title": "Numerical-Relativity Particle-in-Cell Simulations: Self-Gravitating Collisionless Matter in Dynamical Spacetimes",
-      "authors": [
-        "Jiaxi Wu",
-        "Elias R. Most"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12831",
-      "abstract": "Gravitational collapse and instability, black-hole dynamics in systems with large scale separations, and questions surrounding extremal black hole formation require full nonlinear studies using accurate and adapted numerical tools. To this end, we present a new algorithm to study collisionless relativistic systems using a fully kinetic description of matter coupled to the evolving spacetime. In detail, we present a numerical-relativity particle-in-cell (NRPIC) framework for solving the Einstein--Vlasov system in three spatial dimensions. Implemented on top of the performance-portable \\texttt{AthenaK} code, the method couples particle dynamics to Z4c spacetime evolution in moving puncture gauge through conservative stress-energy deposition on adaptively refined meshes. Our implementation makes use of advances in the computational modeling of relativistic plasmas using modern PIC models, now made available to general-relativistic gravity via an equivalent electrodynamic formulation. We introduce a Boris-type particle pusher that exploits the electrodynamic (Lorentz force) form of the geodesic force. We validate the coupled evolution against spherical dust collapse, follow prolate collapse through collisionless caustics into black-hole formation, and investigate the stability and nonlinear migration of relativistic clusters. Highlighting its potential to study gravitational instability in NR, we simulate the collapse of two overdensities within a common collisionless envelope, following black-hole formation, binary inspiral and merger, and subsequent mass accretion onto the remnant.",
-      "external_ids": [
-        "arxiv:2611.12831"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"position based\" dynamics cloth",
-        "incremental potential contact",
-        "real-time fluid simulation graphics",
-        "projective dynamics cloth"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:02:33+08:00",
-      "last_seen_at": "2026-11-10T16:02:33+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12784",
-      "arxiv_version": "v1",
-      "title": "Quantum Simulation of Quantum Channels and Applications",
-      "authors": [
-        "Lúcio S. Fassarella"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12784",
-      "abstract": "We review the basic theory of quantum channels and develop a strategy for simulating them on digital quantum computers, drawing upon the \\emph{Choi-Kraus operator-sum representation} and Stinespring dilation to provide a unified approach for various applications. We discuss three types of applications, offering explicit examples for each: the preparation of mixed states, measurements described by positive operator-valued measures (POVMs), and the simulation of the evolution of Markovian quantum systems. We recover fundamental concepts from quantum theory, such as the purification of a mixed state and the Naimark dilation associated with a POVM. Regarding the simulation of the evolution of a Markovian quantum system, we introduce an operator, termed the residual operator, to construct, from the system's Liouvillian, a quantum channel that serves as a first-order approximation of the quantum dynamical semigroup. This allows the simulation of quantum dynamics to be performed in a manner analogous to the Euler method for ordinary differential equations, avoiding Trotterization. We prove all the theoretical results mentioned, with the exception of the fundamental Choi-Kraus theorem concerning the operator-sum representation of quantum channels, for which we provide the appropriate references. The explicit simulations discussed were implemented using the AerSimulator from IBM's Qiskit SDK, with the corresponding code available on GitHub.",
-      "external_ids": [
-        "arxiv:2611.12784"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"position based\" dynamics cloth"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:02:33+08:00",
-      "last_seen_at": "2026-11-10T16:02:33+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12773",
-      "arxiv_version": "v1",
-      "title": "An efficient classical algorithm for OTOCs in chaotic quantum dynamics",
-      "authors": [
-        "Yunchao Liu",
-        "Yihui Quek",
-        "Shreya Vardhan",
-        "Tianci Zhou"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12773",
-      "abstract": "Estimating out-of-time-ordered correlators (OTOCs) in individual instances of random quantum circuits has been proposed as a candidate for verifiable quantum advantage, and demonstrated to be hard for conventional classical algorithms such as tensor networks and Monte Carlo. Using insights from quantum chaos, we develop and implement a polynomial-time classical algorithm for the four-point ${\\rm OTOC}^{(1)}$ and the eight-point ${\\rm OTOC}^{(2)}$ in typical instances of one-dimensional (1D) quantum circuits. Our results demonstrate average-case classical tractability of estimating OTOCs in the sensitive regime where circuit-to-circuit fluctuations are large. Our algorithm organizes the OTOC into a rapidly converging series, where the leading term includes contributions from histories within permutation degrees of freedom in the replicated Hilbert space, and subleading terms arise from excursions outside this space. Although chaos is often viewed as an insurmountable barrier to classical simulation, our algorithm exploits a form of dephasing caused by chaos, which suppresses the subleading terms. We provide strong theoretical and numerical evidence to support this suppression. Further, we demonstrate that practical implementations of our algorithm estimate ${\\rm OTOC}^{(1)}$ and ${\\rm OTOC}^{(2)}$ in 1D circuits with high accuracy, achieving higher signal-to-noise ratio at larger circuit depths compared to recent 2D experiments by Google. Extending our algorithm to higher dimensions, and resolving the status of quantum advantage in 2D OTOCs, remain open problems.",
-      "external_ids": [
-        "arxiv:2611.12773"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"position based\" dynamics cloth"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:02:33+08:00",
-      "last_seen_at": "2026-11-10T16:02:33+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.12887",
-      "arxiv_version": "v1",
-      "title": "Legendre manifolds generated by the Barenblatt equations",
-      "authors": [
-        "Svetlana Mukhina"
-      ],
-      "published": "2026-11-09",
-      "url": "https://arxiv.org/abs/2611.12887",
-      "abstract": "The paper is devoted to the construction of exact general solutions of the equations of oil filtration in a porous medium under the action of an active reagent injected into the reservoir. The choice of the reagent solution determines the control process of chemical oil flooding in hard-to-recover fields. The problem is described by a system of two first-order nonlinear partial differential equations (the Barenblatt model). Conditions are found on the Buckley--Leverett function, the adsorption function, and the distribution function of the reagent in oil under which the original system, by means of a nonlinear change of variables on a five-dimensional manifold endowed with a contact structure, is reduced to a linear wave system with constant coefficients. Six families of such functions are indicated. For them, contact transformations and Legendre surfaces corresponding to general solutions in implicit form are constructed.",
-      "external_ids": [
-        "arxiv:2611.12887"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "incremental potential contact"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-10T16:02:33+08:00",
-      "last_seen_at": "2026-11-10T16:02:33+08:00"
     }
   ],
   "last_run": {
-    "at": "2026-12-30T15:43:04+08:00",
+    "at": "2026-12-31T15:43:31+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -14729,9 +14713,9 @@
       "MLS-MPM",
       "projective dynamics cloth"
     ],
-    "fetched": 66,
-    "merged": 26,
-    "new": 15
+    "fetched": 102,
+    "merged": 32,
+    "new": 16
   },
   "topic": "game technology: physics simulation, real-time rendering, global illumination",
   "schema_version": 1
