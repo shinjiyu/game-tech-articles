@@ -1,0 +1,495 @@
+{
+  "date": "2027-01-01",
+  "run": {
+    "at": "2027-01-01T15:55:46+08:00",
+    "sources": [
+      "arxiv",
+      "semanticscholar",
+      "dblp"
+    ],
+    "keywords": [
+      "material point method cloth",
+      "\"position based\" dynamics cloth",
+      "incremental potential contact",
+      "real-time fluid simulation graphics",
+      "global illumination real-time",
+      "ray tracing global illumination",
+      "MLS-MPM",
+      "projective dynamics cloth"
+    ],
+    "fetched": 102,
+    "merged": 30,
+    "new": 17
+  },
+  "new_candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51200",
+      "arxiv_version": "v1",
+      "title": "A generative algorithm for atomically heterogeneous materials",
+      "authors": [
+        "Kamil Iwanowski",
+        "Michele Simoncelli"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51200",
+      "abstract": "Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale. Quantitatively simulating their structures is a long-standing challenge because the timescales accessible to molecular dynamics are orders of magnitude shorter than experimental relaxation times, while generative diffusion models require extensive training and offer limited direct control over synthesis and growth conditions. Here, we introduce a generative algorithm for constructing atomic structures consistent with prescribed targets or experimental constraints. We prove that, at fixed atom number, composition, cell and temperature, the distribution of local atomic environment (LAE) descriptors uniquely determines the equilibrium ensemble, provided the LAE energies are functions of these descriptors. We build on this theorem to evolve the distribution of atomic configurations toward the maximum-entropy ensemble consistent with prescribed LAE descriptor and site-energy distributions, without requiring a pretrained generative model. To demonstrate our approach, we generate atomic structures of alumina layers with density gradients that are relevant for quantum information science and predict the structure of liquid carbon between 4500 and 8000 K from a single simulation at 6000 K. Overall, our approach paves the way for achieving greater control in the design of atomically inhomogeneous materials.",
+      "external_ids": [
+        "arxiv:2612.51200"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51199",
+      "arxiv_version": "v1",
+      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "authors": [
+        "Gyeongrak Choe",
+        "Yeonsoo Park",
+        "Jeonghwa Heo",
+        "Jonguk Cheon",
+        "H. Jin Kim",
+        "Youngseok Jang"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51199",
+      "abstract": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video. Our key idea is to preserve observed surfaces while completing unseen regions consistently with their surroundings. We reconstruct instance-level meshes and Gaussian splats, and build a Structure Graph encoding physical relations between objects. Generative priors complete the unseen geometry, which we refine under observation, contact, and support constraints to obtain complete, physically stable objects. We then jointly fit mesh-anchored Gaussians to real images and geometry-grounded synthesized views, extending the observed appearance consistently to unseen surfaces. On ScanNet++ and Seasoned Place, FIRST outperforms state-of-the-art baselines in instance matching recall and rendering quality while preserving reconstruction fidelity after physics simulation. Object rearrangement tests on Seasoned Place further validate the geometry and appearance of newly revealed surfaces.",
+      "external_ids": [
+        "arxiv:2612.51199"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51197",
+      "arxiv_version": "v1",
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "authors": [
+        "Jiahua Dong",
+        "Shuai Tang",
+        "Yu-Xiong Wang"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51197",
+      "abstract": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D Gaussian scene, in contrast, provides an explicit, dense 3D prior and is differentiably renderable, so revising it can be learned directly from images. Building on this, we present WorldRW, a video world model that uses one consolidated 3D Gaussian scene as its memory and learns to read and write it throughout generation. A feed-forward scene updater writes each generated segment into the scene and revises the earlier content it overlaps. A generator trained in a closed loop reads the scene, taking the layout of the world from it and repairing its local errors instead of reproducing them. The same scene serves as a 3D output that can be explored during generation. Experiments on DL3DV and RealEstate10K show that WorldRW outperforms recent world models in both consistency and realism. The advantage holds on out-of-domain scenes from Mip-NeRF 360 and Tanks and Temples. A distilled four-step student keeps this consistency at 7 fps, and on real video, the updater alone outperforms existing online feed-forward 3D Gaussian reconstruction methods. Together, these results make a revisable 3D Gaussian scene a practical memory for consistent long-range world generation. The project page is available at https://worldrw.github.io/.",
+      "external_ids": [
+        "arxiv:2612.51197"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51164",
+      "arxiv_version": "v1",
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "authors": [
+        "Dhruv V. Patel",
+        "Jonghyun Lee",
+        "Matthew W. Farthing",
+        "Peter K. Kitanidis",
+        "Eric F. Darve"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51164",
+      "abstract": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods, like Hamiltonian Monte Carlo, or methods that parameterize the posterior (Variational Inference). We address this critical issue by introducing a modular approach that combines black-box variational inference (BBVI) with deep generative priors, enabling efficient and accurate high-dimensional Bayesian inversion with a black-box forward map. Our methodology introduces a novel gradient correction term and sampling strategy tailored for BBVI, which collectively diminish gradient errors by several orders of magnitude, even with minimal batch sizes. This results in significant reduction in the number of forward model evaluations required. Furthermore, integrating our method with Generative Adversarial Network (GAN)-based priors enables the solution of high-dimensional inverse problems. We validate our algorithm's effectiveness on multiple physics-based inverse problems using both simulated and experimental data, including a problem of hydraulic tomography. In comparison to Markov Chain Monte Carlo (MCMC) methods, our approach consistently delivers superior accuracy and substantial improvements in both statistical and computational efficiency, often by an order of magnitude.",
+      "external_ids": [
+        "arxiv:2612.51164"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51100",
+      "arxiv_version": "v1",
+      "title": "Temporal Awareness as a Theoretical and Empirical Framework for Understanding Human-Autonomy Interactions",
+      "authors": [
+        "Esa M. Rantanen"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51100",
+      "abstract": "This paper aims to address the challenge of concurrently measuring human performance in interaction with dynamic systems of vary- ing degrees of automation by reviewing techniques for deriving meaningful performance measures from both system and human data outputs. Data requirements for these measures, assessment of their validity in representing human factors such as task load, situation awareness, and task performance, and the validity and utility of these measures are presented in a review of several laboratory experiments as well as analyses of simulation data. In addition to measuring human performance in control of dynamic system, an extended goal is to provide means for both assessment and development of human-autonomy teaming with increasingly capable machine learning and artificial intelligence applications.",
+      "external_ids": [
+        "arxiv:2612.51100"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51192",
+      "arxiv_version": "v1",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "authors": [
+        "Junyu Zhang",
+        "Mingtong Zhang",
+        "Runpei Dong",
+        "Xialin He",
+        "Edison Zhu",
+        "Yuchen Zhou",
+        "Saurabh Gupta",
+        "C. Karen Liu",
+        "Dhruv Shah",
+        "Huan Zhang",
+        "Jiayuan Mao"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51192",
+      "abstract": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.",
+      "external_ids": [
+        "arxiv:2612.51192"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51171",
+      "arxiv_version": "v1",
+      "title": "Higher-Order Expansions and Bias Correction for Entropic Self-Transport",
+      "authors": [
+        "Alex Kokot",
+        "Marina Meila",
+        "Alex Luedtke"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51171",
+      "abstract": "Entropic optimal transport from a distribution to itself (self-EOT) has recently been used to estimate densities, scores and diffusion operators. We compare these estimators with their classical Gaussian kernel counterparts by expanding the self-EOT potential $f_\\varepsilon$ as the regularization parameter $\\varepsilon$ tends to zero. For squared Euclidean cost and a sufficiently regular density $ρ$ on $\\mathbb R^d$, we prove \\[ f_\\varepsilon=-\\frac{\\varepsilon d}{4}\\log(π\\varepsilon) -\\frac{\\varepsilon}{2}\\logρ -\\frac{\\varepsilon^2}{8}\\frac{Δ\\sqrtρ}{\\sqrtρ} +o_{L^2(ρ)}(\\varepsilon^2). \\] The quadratic term gives the leading bias of the density estimator proportional to $e^{-2f_\\varepsilon/\\varepsilon}$. For a standard Gaussian, self-EOT halves the leading density and score biases relative to Gaussian kernel estimation at matched bandwidths. For other densities, the kernel estimates can be more accurate locally. Under stronger regularity assumptions on $ρ$, we extend the expansion to any fixed order. Since the cubic term vanishes, Richardson extrapolation of the self-EOT log density at just two bandwidths gives $O(\\varepsilon^3)$ errors in density and score. For diffusion operators, extrapolation yields approximations of any prescribed order. For any fixed $m\\ge1$, we approximate $f_\\varepsilon$ to within $O(\\varepsilon^{m+1})$ in $L^2(ρ)$ using $m$ symmetric Sinkhorn updates, each requiring one Gaussian convolution. For empirical inputs, the discrepancy between computed and prescribed marginals bounds the potential error and gives a stopping rule.",
+      "external_ids": [
+        "arxiv:2612.51171"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51133",
+      "arxiv_version": "v1",
+      "title": "Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization",
+      "authors": [
+        "Zhiwen Xiao",
+        "Zhilu Qi",
+        "Jiayi Zhou",
+        "Gexue Ren"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51133",
+      "abstract": "Global-coordinate differential-algebraic equation (DAE) solvers couple rigid bodies, structural finite elements, contact, and nonholonomic constraints through local interfaces, yet articulated subassemblies introduce large sets of joint coordinates and multipliers. Eliminating tree joints reduces system dimension but couples each descendant to a moving support, where repeated marker queries and numerical differentiation can absorb the linear-solve savings. This paper develops a derived rigid body (DRB) formulation that embeds relative-coordinate subtrees as standard elements attached to any global marker, including eccentric mounts on deforming six-degree-of-freedom (6-DOF) structural finite-element nodes, across product-of-exponentials pairs, principal-ball-rebased $\\mathrm{SO}(3)$ spherical joints, affine couplings, $t_0$ rank-revealing QR loop closures, and six-component subtree reaction recovery. A generation-stamped preorder window isolates perturbed evaluations while providing constant-time nominal marker lookup, and a moving-point spatial composite seven-tuple assembles the exact implicit backward differentiation formula tangent across rigid and eccentric 6-DOF finite-element roots in one $O((d_u+m_0)N_u+m_0^2)$ Newton-Euler sweep. On a spatial deployable truss with two pre-twisted Timoshenko ribs, the DAE contracts from $375$ to $119$ unknowns with root reaction norms recovered to $3.20\\times 10^{-5}$ normalized root-mean-square deviation. Preorder lookup accelerates loaded-chain residuals by $15.11\\times$, while shallow and deep spanning trees of a closed-loop ladder differ by $13.55\\times$ in runtime at identical $257$-equation dimension.",
+      "external_ids": [
+        "arxiv:2612.51133"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51198",
+      "arxiv_version": "v1",
+      "title": "Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction",
+      "authors": [
+        "Stefan Đorđ ević",
+        "Dušan Đorđ ević"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51198",
+      "abstract": "We perform a spherical reduction of five-dimensional $SO(4,2)$ Chern-Simons gravity on the three-sphere, treating the vielbein and spin connection as independent fields. In the resulting two-dimensional dilaton theory, axial torsion on the symmetry spheres can remain nonzero when the two-dimensional contorsion vanishes. We classify vacuum solutions admitting a Killing vector and identify the branch containing BTZ-type black holes. We derive the null-shell junction conditions and apply them to BTZ collapse. An ordinary ingoing shell changes the mass parameter while preserving the squared axial torsion $θ^2$. A $δ'$ contribution to the stress tensor permits the infalling contorsion current to change $θ^2$. We classify the solutions with matter according to the components of the contorsion current and examine scalar, spinor, electromagnetic, and ideal-fluid sources. In the sourced branch with nonzero axial torsion and vanishing contorsion current, the trace of the matter stress tensor diverges at a Killing horizon. The BTZ solutions exhibit this stress singularity even though the two-dimensional metric extends smoothly across the horizon. A massive real scalar yields an expanding two-dimensional de Sitter metric, while the internal sphere undergoes successive collapses. Finally, we include Polyakov-Liouville backreaction from a conformal scalar in the Hartle-Hawking state. We solve the reduced semiclassical equations without expanding in Planck's constant and obtain two Killing horizons where the Riemannian scalar curvature and the quantum stress trace diverge. For suitable parameters, the metric, dilaton, and $θ^2$ can be matched continuously across both horizons. The torsion invariant has no common finite limit across either horizon.",
+      "external_ids": [
+        "arxiv:2612.51198"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51132",
+      "arxiv_version": "v1",
+      "title": "An Adaptive Finite Volume Method for Explicitly Resolved Multiphysics Transport in Heterogeneous Media",
+      "authors": [
+        "David Trebotich"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51132",
+      "abstract": "We present a conservative, second-order accurate, adaptive finite volume algorithm for scalar advection-diffusion-reaction (ADR) transport coupled with two- and three-dimensional incompressible flow in complex heterogeneous media. This work isolates and develops the transport component using a Cartesian grid embedded boundary (cut-cell) discretization in which irregular control volumes are formed by intersecting solid boundaries with a structured rectangular mesh and reduce cleanly to standard finite difference approximations in regular interior cells. The coupled transport and flow equations are advanced via a semi-implicit predictor-corrector projection formulation, with second-order Godunov-type upwinding on a discretely divergence-free marker-and-cell (MAC) advective velocity. The small-cell stability problem associated with cut-cell methods is avoided through a volume-weighted formulation that is consistent with elliptic solvers resulting from Crank--Nicolson parabolic discretizations, while a conservative cut-cell scalar redistribution scheme favorably cancels the neighbor volume fraction analytically from the update denominator to guarantee strict $L^\\infty$-norm preservation ($c \\in [0,1]$). Block-structured adaptive mesh refinement (AMR) and GPU-accelerated algebraic multigrid (EB-AMG) via a Chombo-PETSc-hypre software interface enable resolved multiscale simulations from pore- to device- and engineering scales. The method is verified for second-order convergence in $L_1$, $L_2$, and $L_\\infty$ norms and demonstrated on 2D and 3D reactive transport benchmarks in packed porous media.",
+      "external_ids": [
+        "arxiv:2612.51132"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51120",
+      "arxiv_version": "v1",
+      "title": "Optimal Task Assignment and Robust Tube-Based Formation Control for Multi-Agent Spacecraft Proximity Operations & Docking",
+      "authors": [
+        "Michael Wozniak",
+        "Smriti Nandan Paul"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51120",
+      "abstract": "Formations of cooperating chaser spacecraft can support debris removal and on-orbit servicing, but using them requires deciding which chasers dock while the others hold formation. This paper compares three rules for selecting two docking chasers from a formation of eight. The first selects the two closest chasers. The second ranks chasers by a single-agent calculus of variations (COV) cost. The third scores pairs with a joint COV cost that includes docking ports and a collision penalty. A linearized Kalman filter estimates the relative states before assignment, and the closed-loop simulations start from the estimated state. One tube-based robust model predictive controller (TRMPC) guides the docking pair, and a second returns each remaining chaser to its station. Over 100 simulated formations, the closest-agent, single-agent, and joint rules dock in 81, 87, and 83 cases. The first two rules select different pairs in 30 formations. In the 14 of these where both pairs dock, single-agent COV lowers control effort by 11% and tracking cost by 17% at the median. When a minimum separation of 2 m between all chasers is also required, the three rules succeed in 42, 42, and 36 cases, and the fleet separation fell below 2 m in 131 of the 251 docked runs. The COV cost is therefore a useful criterion for assigning docking roles, and fleet-wide separation requires better prediction of neighboring spacecraft.",
+      "external_ids": [
+        "arxiv:2612.51120"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51119",
+      "arxiv_version": "v1",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "authors": [
+        "Zengyi Wo",
+        "Yukang Cao",
+        "Shiyu Zhang",
+        "Zeyu Lou",
+        "Chengjing Yuan",
+        "Wende Tan",
+        "ZY Cui",
+        "Jingkang Yang",
+        "Shiqi Yang",
+        "Liang Wang",
+        "Chenyang Si"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51119",
+      "abstract": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise $π_{0.5}$ success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
+      "external_ids": [
+        "arxiv:2612.51119"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51099",
+      "arxiv_version": "v1",
+      "title": "Violation of classical inequalities in space (and time)",
+      "authors": [
+        "Daniel E. Salazar",
+        "Fabrice P. Laussy"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51099",
+      "abstract": "We study the violation of Cauchy--Schwarz inequalities (CSI) and Bell inequalities (BI) for structured spatial fields, focusing on bimodal (Schmidt rank~2) interference of Laguerre- and Hermite-Gaussian beams. We provide sufficient and necessary conditions for their violation, relating the rates of change of amplitudes and phases of the fields, which compete for the CSI and cooperate for the BI. The violation cannot be read from the profile of the beam, but depends on how the photons are distributed between the modes. The photons must be entangled with each other, although this is not sufficient for the CSI: fields with the same intensity profile and the same first-order coherence can violate them strongly or not at all. At the nodes of the modes, the spatial CSI reduce to the naked two-mode structure, which maximizes correlations, which thus get diluted by their spatial distribution. For the BI, the nodes are not special: space gives them other routes to their largest violation, and their landscapes reveal the coherence between localized pairs. We provide various quantifiers for the amount and/or extent of violations and study both global and local structures. Strong constraints follow from the bimodal character: locally, CSI violation generically occurs in a cone of directions around each point, while the BI can be violated in all directions. Although CSI violation can occur almost everywhere with a uniform intensity, or everywhere and homogeneously, a field that is both uniform and homogeneous cannot violate them at all, in contrast to multimode fields. We also show how time and polarization enter this picture.",
+      "external_ids": [
+        "arxiv:2612.51099"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51091",
+      "arxiv_version": "v1",
+      "title": "Weather-Dependent Wavelength-Protocol Selection for Satellite Quantum Key Distribution",
+      "authors": [
+        "Abigail Whelan",
+        "Kahei Wong",
+        "Adetunmise C. Dada"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51091",
+      "abstract": "Satellite quantum key distribution (QKD) offers a route towards global-scale quantum-secure communication, yet link availability and performance depend strongly on wavelength-dependent atmospheric loss. Here, we investigate joint wavelength and protocol selection using MODTRAN atmospheric simulations and wavelength-resolved models of BB84, BBM92 and E91. We compare finite-key BB84 and BBM92 for the same 500-km satellite pass and receiver model, with E91 providing a CHSH-based diagnostic of entanglement quality. At 785 nm, clear-sky secret keys are 16.2 million bit/pass for BB84 and 14.7 million bit/pass for BBM92. Both protocols remain viable across the telecom window to 1.63 micrometres, yielding 6.23 million and 5.78 million bit/pass at 1550 nm. The same wavelength ordering persists under 0.5-km cirrus, whereas dense fog and low liquid-water cloud cause both protocols to abort. Atmospheric screening identifies transmission windows around 10-12 micrometres that do not yield a finite key under the nominal aperture, detector, thermal-background and finite-block assumptions. These windows identify opportunities for purpose-designed long-wave apertures, improved detectors and stronger background rejection. The resulting weather-dependent operating map supports selection of viable wavelength-protocol pairs while retaining entanglement-based options for mission trust policies and future satellite-QKD hardware.",
+      "external_ids": [
+        "arxiv:2612.51091"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50979",
+      "arxiv_version": "v1",
+      "title": "High-Frequency Integrated Covariance Estimation with Weak Factors and Characteristics Tensor Time Series",
+      "authors": [
+        "Liyuan Cui",
+        "Guanhao Feng",
+        "Yuefeng Han",
+        "Jiayan Li"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50979",
+      "abstract": "We develop a high-dimensional integrated covariance estimator for noisy, asynchronously observed high-frequency asset returns with weak factors and unknown asset groups. Global factors and microstructure noise can mask group-specific signals. We learn the groups by modeling lower-frequency asset characteristics as a group-structured tensor time series. Group principal component analysis (GPCA) pools intraday returns within groups to reduce idiosyncratic noise and recover weak group factors of heterogeneous strength. Under group separation and regularity conditions, GPCA with the estimated groups attains the convergence rates of the oracle that knows the groups. When the average group size grows faster than the idiosyncratic sparsity, grouping reduces the error bound for weak group factors relative to direct PCA, even when the true global component is removed for the latter. An extension, GPCA-TSR, relaxes loading orthogonality and allows the loadings to vary within groups. In the baseline simulations, GPCA approaches oracle accuracy and has lower covariance estimation errors than return-based benchmarks. For S\\&P~100 stocks over 2015--2024, GPCA-TSR delivers the lowest out-of-sample minimum-variance portfolio volatility at all nine gross-exposure bounds and the highest Sharpe ratio at six.",
+      "external_ids": [
+        "arxiv:2612.50979"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51146",
+      "arxiv_version": "v1",
+      "title": "Proof of the Belinski-Khalatnikov-Lifshitz conjecture",
+      "authors": [
+        "Bruno Le Floch",
+        "Philippe G. LeFloch"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51146",
+      "abstract": "We establish the Belinski-Khalatnikov-Lifshitz (BKL) conjecture for the vacuum Einstein equations. This conjecture describes the generic fate of observers approaching a cosmological singularity. On a spatial ball, we construct a probability measure on initial data with Gevrey regularity by projecting a Gaussian measure onto the set of solutions to the Hamiltonian and momentum constraints. We prove that these data admit a Gevrey-regular Cauchy development in which, with positive probability: a positive fraction (in spatial dimension at least 4) or a maximal-dimensional set (in spatial dimension 3) of future-directed timelike geodesic observers reach a curvature singularity in finite proper time. Along these worldlines the geometry exhibits the predicted BKL behavior and there exists a frame which diagonalizes the spatial metric and has a non-degenerate limit in spatial coordinates transported by the normal flow. In the causal past of each such worldline, the terms involving spatial derivatives become subleading and the geometry is described by successive approximate Kasner epochs and Bianchi II bounces, as predicted by physicists. The BKL map governs the transitions across gravitational bounces, which occur infinitely many times in spatial dimensions between 3 and 9 and only finitely many times in higher dimensions. Moreover, for dimensions 4 to 9, the fraction of observers tends to one when initial data is restricted to be deep in the rolling regime, which we define. We estimate the expected fraction of excluded observers by relying on sensitivity of billiard trajectories to their initial data. For all observers who avoid these non-generic phenomena, our method relies on Gevrey estimates for existence and stability, both at the linearized and nonlinear levels.",
+      "external_ids": [
+        "arxiv:2612.51146"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "semanticscholar",
+      "arxiv_id": "",
+      "doi": "10.1007/s00371-026-04760-z",
+      "title": "SOCP–PBD: suppressing slack in position-based cloth simulation via second-order cone programming",
+      "authors": [
+        "Kimitoshi Yamazaki"
+      ],
+      "published": "2026-10-01",
+      "url": "https://www.semanticscholar.org/paper/9fb6dfe5260962ace5e0aff92d31b5d4b94cdba0",
+      "abstract": "This paper proposes a novel method for the physics simulation of nearly inextensible cloth. In interactive visual computing and physically based animation, Position-Based Dynamics (PBD) is widely used due to its simplicity and speed. However, conventional local iterative solvers inherently suffer from visually undesirable slack and stretching artifacts under anchored boundary conditions. To address this issue, we propose formulating the post-prediction constraint enforcement step as a global Second-Order Cone Programming (SOCP) problem. Our approach globally optimizes node positions to rigorously enforce upper bounds on edge lengths, effectively suppressing stretching (anti-stretching) while permitting the natural compression required for cloth folding. Furthermore, we integrate standard physics features, including isometric bending stiffness, self-collision handling, and approximate friction. Quantitative evaluations demonstrate that SOCP–PBD effectively eliminates macroscopic slack at anchored boundaries compared to common PBD algorithms. On the other hand, this global optimization trades computational speed for constraint accuracy. Compared to other PBDs, the computation time of the proposed method tends to increase more significantly as the number of nodes increases. To mitigate this issue, we discuss strategies for improving scalability. Subsequently, we evaluate the computation time and outline the limitations of the proposed method as well as future work. Codes and materials are available at https://github.com/yamazak/socp-pbd.",
+      "external_ids": [
+        "s2:9fb6dfe5260962ace5e0aff92d31b5d4b94cdba0",
+        "doi:10.1007/s00371-026-04760-z"
+      ],
+      "sources": [
+        "semanticscholar"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    }
+  ]
+}

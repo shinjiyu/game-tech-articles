@@ -1,6 +1,475 @@
 {
-  "updated_at": "2026-12-31T15:43:31+08:00",
+  "updated_at": "2027-01-01T15:55:46+08:00",
   "candidates": [
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51200",
+      "arxiv_version": "v1",
+      "title": "A generative algorithm for atomically heterogeneous materials",
+      "authors": [
+        "Kamil Iwanowski",
+        "Michele Simoncelli"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51200",
+      "abstract": "Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale. Quantitatively simulating their structures is a long-standing challenge because the timescales accessible to molecular dynamics are orders of magnitude shorter than experimental relaxation times, while generative diffusion models require extensive training and offer limited direct control over synthesis and growth conditions. Here, we introduce a generative algorithm for constructing atomic structures consistent with prescribed targets or experimental constraints. We prove that, at fixed atom number, composition, cell and temperature, the distribution of local atomic environment (LAE) descriptors uniquely determines the equilibrium ensemble, provided the LAE energies are functions of these descriptors. We build on this theorem to evolve the distribution of atomic configurations toward the maximum-entropy ensemble consistent with prescribed LAE descriptor and site-energy distributions, without requiring a pretrained generative model. To demonstrate our approach, we generate atomic structures of alumina layers with density gradients that are relevant for quantum information science and predict the structure of liquid carbon between 4500 and 8000 K from a single simulation at 6000 K. Overall, our approach paves the way for achieving greater control in the design of atomically inhomogeneous materials.",
+      "external_ids": [
+        "arxiv:2612.51200"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "\"position based\" dynamics cloth",
+        "real-time fluid simulation graphics",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51199",
+      "arxiv_version": "v1",
+      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "authors": [
+        "Gyeongrak Choe",
+        "Yeonsoo Park",
+        "Jeonghwa Heo",
+        "Jonguk Cheon",
+        "H. Jin Kim",
+        "Youngseok Jang"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51199",
+      "abstract": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video. Our key idea is to preserve observed surfaces while completing unseen regions consistently with their surroundings. We reconstruct instance-level meshes and Gaussian splats, and build a Structure Graph encoding physical relations between objects. Generative priors complete the unseen geometry, which we refine under observation, contact, and support constraints to obtain complete, physically stable objects. We then jointly fit mesh-anchored Gaussians to real images and geometry-grounded synthesized views, extending the observed appearance consistently to unseen surfaces. On ScanNet++ and Seasoned Place, FIRST outperforms state-of-the-art baselines in instance matching recall and rendering quality while preserving reconstruction fidelity after physics simulation. Object rearrangement tests on Seasoned Place further validate the geometry and appearance of newly revealed surfaces.",
+      "external_ids": [
+        "arxiv:2612.51199"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "incremental potential contact",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51197",
+      "arxiv_version": "v1",
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "authors": [
+        "Jiahua Dong",
+        "Shuai Tang",
+        "Yu-Xiong Wang"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51197",
+      "abstract": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D Gaussian scene, in contrast, provides an explicit, dense 3D prior and is differentiably renderable, so revising it can be learned directly from images. Building on this, we present WorldRW, a video world model that uses one consolidated 3D Gaussian scene as its memory and learns to read and write it throughout generation. A feed-forward scene updater writes each generated segment into the scene and revises the earlier content it overlaps. A generator trained in a closed loop reads the scene, taking the layout of the world from it and repairing its local errors instead of reproducing them. The same scene serves as a 3D output that can be explored during generation. Experiments on DL3DV and RealEstate10K show that WorldRW outperforms recent world models in both consistency and realism. The advantage holds on out-of-domain scenes from Mip-NeRF 360 and Tanks and Temples. A distilled four-step student keeps this consistency at 7 fps, and on real video, the updater alone outperforms existing online feed-forward 3D Gaussian reconstruction methods. Together, these results make a revisable 3D Gaussian scene a practical memory for consistent long-range world generation. The project page is available at https://worldrw.github.io/.",
+      "external_ids": [
+        "arxiv:2612.51197"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51164",
+      "arxiv_version": "v1",
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "authors": [
+        "Dhruv V. Patel",
+        "Jonghyun Lee",
+        "Matthew W. Farthing",
+        "Peter K. Kitanidis",
+        "Eric F. Darve"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51164",
+      "abstract": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods, like Hamiltonian Monte Carlo, or methods that parameterize the posterior (Variational Inference). We address this critical issue by introducing a modular approach that combines black-box variational inference (BBVI) with deep generative priors, enabling efficient and accurate high-dimensional Bayesian inversion with a black-box forward map. Our methodology introduces a novel gradient correction term and sampling strategy tailored for BBVI, which collectively diminish gradient errors by several orders of magnitude, even with minimal batch sizes. This results in significant reduction in the number of forward model evaluations required. Furthermore, integrating our method with Generative Adversarial Network (GAN)-based priors enables the solution of high-dimensional inverse problems. We validate our algorithm's effectiveness on multiple physics-based inverse problems using both simulated and experimental data, including a problem of hydraulic tomography. In comparison to Markov Chain Monte Carlo (MCMC) methods, our approach consistently delivers superior accuracy and substantial improvements in both statistical and computational efficiency, often by an order of magnitude.",
+      "external_ids": [
+        "arxiv:2612.51164"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "material point method cloth",
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51100",
+      "arxiv_version": "v1",
+      "title": "Temporal Awareness as a Theoretical and Empirical Framework for Understanding Human-Autonomy Interactions",
+      "authors": [
+        "Esa M. Rantanen"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51100",
+      "abstract": "This paper aims to address the challenge of concurrently measuring human performance in interaction with dynamic systems of vary- ing degrees of automation by reviewing techniques for deriving meaningful performance measures from both system and human data outputs. Data requirements for these measures, assessment of their validity in representing human factors such as task load, situation awareness, and task performance, and the validity and utility of these measures are presented in a review of several laboratory experiments as well as analyses of simulation data. In addition to measuring human performance in control of dynamic system, an extended goal is to provide means for both assessment and development of human-autonomy teaming with increasingly capable machine learning and artificial intelligence applications.",
+      "external_ids": [
+        "arxiv:2612.51100"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51192",
+      "arxiv_version": "v1",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "authors": [
+        "Junyu Zhang",
+        "Mingtong Zhang",
+        "Runpei Dong",
+        "Xialin He",
+        "Edison Zhu",
+        "Yuchen Zhou",
+        "Saurabh Gupta",
+        "C. Karen Liu",
+        "Dhruv Shah",
+        "Huan Zhang",
+        "Jiayuan Mao"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51192",
+      "abstract": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.",
+      "external_ids": [
+        "arxiv:2612.51192"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "real-time fluid simulation graphics",
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51171",
+      "arxiv_version": "v1",
+      "title": "Higher-Order Expansions and Bias Correction for Entropic Self-Transport",
+      "authors": [
+        "Alex Kokot",
+        "Marina Meila",
+        "Alex Luedtke"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51171",
+      "abstract": "Entropic optimal transport from a distribution to itself (self-EOT) has recently been used to estimate densities, scores and diffusion operators. We compare these estimators with their classical Gaussian kernel counterparts by expanding the self-EOT potential $f_\\varepsilon$ as the regularization parameter $\\varepsilon$ tends to zero. For squared Euclidean cost and a sufficiently regular density $ρ$ on $\\mathbb R^d$, we prove \\[ f_\\varepsilon=-\\frac{\\varepsilon d}{4}\\log(π\\varepsilon) -\\frac{\\varepsilon}{2}\\logρ -\\frac{\\varepsilon^2}{8}\\frac{Δ\\sqrtρ}{\\sqrtρ} +o_{L^2(ρ)}(\\varepsilon^2). \\] The quadratic term gives the leading bias of the density estimator proportional to $e^{-2f_\\varepsilon/\\varepsilon}$. For a standard Gaussian, self-EOT halves the leading density and score biases relative to Gaussian kernel estimation at matched bandwidths. For other densities, the kernel estimates can be more accurate locally. Under stronger regularity assumptions on $ρ$, we extend the expansion to any fixed order. Since the cubic term vanishes, Richardson extrapolation of the self-EOT log density at just two bandwidths gives $O(\\varepsilon^3)$ errors in density and score. For diffusion operators, extrapolation yields approximations of any prescribed order. For any fixed $m\\ge1$, we approximate $f_\\varepsilon$ to within $O(\\varepsilon^{m+1})$ in $L^2(ρ)$ using $m$ symmetric Sinkhorn updates, each requiring one Gaussian convolution. For empirical inputs, the discrepancy between computed and prescribed marginals bounds the potential error and gives a stopping rule.",
+      "external_ids": [
+        "arxiv:2612.51171"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51133",
+      "arxiv_version": "v1",
+      "title": "Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization",
+      "authors": [
+        "Zhiwen Xiao",
+        "Zhilu Qi",
+        "Jiayi Zhou",
+        "Gexue Ren"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51133",
+      "abstract": "Global-coordinate differential-algebraic equation (DAE) solvers couple rigid bodies, structural finite elements, contact, and nonholonomic constraints through local interfaces, yet articulated subassemblies introduce large sets of joint coordinates and multipliers. Eliminating tree joints reduces system dimension but couples each descendant to a moving support, where repeated marker queries and numerical differentiation can absorb the linear-solve savings. This paper develops a derived rigid body (DRB) formulation that embeds relative-coordinate subtrees as standard elements attached to any global marker, including eccentric mounts on deforming six-degree-of-freedom (6-DOF) structural finite-element nodes, across product-of-exponentials pairs, principal-ball-rebased $\\mathrm{SO}(3)$ spherical joints, affine couplings, $t_0$ rank-revealing QR loop closures, and six-component subtree reaction recovery. A generation-stamped preorder window isolates perturbed evaluations while providing constant-time nominal marker lookup, and a moving-point spatial composite seven-tuple assembles the exact implicit backward differentiation formula tangent across rigid and eccentric 6-DOF finite-element roots in one $O((d_u+m_0)N_u+m_0^2)$ Newton-Euler sweep. On a spatial deployable truss with two pre-twisted Timoshenko ribs, the DAE contracts from $375$ to $119$ unknowns with root reaction norms recovered to $3.20\\times 10^{-5}$ normalized root-mean-square deviation. Preorder lookup accelerates loaded-chain residuals by $15.11\\times$, while shallow and deep spanning trees of a closed-loop ladder differ by $13.55\\times$ in runtime at identical $257$-equation dimension.",
+      "external_ids": [
+        "arxiv:2612.51133"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "incremental potential contact",
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51198",
+      "arxiv_version": "v1",
+      "title": "Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction",
+      "authors": [
+        "Stefan Đorđ ević",
+        "Dušan Đorđ ević"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51198",
+      "abstract": "We perform a spherical reduction of five-dimensional $SO(4,2)$ Chern-Simons gravity on the three-sphere, treating the vielbein and spin connection as independent fields. In the resulting two-dimensional dilaton theory, axial torsion on the symmetry spheres can remain nonzero when the two-dimensional contorsion vanishes. We classify vacuum solutions admitting a Killing vector and identify the branch containing BTZ-type black holes. We derive the null-shell junction conditions and apply them to BTZ collapse. An ordinary ingoing shell changes the mass parameter while preserving the squared axial torsion $θ^2$. A $δ'$ contribution to the stress tensor permits the infalling contorsion current to change $θ^2$. We classify the solutions with matter according to the components of the contorsion current and examine scalar, spinor, electromagnetic, and ideal-fluid sources. In the sourced branch with nonzero axial torsion and vanishing contorsion current, the trace of the matter stress tensor diverges at a Killing horizon. The BTZ solutions exhibit this stress singularity even though the two-dimensional metric extends smoothly across the horizon. A massive real scalar yields an expanding two-dimensional de Sitter metric, while the internal sphere undergoes successive collapses. Finally, we include Polyakov-Liouville backreaction from a conformal scalar in the Hartle-Hawking state. We solve the reduced semiclassical equations without expanding in Planck's constant and obtain two Killing horizons where the Riemannian scalar curvature and the quantum stress trace diverge. For suitable parameters, the metric, dilaton, and $θ^2$ can be matched continuously across both horizons. The torsion invariant has no common finite limit across either horizon.",
+      "external_ids": [
+        "arxiv:2612.51198"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51132",
+      "arxiv_version": "v1",
+      "title": "An Adaptive Finite Volume Method for Explicitly Resolved Multiphysics Transport in Heterogeneous Media",
+      "authors": [
+        "David Trebotich"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51132",
+      "abstract": "We present a conservative, second-order accurate, adaptive finite volume algorithm for scalar advection-diffusion-reaction (ADR) transport coupled with two- and three-dimensional incompressible flow in complex heterogeneous media. This work isolates and develops the transport component using a Cartesian grid embedded boundary (cut-cell) discretization in which irregular control volumes are formed by intersecting solid boundaries with a structured rectangular mesh and reduce cleanly to standard finite difference approximations in regular interior cells. The coupled transport and flow equations are advanced via a semi-implicit predictor-corrector projection formulation, with second-order Godunov-type upwinding on a discretely divergence-free marker-and-cell (MAC) advective velocity. The small-cell stability problem associated with cut-cell methods is avoided through a volume-weighted formulation that is consistent with elliptic solvers resulting from Crank--Nicolson parabolic discretizations, while a conservative cut-cell scalar redistribution scheme favorably cancels the neighbor volume fraction analytically from the update denominator to guarantee strict $L^\\infty$-norm preservation ($c \\in [0,1]$). Block-structured adaptive mesh refinement (AMR) and GPU-accelerated algebraic multigrid (EB-AMG) via a Chombo-PETSc-hypre software interface enable resolved multiscale simulations from pore- to device- and engineering scales. The method is verified for second-order convergence in $L_1$, $L_2$, and $L_\\infty$ norms and demonstrated on 2D and 3D reactive transport benchmarks in packed porous media.",
+      "external_ids": [
+        "arxiv:2612.51132"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51120",
+      "arxiv_version": "v1",
+      "title": "Optimal Task Assignment and Robust Tube-Based Formation Control for Multi-Agent Spacecraft Proximity Operations & Docking",
+      "authors": [
+        "Michael Wozniak",
+        "Smriti Nandan Paul"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51120",
+      "abstract": "Formations of cooperating chaser spacecraft can support debris removal and on-orbit servicing, but using them requires deciding which chasers dock while the others hold formation. This paper compares three rules for selecting two docking chasers from a formation of eight. The first selects the two closest chasers. The second ranks chasers by a single-agent calculus of variations (COV) cost. The third scores pairs with a joint COV cost that includes docking ports and a collision penalty. A linearized Kalman filter estimates the relative states before assignment, and the closed-loop simulations start from the estimated state. One tube-based robust model predictive controller (TRMPC) guides the docking pair, and a second returns each remaining chaser to its station. Over 100 simulated formations, the closest-agent, single-agent, and joint rules dock in 81, 87, and 83 cases. The first two rules select different pairs in 30 formations. In the 14 of these where both pairs dock, single-agent COV lowers control effort by 11% and tracking cost by 17% at the median. When a minimum separation of 2 m between all chasers is also required, the three rules succeed in 42, 42, and 36 cases, and the fleet separation fell below 2 m in 131 of the 251 docked runs. The COV cost is therefore a useful criterion for assigning docking roles, and fleet-wide separation requires better prediction of neighboring spacecraft.",
+      "external_ids": [
+        "arxiv:2612.51120"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51119",
+      "arxiv_version": "v1",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "authors": [
+        "Zengyi Wo",
+        "Yukang Cao",
+        "Shiyu Zhang",
+        "Zeyu Lou",
+        "Chengjing Yuan",
+        "Wende Tan",
+        "ZY Cui",
+        "Jingkang Yang",
+        "Shiqi Yang",
+        "Liang Wang",
+        "Chenyang Si"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51119",
+      "abstract": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise $π_{0.5}$ success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
+      "external_ids": [
+        "arxiv:2612.51119"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "real-time fluid simulation graphics"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51099",
+      "arxiv_version": "v1",
+      "title": "Violation of classical inequalities in space (and time)",
+      "authors": [
+        "Daniel E. Salazar",
+        "Fabrice P. Laussy"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51099",
+      "abstract": "We study the violation of Cauchy--Schwarz inequalities (CSI) and Bell inequalities (BI) for structured spatial fields, focusing on bimodal (Schmidt rank~2) interference of Laguerre- and Hermite-Gaussian beams. We provide sufficient and necessary conditions for their violation, relating the rates of change of amplitudes and phases of the fields, which compete for the CSI and cooperate for the BI. The violation cannot be read from the profile of the beam, but depends on how the photons are distributed between the modes. The photons must be entangled with each other, although this is not sufficient for the CSI: fields with the same intensity profile and the same first-order coherence can violate them strongly or not at all. At the nodes of the modes, the spatial CSI reduce to the naked two-mode structure, which maximizes correlations, which thus get diluted by their spatial distribution. For the BI, the nodes are not special: space gives them other routes to their largest violation, and their landscapes reveal the coherence between localized pairs. We provide various quantifiers for the amount and/or extent of violations and study both global and local structures. Strong constraints follow from the bimodal character: locally, CSI violation generically occurs in a cone of directions around each point, while the BI can be violated in all directions. Although CSI violation can occur almost everywhere with a uniform intensity, or everywhere and homogeneously, a field that is both uniform and homogeneous cannot violate them at all, in contrast to multimode fields. We also show how time and polarization enter this picture.",
+      "external_ids": [
+        "arxiv:2612.51099"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51091",
+      "arxiv_version": "v1",
+      "title": "Weather-Dependent Wavelength-Protocol Selection for Satellite Quantum Key Distribution",
+      "authors": [
+        "Abigail Whelan",
+        "Kahei Wong",
+        "Adetunmise C. Dada"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51091",
+      "abstract": "Satellite quantum key distribution (QKD) offers a route towards global-scale quantum-secure communication, yet link availability and performance depend strongly on wavelength-dependent atmospheric loss. Here, we investigate joint wavelength and protocol selection using MODTRAN atmospheric simulations and wavelength-resolved models of BB84, BBM92 and E91. We compare finite-key BB84 and BBM92 for the same 500-km satellite pass and receiver model, with E91 providing a CHSH-based diagnostic of entanglement quality. At 785 nm, clear-sky secret keys are 16.2 million bit/pass for BB84 and 14.7 million bit/pass for BBM92. Both protocols remain viable across the telecom window to 1.63 micrometres, yielding 6.23 million and 5.78 million bit/pass at 1550 nm. The same wavelength ordering persists under 0.5-km cirrus, whereas dense fog and low liquid-water cloud cause both protocols to abort. Atmospheric screening identifies transmission windows around 10-12 micrometres that do not yield a finite key under the nominal aperture, detector, thermal-background and finite-block assumptions. These windows identify opportunities for purpose-designed long-wave apertures, improved detectors and stronger background rejection. The resulting weather-dependent operating map supports selection of viable wavelength-protocol pairs while retaining entanglement-based options for mission trust policies and future satellite-QKD hardware.",
+      "external_ids": [
+        "arxiv:2612.51091"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time",
+        "ray tracing global illumination"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.50979",
+      "arxiv_version": "v1",
+      "title": "High-Frequency Integrated Covariance Estimation with Weak Factors and Characteristics Tensor Time Series",
+      "authors": [
+        "Liyuan Cui",
+        "Guanhao Feng",
+        "Yuefeng Han",
+        "Jiayan Li"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50979",
+      "abstract": "We develop a high-dimensional integrated covariance estimator for noisy, asynchronously observed high-frequency asset returns with weak factors and unknown asset groups. Global factors and microstructure noise can mask group-specific signals. We learn the groups by modeling lower-frequency asset characteristics as a group-structured tensor time series. Group principal component analysis (GPCA) pools intraday returns within groups to reduce idiosyncratic noise and recover weak group factors of heterogeneous strength. Under group separation and regularity conditions, GPCA with the estimated groups attains the convergence rates of the oracle that knows the groups. When the average group size grows faster than the idiosyncratic sparsity, grouping reduces the error bound for weak group factors relative to direct PCA, even when the true global component is removed for the latter. An extension, GPCA-TSR, relaxes loading orthogonality and allows the loadings to vary within groups. In the baseline simulations, GPCA approaches oracle accuracy and has lower covariance estimation errors than return-based benchmarks. For S\\&P~100 stocks over 2015--2024, GPCA-TSR delivers the lowest out-of-sample minimum-variance portfolio volatility at all nine gross-exposure bounds and the highest Sharpe ratio at six.",
+      "external_ids": [
+        "arxiv:2612.50979"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "global illumination real-time"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "arxiv",
+      "arxiv_id": "2612.51146",
+      "arxiv_version": "v1",
+      "title": "Proof of the Belinski-Khalatnikov-Lifshitz conjecture",
+      "authors": [
+        "Bruno Le Floch",
+        "Philippe G. LeFloch"
+      ],
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51146",
+      "abstract": "We establish the Belinski-Khalatnikov-Lifshitz (BKL) conjecture for the vacuum Einstein equations. This conjecture describes the generic fate of observers approaching a cosmological singularity. On a spatial ball, we construct a probability measure on initial data with Gevrey regularity by projecting a Gaussian measure onto the set of solutions to the Hamiltonian and momentum constraints. We prove that these data admit a Gevrey-regular Cauchy development in which, with positive probability: a positive fraction (in spatial dimension at least 4) or a maximal-dimensional set (in spatial dimension 3) of future-directed timelike geodesic observers reach a curvature singularity in finite proper time. Along these worldlines the geometry exhibits the predicted BKL behavior and there exists a frame which diagonalizes the spatial metric and has a non-degenerate limit in spatial coordinates transported by the normal flow. In the causal past of each such worldline, the terms involving spatial derivatives become subleading and the geometry is described by successive approximate Kasner epochs and Bianchi II bounces, as predicted by physicists. The BKL map governs the transitions across gravitational bounces, which occur infinitely many times in spatial dimensions between 3 and 9 and only finitely many times in higher dimensions. Moreover, for dimensions 4 to 9, the fraction of observers tends to one when initial data is restricted to be deep in the rolling regime, which we define. We estimate the expected fraction of excluded observers by relying on sensitivity of billiard trajectories to their initial data. For all observers who avoid these non-generic phenomena, our method relies on Gevrey estimates for existence and stability, both at the linearized and nonlinear levels.",
+      "external_ids": [
+        "arxiv:2612.51146"
+      ],
+      "sources": [
+        "arxiv"
+      ],
+      "matched_keywords": [
+        "projective dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
+    {
+      "source": "semanticscholar",
+      "arxiv_id": "",
+      "doi": "10.1007/s00371-026-04760-z",
+      "title": "SOCP–PBD: suppressing slack in position-based cloth simulation via second-order cone programming",
+      "authors": [
+        "Kimitoshi Yamazaki"
+      ],
+      "published": "2026-10-01",
+      "url": "https://www.semanticscholar.org/paper/9fb6dfe5260962ace5e0aff92d31b5d4b94cdba0",
+      "abstract": "This paper proposes a novel method for the physics simulation of nearly inextensible cloth. In interactive visual computing and physically based animation, Position-Based Dynamics (PBD) is widely used due to its simplicity and speed. However, conventional local iterative solvers inherently suffer from visually undesirable slack and stretching artifacts under anchored boundary conditions. To address this issue, we propose formulating the post-prediction constraint enforcement step as a global Second-Order Cone Programming (SOCP) problem. Our approach globally optimizes node positions to rigorously enforce upper bounds on edge lengths, effectively suppressing stretching (anti-stretching) while permitting the natural compression required for cloth folding. Furthermore, we integrate standard physics features, including isometric bending stiffness, self-collision handling, and approximate friction. Quantitative evaluations demonstrate that SOCP–PBD effectively eliminates macroscopic slack at anchored boundaries compared to common PBD algorithms. On the other hand, this global optimization trades computational speed for constraint accuracy. Compared to other PBDs, the computation time of the proposed method tends to increase more significantly as the number of nodes increases. To mitigate this issue, we discuss strategies for improving scalability. Subsequently, we evaluate the computation time and outline the limitations of the proposed method as well as future work. Codes and materials are available at https://github.com/yamazak/socp-pbd.",
+      "external_ids": [
+        "s2:9fb6dfe5260962ace5e0aff92d31b5d4b94cdba0",
+        "doi:10.1007/s00371-026-04760-z"
+      ],
+      "sources": [
+        "semanticscholar"
+      ],
+      "matched_keywords": [
+        "\"position based\" dynamics cloth"
+      ],
+      "status": "new",
+      "first_seen_at": "2027-01-01T15:55:46+08:00",
+      "last_seen_at": "2027-01-01T15:55:46+08:00"
+    },
     {
       "source": "arxiv",
       "arxiv_id": "2612.49137",
@@ -14211,493 +14680,10 @@
       "status": "new",
       "first_seen_at": "2026-11-13T15:38:47+08:00",
       "last_seen_at": "2026-11-15T15:30:44+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.17258",
-      "arxiv_version": "v1",
-      "title": "JOINTS: Classification and analytical evaluation of detachable dry connections for reusable concrete elements",
-      "authors": [
-        "Julius Fründt",
-        "Vladislav Gudžulić",
-        "Günther Meschke",
-        "Roger A. Sauer"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.17258",
-      "abstract": "This paper presents a systematic classification for detachable dry joints suitable for the structural reuse of reinforced concrete elements, together with an analytical evaluation of representative configurations. The classification, named JOINTS and applicable to concrete connections beyond the reuse context, organizes the design space along five categories whose initials spell JOINT: the Juxtaposition (spatial arrangement of the paired elements), the Origin (their prior structural function), the Interface geometry, the Newly introduced materials at the joint, and the force-Transfer mechanism. A sixth category, the Score, completes the acronym and evaluates each configuration for sustainability, cost-efficiency, and mechanical performance. From this design space, three representative configurations are evaluated analytically under active post-tensioning, differing in both their joint geometry (planar, stepped, and angled) and their tendon inclination. The evaluation covers failure of the anchorage of the post-tensioning member, the contact limit of the interface, and the material limit of the concrete adjacent to the interface. Although complex joint geometries theoretically enhance interlocking, their benefit is limited by the compressive-shear strength of the concrete. The reinforcement of the reused elements may be damaged near the cut, and the splitting reinforcement that a conventional design would require is not guaranteed to exist. The present analysis therefore conservatively assumes that the concrete at the joint face alone resists the combined compression and shear, neglecting any residual contribution from the existing reinforcement. This analytical evaluation represents a first step toward quantifying the score over a parametric range of connections, here focusing on the mechanical criterion.",
-      "external_ids": [
-        "arxiv:2611.17258"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "incremental potential contact"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:38:47+08:00",
-      "last_seen_at": "2026-11-15T15:30:44+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.17299",
-      "arxiv_version": "v1",
-      "title": "Simulation-Based Priors and BAO Shifts from the Lyman-$α$ Forest at the Field Level",
-      "authors": [
-        "Divij Sharma",
-        "Roger de Belsunce",
-        "Mikhail M. Ivanov"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.17299",
-      "abstract": "We present an analytic forward model for the Lyman-alpha (Ly-alpha) forest flux field based on cubic-order large-scale structure perturbation theory (effective field theory) calculations. We validate our cubic model on two sets of hydrodynamic simulations spanning $2 \\leq z \\leq 4$: the small-volume CAMELS suite, which spans a wide range of cosmological and astrophysical parameters, and the large-volume, high-resolution Sherwood simulations. We find qualitatively similar results for both at the power-spectrum level. The perturbative model reproduces the three-dimensional flux power spectrum of the simulations to $\\sim 5\\%$ down to $k \\simeq 1$-$1.5\\,h\\,{\\rm Mpc}^{-1}$, depending on the redshift. This improves compared to previous quadratic perturbative forward models by up to 40%. Exploiting cosmic-variance cancellation in the field-level approach, we carry out precision measurements of the Lyman-alpha forest bias parameters from the CAMELS simulation suite. We use these measurements to analytically predict the shifts in the Baryon Acoustic Oscillations (BAO) scaling parameters induced by nonlinearities in the three-dimensional Lyman-alpha forest clustering as a function of cosmological parameters. We find sub-percent shifts in both the radial and transverse directions with a noticeable dependence on cosmology and redshift. Finally, from the field-level fits we construct simulation-based priors that can be used for cosmological analyses of the Lyman-alpha forest with the currently observing Dark Energy Spectroscopic Instrument (DESI). In addition, our cubic model captures the connected four-point function (trispectrum) of the forest, which opens up novel opportunities for accurate covariance matrix estimation for DESI and its successor, DESI-II.",
-      "external_ids": [
-        "arxiv:2611.17299"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "real-time fluid simulation graphics"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:38:47+08:00",
-      "last_seen_at": "2026-11-15T15:30:44+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.17290",
-      "arxiv_version": "v1",
-      "title": "Radiation, Thermochemistry, and Stellar Feedback in DISPATCH",
-      "authors": [
-        "William Lake",
-        "Paolo Padoan",
-        "Åke Nordlund",
-        "Troels Haugbølle"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.17290",
-      "abstract": "The growth of massive stars depends on whether their accretion flows survive radiation and outflow feedback from the forming stellar population. We present an extension of DISPATCH that couples directional stellar radiation, diffuse infrared transport, and thermochemistry to self-gravitating magnetohydrodynamics, individual stellar accretion, and protostellar jets. This AMR-based method uses DISPATCH's local timestepping, allowing stellar environments and their larger scale cluster environments to step on separate timescales, and providing the framework needed to scale to long-duration simulations of GMCs. Direct radiation is transported in multiple bands, including both ionizing and nonionizing radiation, and uses short characteristics to maintain source directions and shadowing. Diffuse radiation is implemented for IR reprocessed light, with M1 and stationary ray options for transport. The thermochemical model includes atomic and molecular hydrogen and helium chemistry, and metal cooling and dust. It also includes a composition-dependent equation of state. Stellar masses grow through accretion of gas rather than a prescribed IMF, allowing stellar masses to respond to the evolving gas supply and feedback. In tests, multiple-source illumination retains geometric shadows while diffuse reprocessing heats shielded material, and tests of jets, ionization fronts, and radiation pressure demonstrate expected behavior and convergence. Ionization fronts also cross asynchronous refinement boundaries with late-time propagation speeds within a few percent of analytic predictions. Together, these developments provide a framework for determining how radiative and mechanical feedback modify the duration and efficiency of accretion from turbulent clouds, connecting the gas supply to individual stars with the high-mass stellar initial mass function.",
-      "external_ids": [
-        "arxiv:2611.17290"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "real-time fluid simulation graphics",
-        "global illumination real-time",
-        "ray tracing global illumination"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:38:47+08:00",
-      "last_seen_at": "2026-11-15T15:30:44+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.17283",
-      "arxiv_version": "v1",
-      "title": "SiC-BN composites with extreme thermal and environmental stability",
-      "authors": [
-        "Abhijit Biswas",
-        "Eugenio Garcia-Granados",
-        "Saman Zare",
-        "Mozhdeh Mirakhory",
-        "JungHun Park",
-        "Shuvodeep De",
-        "Jessica Reyes",
-        "Hunter B. Schonfeld",
-        "Noah A. Burke",
-        "William Riffe",
-        "Michael S. Lafferty",
-        "Sudaice Kazibwe",
-        "Maryam Amiri",
-        "Shreyasi Chattopadhyay",
-        "Mingrui Xu",
-        "Gelu Costin",
-        "Tanguy Terlier",
-        "Jianhua Li",
-        "Ching-Wu Chu",
-        "Liangzi Deng",
-        "Bharat K. Jasthi",
-        "Manoj Tripathi",
-        "Venkataramana Gadhamshetty",
-        "Gi-Dong Sim",
-        "Kathy Lu",
-        "Adri C. T. van Duin",
-        "Patrick E. Hopkins",
-        "Sanjay Sampath",
-        "Pulickel M. Ajayan"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.17283",
-      "abstract": "Ceramic materials that maintain structural integrity and resist thermal-shock under extreme conditions are critical for many applications. Here we show that spark plasma sintered composites containing equal weight fractions of hexagonal silicon carbide (6H-SiC) and boron nitride (h-BN) exhibit exceptional stability under extreme high-temperature oxidizing conditions and unusually stable temperature-independent thermal conductivity across a broad temperature range. Under high-velocity oxygen-fuel torch exposure in air, it withstands prolonged heating and thermal-cycling at surface temperatures reaching >1500 °C, whereas pure 6H-SiC and h-BN rapidly fractures or erodes. Microstructural evaluation shows the formation of a multi-phase surface silica layer that further protects the material from oxidation. Finite-element analysis heat-flux map shows that intrinsic porosity mitigates thermal stress, while ReaxFF molecular dynamics simulations reveal thermally driven interfacial reconstruction and the formation of a Si-N/C-B-rich bonding network, enhancing the interfacial cohesion at elevated temperatures. This lightweight, easily machinable ceramic composite will be a promising structural material in extreme environment applications.",
-      "external_ids": [
-        "arxiv:2611.17283"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "real-time fluid simulation graphics"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:38:47+08:00",
-      "last_seen_at": "2026-11-15T15:30:44+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.17279",
-      "arxiv_version": "v1",
-      "title": "On stimulated scattering including harmonic generation in an unmagnetized pair plasma for arbitrary pump strengths",
-      "authors": [
-        "Vijay Patel",
-        "Thomas Grismayer",
-        "Samuel Sebastian",
-        "Xinlu Xu",
-        "John Palastro",
-        "Paulo Alves",
-        "Warren B. Mori"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.17279",
-      "abstract": "A fully nonlinear analysis for the growth rate of the stimulated backscatter instability of an intense electromagnetic (EM) wave with arbitrary polarization in an unmagnetized pair plasma is presented. The connection of this instability to the FEL process is discussed and utilized. An intense EM wave causes an initially stationary pair plasma to drift forward with a speed near the speed of light. The resulting distribution function for both cold and warm pair plasmas is presented. It is shown that the frequency of the reflected light is thus Doppler downshifted from that of the incident wave. For a linearly polarized EM wave there is also an additional contribution to the forward drift at its second harmonic which leads to backscattered light at all odd harmonics of the Doppler downshifted frequency for sufficiently cold pair plasmas. Fully nonlinear particle-in-cell simulations confirm the theoretical growth rates and show how the instability depends on the pair plasma temperature. The effect of the intensity profile of the incoming EM wave as well as implications for astrophysical pair plasmas is discussed.",
-      "external_ids": [
-        "arxiv:2611.17279"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "real-time fluid simulation graphics"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:38:47+08:00",
-      "last_seen_at": "2026-11-15T15:30:44+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.17265",
-      "arxiv_version": "v1",
-      "title": "A deployed four-city entanglement-based QKD network with real-time key delivery, benchmarked against finite-key security bounds",
-      "authors": [
-        "Gilberto Borges",
-        "Saeid Salari",
-        "Ekta Panwar",
-        "Samgeeth Puliyil",
-        "Kartik Kakade",
-        "Peter Rapčan",
-        "Mario Ziman",
-        "Djeylan Aktas"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.17265",
-      "abstract": "Quantum key distribution (QKD) generates shared secret keys whose security rests on the laws of physics rather than on computational assumptions. We report the entanglement-based segment of the Slovak national quantum communication infrastructure, connecting four cities in western Slovakia over deployed telecommunication fiber. Polarization-entangled photons generated at a central node are passively routed by wavelength to form a trusted-node-free, fully meshed sub-network of three cities, with the fourth connected through the central node and all links operated simultaneously. We also introduce a matrix formalism for passive wavelength routing that enables the algorithmic construction of uniquely and fully connected topologies. Unlike most previous demonstrations, which estimate key rates from raw coincidences, all rates reported here are obtained after the complete post-processing chain, with keys delivered in real time via ETSI GS QKD 014. With partial non-local chromatic dispersion compensation, we obtain 13.5 bit/s over 109 km, and 4.3 bit/s over 32.1 dB of accumulated loss between two cities without a direct fiber link. Benchmarking against finite-key security bounds shows that the implemented heuristic privacy amplification can exceed the finite-key bound, and that replacing detect-and-discard with error correction would increase the finite-key rate by a factor of 4.1-6.6, and yield a positive finite-key rate on the 142.9 km link where the implemented scheme yields none.",
-      "external_ids": [
-        "arxiv:2611.17265"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "real-time fluid simulation graphics"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:38:47+08:00",
-      "last_seen_at": "2026-11-15T15:30:44+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.17262",
-      "arxiv_version": "v1",
-      "title": "Scalable Pauli propagation through $\\mathbb{F}_2$-linear partitioning",
-      "authors": [
-        "Alev Orfi",
-        "Andrew Kille",
-        "J. Clayton Peacock",
-        "Jack Dunham",
-        "Lukas Devos"
-      ],
-      "published": "2026-11-12",
-      "url": "https://arxiv.org/abs/2611.17262",
-      "abstract": "Pauli propagation simulates quantum circuits and many-body dynamics by evolving observables in the Heisenberg picture as sparse sums of Pauli strings. As Pauli-string operations reduce to bit manipulations, its performance is limited by memory bandwidth and capacity rather than computational throughput. Pooling the memory of many cores and nodes is hindered by the deduplication step after every gate, which can require global synchronization. We avoid this bottleneck by partitioning the strings with an $\\mathbb{F}_2$-linear hash function, which guarantees that a $k$-qubit channel couples each partition to at most $4^k$ partitions fixed by the gate, decomposing gate application into independent tasks with bounded communication. Benchmarks of our open-source implementation demonstrate efficient parallel scaling within and across compute nodes, enabling simulations with over $10^{11}$ Pauli strings and extending the accessible timescales of quantum many-body dynamics.",
-      "external_ids": [
-        "arxiv:2611.17262"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "real-time fluid simulation graphics"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-13T15:38:47+08:00",
-      "last_seen_at": "2026-11-15T15:30:44+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14484",
-      "arxiv_version": "v1",
-      "title": "Nonperturbative string dynamics in a (2+1)D lattice gauge theory on a superconducting quantum processor",
-      "authors": [
-        "Sanziana Stelea",
-        "Anthony Gandon",
-        "Francesco Tacchino",
-        "Jad C. Halimeh",
-        "Ivano Tavernelli"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14484",
-      "abstract": "Electric flux strings underpin confinement in gauge theories. In two spatial dimensions, their evolution involves competing processes of charge motion, pair creation, and transverse deformation. Accessing these dynamics beyond perturbative limits challenges classical approaches, as entanglement growth restricts the times accessible to tensor-network simulations. Here we use quantum simulation to investigate a (2+1)D Z2 lattice gauge theory with dynamical matter and an explicit magnetic plaquette interaction, spanning strongly confined and nonperturbative deconfined regimes. Using 63 superconducting qubits, including 12 ancillas, we evolve initially localized strings with static or dynamical endpoint charges. Spatially resolved measurements reveal rapid charge and flux spreading in the deconfined regime, enhanced matter occupation in the string interior near the pair-creation resonance, and suppressed spreading at strong electric fields. String-path occupations further probe transverse rearrangements between configurations connected by plaquette operations. Retaining separate matter and gauge degrees of freedom makes local Gauss-law constraints directly accessible for error detection. Combining these constraints with ancilla checks and noise rescaling, we measure dynamics in circuits containing up to 15 second-order Trotter steps. Our results establish quantum simulation as a practical approach to exploring nonperturbative string dynamics in two spatial dimensions, with gauge redundancy serving as an experimental resource.",
-      "external_ids": [
-        "arxiv:2611.14484"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"position based\" dynamics cloth",
-        "real-time fluid simulation graphics",
-        "projective dynamics cloth"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14435",
-      "arxiv_version": "v1",
-      "title": "A Statistical Analysis of Lopsidedness in Disk Galaxies",
-      "authors": [
-        "Abbos Omonov",
-        "Karomat Mirtadjieva",
-        "Salakhutdin Nuritdinov",
-        "Dario Dottorini"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14435",
-      "abstract": "We present a statistical analysis of Fourier lopsidedness in disk galaxies based on a deduplicated compilation of 606 unique objects: 442 have a measured m = 1 amplitude (A1), and 302 of these also have a measured m = 2 amplitude (A2), with no entry carrying A2 alone. The sample is a factor of approximately 3 larger than earlier homogeneous A1-A2 datasets. Our main results are: (i) Both A1 and A2 follow log-normal distributions (KS D = 0.046 and 0.048) which are strongly preferred over Rayleigh or exponential forms, pointing to a multiplicative amplification process rather than random-phase superposition. (ii) The m = 1 and m = 2 modes are correlated as A2 = 0.29 A1 + 0.11 (Spearman rho = 0.501, p less than 10^-19). (iii) A1 rises monotonically with morphological T-type from approximately 0.07 in E/S0 to approximately 0.37 in Sm/Im galaxies (Kendall tau = 0.234, p approximately 10^-12). (iv) A1 anti-correlates with gas rotation velocity (Spearman rho = -0.432) and, in a stellar-mass cross-matched subsample of 246 galaxies with independent stellar-mass estimates, with stellar mass (rho = -0.395). The weaker lopsidedness of massive, fast-rotating disks indicates that the observed m = 1 amplitude is regulated by internal dynamics rather than set by tidal perturbations alone. (v) The TNG50-1 simulation, analysed through the TNGGalaxyLab Fourier pipeline, reproduces the observed A1-stellar-mass anti-correlation with a nearly identical Spearman coefficient, although its median A1 is approximately 1.4 times lower, an offset consistent with the heterogeneous target selection of the observational compilation.",
-      "external_ids": [
-        "arxiv:2611.14435"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "\"position based\" dynamics cloth",
-        "projective dynamics cloth"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14500",
-      "arxiv_version": "v1",
-      "title": "The expected number of holes of the planar Wiener sausage",
-      "authors": [
-        "Tristan Guillaume"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14500",
-      "abstract": "```text Let $β_1^T(r)$ be the number of holes, that is, the first Betti number, of the Wiener sausage of radius $r$ of a planar Brownian motion run up to time $T$. We prove that $\\mathbb{E}[β_1^T(r)]$ is of order $T/(r^2(\\log T)^2)$ as $T\\to\\infty$, for each fixed $r>0$, which completes the lower bound obtained in a companion paper from a law for the inradii of the cavities of the path. We also identify which parts of the complement of the path contribute at leading order. At unit time and radius $\\varepsilon$, the holes lying in the unbounded component of the complement have expected number $O(\\varepsilon^{-2+θ_0})$ for an absolute $θ_0>0$, whereas the additional holes created when a cavity fragments under erosion have expected number of exact order $\\varepsilon^{-2}(\\log(1/\\varepsilon))^{-2}$. In particular the one-pocket constant of the lower bound is strictly improved. The upper bound is obtained by pricing the contact configurations that pin near-critical pockets along the two independent arms of the path from a deterministic time, each arm contributing one factor $1/\\log(1/\\varepsilon)$. The outer estimate combines a stratified form of this first-moment bound with a packing argument near the frontier of the path, and the splitting lower bound forces a dumbbell-shaped cavity by a local construction followed by two logarithmic avoidance probabilities. The upper bound and the two structural estimates use no limit theorem for the shapes of cavities; the shape law enters only through the lower bound of the companion paper. ```",
-      "external_ids": [
-        "arxiv:2611.14500"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "incremental potential contact"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14476",
-      "arxiv_version": "v1",
-      "title": "BoviShift: A Six-Year Multi-Attribute Audit of Visual Cattle Phenotyping Across Animals and Time",
-      "authors": [
-        "Mobasshir Bhuiya Shagor",
-        "Nilambar Halder Tonmoy",
-        "Md Saef Ullah Miah"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14476",
-      "abstract": "Computer vision offers a scalable, non-contact means of estimating livestock traits, but correlated images and video frames make reliable evaluation difficult. Image-random splitting can place views of the same animal in both training and test sets, while deployment further requires transfer to animals captured in future years. We introduce BoviShift, a corpus reconstructed from six consecutive annual cohorts of an operational cattle marketplace collected from 2021 to 2026. It contains 2{,}657 cattle, 10{,}610 still images, and 2{,}566 walk-around videos across nine recorded breed categories. We evaluate three splitting strategies through four configurations: image-random and pooled cattle-disjoint splits over the same development cohorts, followed by separate future-2025 and locked future-2026 evaluations. Using a fixed ResNet-50 multi-task baseline, we assess weight, age, height, breed, and coat color. Differences between image-random and cattle-disjoint splitting are task-dependent rather than a universal leakage penalty. Future-cohort behavior is also attribute- and cohort-specific: breed declines relative to pooled evaluation; mean weight and age performance fails to beat constant baselines in 2025; height remains above baseline; and color transfers well to 2025 but degrades in 2026. Multi-task training improves all five point estimates in a single-seed ablation, still-view aggregation helps selectively, and zero-shot video-frame aggregation exposes a still-to-video domain gap. To our knowledge, BoviShift is the longest-spanning cattle-vision resource combining consecutive annual cohorts with physical and visual attributes.",
-      "external_ids": [
-        "arxiv:2611.14476"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "incremental potential contact"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14449",
-      "arxiv_version": "v1",
-      "title": "On the symplectic cohomology of orbifold divisor complements",
-      "authors": [
-        "Bogdan Simeonov",
-        "Elliot Gathercole"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14449",
-      "abstract": "This article studies the symplectic cohomology of Liouville domains whose contact boundaries admit a periodic Reeb flow, with a particular focus on affine varieties which arise as orbifold divisor complements. We describe a computation of the transverse Conley-Zehnder indices which allows for a simple computation of the positive equivariant symplectic cohomology in cases when the inertia orbifold of the compactifying divisor has only even cohomology. This is then applied to the classification of orbifold compactifications of $\\mathbb{C}^n$. Moreover, we study the action of multiplication by the principal orbit on V-shaped symplectic cohomology and prove that if the compactification $(\\mathcal{X},\\mathcal{D})$ is positively monotone, then this class induces a periodic structure on symplectic cohomology, reducing the problem of computing an infinite-dimensional group to a finite-dimensional repeating portion. We combine the index computations and this periodic structure to compute the symplectic cohomology of various Milnor fibers of surface singularities, the rational homology balls $B_{p,1}$ as well as complements of star-shaped configurations of rational curves in K3 surfaces, which includes the Milnor fibers of the exceptional unimodal singularities.",
-      "external_ids": [
-        "arxiv:2611.14449"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "incremental potential contact"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14448",
-      "arxiv_version": "v1",
-      "title": "Phase transitions in the hard-wall large deviations for the Gaussian free field",
-      "authors": [
-        "Xinyi Li",
-        "Jialu Shi"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14448",
-      "abstract": "We study the probability that the Gaussian free field on $\\mathbb{Z}^d$, $d\\ge3$, stays above a level $-h_N$ throughout the lattice $N$-blow-up of a bounded Lipschitz domain, when $h_N$ is close to the entropic-repulsion height $\\sqrt{4g_0\\log N}$. Two mechanisms compete: a collective upward displacement of the field, whose cost is governed by capacity, and the suppression of the remaining local violations, whose cost is their expected number, both of which are of order $N^{d-2}/\\log N$ exactly in the window $h_N(β)^2=g_0(4\\log N+\\log\\log N+2β)$. We obtain a sharp asymptotic rate expressed through a variational problem combining a Dirichlet energy with an exponential potential inside this critical window. Outside this window we obtain the asymptotics at the appropriate moving speeds: capacity alone governs the cost as $β\\to-\\infty$, and the expected number of violations as $β\\to+\\infty$. As an application, we derive lower-deviation bounds for the cover level of a macroscopic body by random interlacements, which determine the order of decay at the transition.",
-      "external_ids": [
-        "arxiv:2611.14448"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "incremental potential contact"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14423",
-      "arxiv_version": "v1",
-      "title": "Cotangent-lift inference of stochastic microbial dynamics",
-      "authors": [
-        "José A. Capitán",
-        "Alberto Megías",
-        "Cristina Sardón"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14423",
-      "abstract": "We study the parameter estimation for the stochastic logistic and Lotka--Volterra diffusions from discrete, irregularly spaced observations corrupted by measurement noise, a setting typical of microbiome time series. For the logistic equation, the growth rate acts as a time change and does not enter the stationary law, so it can be identified only from the temporal structure of the data. We prove that the maximum-likelihood estimator of the Euler scheme, with the observations taken as the states, coincides with the regression of log-increments on abundances used in the literature, and we characterise what this estimator cannot see under measurement noise: for the linearised dynamics, the law of consecutive pairs of observations is invariant along an explicit one-parameter family of relaxation rates and noise levels, and the regression converges to a limit set by the noise. Treating the true abundances as latent, we compute the likelihood with a Gaussian moment filter and show that measurement noise is precisely what couples the filter states across samples. The exact gradient is then the backward recursion of the discrete cotangent lift, whose cost, two to three likelihood evaluations, does not depend on the number of parameters, and we give the covector map of each filter step in closed form. In simulations, the latent estimator recovers the relaxation times, noise levels and interaction strengths that the regression biases, while larger communities require prior information on the interactions. In gut microbiome time series it attributes most of the variability of a dominant genus to measurement noise and estimates its relaxation time at about $64$ hours, with a large standard error.",
-      "external_ids": [
-        "arxiv:2611.14423"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "incremental potential contact"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14403",
-      "arxiv_version": "v1",
-      "title": "Scattering thresholds for the NLS equation with polynomially decaying damping",
-      "authors": [
-        "Makram Hamouda",
-        "Mohamed Majdoub"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14403",
-      "abstract": "We study the focusing nonlinear Schrödinger equation with a linear damping of strength $a(1+t)^{-θ}$, where $a>0$ and $θ\\ge0$, in the whole energy-subcritical range. For $θ>0$, the time-averaged damping vanishes, so that the scattering theory developed in our previous work does not apply. We show that the long-time dynamics is governed by the time integrability of an effective coupling, which decays faster than any power when $θ<1$, polynomially when $θ=1$, and not at all when $θ>1$. In the mass-subcritical case, all solutions are global. They scatter when $θ<1$ and, for $θ=1$, above an explicit exponent depending on $a$. On the other hand, no non-trivial solution is asymptotically free below a second explicit exponent when $θ=1$, and below the short-range exponent $1+2/N$ when $θ>1$. In the mass-critical case, solutions are global below the ground state. Moreover, for $θ\\le1$, every solution which survives until its decaying mass becomes subcritical is global and scatters. In the intercritical case, we prove small data scattering and, for $θ\\le1$, a dichotomy between scattering and grow-up of the gradient. Finally, in the scale-invariant case $θ=1$, we analyze the range between the two thresholds. We reduce the equation exactly to a nonlinear Schrödinger equation with a decaying repulsive harmonic potential, and we construct approximate solitary waves with an integrable error. This leads to a conjecture, supported by numerical simulations, on the sharpness of the scattering threshold.",
-      "external_ids": [
-        "arxiv:2611.14403"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "incremental potential contact",
-        "global illumination real-time"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14495",
-      "arxiv_version": "v1",
-      "title": "SkipLane: Write-Once, Conflict-Free Accumulation for Zero-Skipping CNN Engines on FPGAs",
-      "authors": [
-        "Aditya Saboo",
-        "Pratibha Verma"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14495",
-      "abstract": "Skipping zero activations saves multiplications in CNN accelerators, but it complicates accumulation: the products in a compressed input window belong to different output columns and must be merged. In our earlier engine, this merging was done by read-modify-write (RMW) of a row buffer, which made sparse inputs slower than dense ones even at 87% sparsity. Existing designs either merge kernel rows through RMW or reduce bank conflicts with extra hardware, without eliminating them. SkipLane makes the entire accumulation path write-once. Each kernel row is processed in its own lane, which holds partial sums in three registers and retires up to three finished columns per cycle into memory banks that cannot conflict. Lanes and input channels are summed only at readout, so no partial sum is ever read back. Multipliers left idle by zero weights compute a second filter in the same pass. In RTL simulation, the engine stays within 0.5% of its frontend bound up to 70% sparsity and is 1.10-1.26$\\times$ faster than an SCNN-style scatter accumulator with 18 banks and ideal RMW at 50-80% sparsity. Six engines meet 140 MHz on a PYNQ-Z2 using 21.1k LUTs and run LeNet-5 bit-exact on the board. For conv1, the engine needs 1.94$\\times$ fewer cycles than a dense engine (1.26$\\times$ faster end to end); for conv2, whose rows are only 13 pixels wide, it reaches 0.87$\\times$ the dense speed.",
-      "external_ids": [
-        "arxiv:2611.14495"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "real-time fluid simulation graphics"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
-    },
-    {
-      "source": "arxiv",
-      "arxiv_id": "2611.14482",
-      "arxiv_version": "v1",
-      "title": "Singustars: Between Black Holes and Compact Stars",
-      "authors": [
-        "Pablo Laguna"
-      ],
-      "published": "2026-11-10",
-      "url": "https://arxiv.org/abs/2611.14482",
-      "abstract": "The Tolman--Oppenheimer--Volkoff equations admit singular solutions in which a negative point mass is surrounded by a self-gravitating fluid. For a $Γ$-law polytropic equation of state, these solutions, which we call singustars, are thick shells bounded by two zero-pressure surfaces around a naked, repulsive, negative-mass singularity, with a Schwarzschild exterior. They form a two-parameter family, labeled by the mass $M$ and the compactness $C\\equiv M/R$. Singustars join regular polytropes as the central negative mass vanishes and reach compactness beyond the Buchdahl bound. From exact equilibria and their radial modes, we find that singustars with $Γ= 2$ are stable only for $M\\lesssim0.63$ and $C\\lesssim0.25$, a region that nonetheless contains configurations more compact than any stable regular polytrope, although none with a light ring. In the numerically resolved parameter space, unstable singustars have a single unstable radial mode; many are energetically unbound. Nonlinear evolutions in ingoing null coordinates show that the end state depends on the perturbation. For the collapsing models studied, backward tracing of outgoing null rays identifies an event-horizon generator with a past endpoint on the singularity, before the first trapped surface appears. Outward perturbations disperse unbound shells and leave the singularity naked, while a bound shell migrates toward, and oscillates about, a stable configuration with the same conserved masses.",
-      "external_ids": [
-        "arxiv:2611.14482"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "matched_keywords": [
-        "real-time fluid simulation graphics",
-        "ray tracing global illumination"
-      ],
-      "status": "new",
-      "first_seen_at": "2026-11-11T15:33:59+08:00",
-      "last_seen_at": "2026-11-12T16:00:21+08:00"
     }
   ],
   "last_run": {
-    "at": "2026-12-31T15:43:31+08:00",
+    "at": "2027-01-01T15:55:46+08:00",
     "sources": [
       "arxiv",
       "semanticscholar",
@@ -14714,8 +14700,8 @@
       "projective dynamics cloth"
     ],
     "fetched": 102,
-    "merged": 32,
-    "new": 16
+    "merged": 30,
+    "new": 17
   },
   "topic": "game technology: physics simulation, real-time rendering, global illumination",
   "schema_version": 1
